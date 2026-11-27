@@ -92,3 +92,8 @@ def test_serialize_table_and_anti_leakage():
 )
 def test_extract_formula(raw, expected):
     assert extract_formula(raw) == expected
+
+
+def test_extract_formula_thinking_in_prompt():
+    assert extract_formula("Step 1: check B2.\n</think>\n=B2*C2", thinking_in_prompt=True) == "=B2*C2"
+    assert extract_formula("Step 1: maybe =B2*C2 truncated...", thinking_in_prompt=True) is None

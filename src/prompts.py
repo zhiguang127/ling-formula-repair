@@ -138,21 +138,22 @@ def build_messages(case: dict, *, mode: str = "repair") -> list[dict[str, str]]:
     ]
 
 
-def strip_thinking(text: str) -> str:
+def strip_thinking(text: str, *, thinking_in_prompt: bool = False) -> str:
     """Remove <think>...</think> blocks emitted by hybrid-reasoning models."""
     if not text:
         return ""
     if "</think>" in text:
         return text.rsplit("</think>", 1)[1].strip()
-    # If output was truncated inside an unclosed <think> block, discard it so we don't parse reasoning scratchpad.
-    if text.lstrip().startswith("<think>"):
+    # If output was truncated inside an unclosed <think> block (including when the chat template
+    # opens <think> in the prompt), discard it so we do not parse reasoning scratchpad.
+    if thinking_in_prompt or text.lstrip().startswith("<think>"):
         return ""
     return text.strip()
 
 
-def extract_formula(raw_text: str) -> str | None:
+def extract_formula(raw_text: str, *, thinking_in_prompt: bool = False) -> str | None:
     """Extract a single Excel formula starting with '=' from model output."""
-    text = strip_thinking(raw_text or "")
+    text = strip_thinking(raw_text or "", thinking_in_prompt=thinking_in_prompt)
     if not text:
         return None
     # Unwrap fenced code block if present.

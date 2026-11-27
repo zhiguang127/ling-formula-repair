@@ -102,7 +102,7 @@ def main():
 
     model = AutoModelForCausalLM.from_pretrained(
         args.model,
-        torch_dtype=torch.bfloat16,
+        dtype=torch.bfloat16,
         trust_remote_code=True,
     ).to(args.device)
     if args.adapter is not None:
@@ -125,7 +125,7 @@ def main():
             top_k=args.top_k,
         )
     else:
-        gen_kwargs.update(do_sample=False)
+        gen_kwargs.update(do_sample=False, temperature=None, top_p=None, top_k=None)
 
     t_start = perf_counter()
     extracted_ok = 0
@@ -142,7 +142,13 @@ def main():
                 render_prompt(tokenizer, build_messages(c, mode=args.mode), args.enable_thinking)
                 for c in batch
             ]
-            enc = tokenizer(prompts, return_tensors="pt", padding=True).to(args.device)
+            enc = tokenizer(
+                prompts,
+                return_tensors="pt",
+                padding=True,
+                add_special_tokens=False,
+                return_token_type_ids=False,
+            ).to(args.device)
             input_len = enc["input_ids"].shape[1]
             t_batch = perf_counter()
             with torch.inference_mode():
@@ -154,7 +160,7 @@ def main():
                 comp_len = int((new_ids != tokenizer.pad_token_id).sum().item())
                 prompt_len = int(enc["attention_mask"][j].sum().item())
                 raw = tokenizer.decode(new_ids, skip_special_tokens=True)
-                formula = extract_formula(raw)
+                formula = extract_formula(raw, thinking_in_prompt=args.enable_thinking)
                 extracted_ok += formula is not None
                 total_prompt_tokens += prompt_len
                 total_completion_tokens += comp_len
