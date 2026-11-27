@@ -4,3 +4,5 @@ __pycache__/
 node_modules/
 .runtime/
 data/raw/
+outputs/
+

@@ -1,9 +1,12 @@
 """Score JSONL predictions against fixed cases and independently prepared input variants."""
 
 import argparse
+from concurrent.futures import ThreadPoolExecutor
 import hashlib
 import json
 from pathlib import Path
+import threading
+
 from evaluation.metrics import score
 from src.dataset_loader import (
     PROCESSED,
@@ -13,7 +16,7 @@ from src.dataset_loader import (
     read_json,
     save_json,
 )
-from src.formula_executor import execute_formula
+from src.formula_executor import FormulaExecutorPool, execute_formula
 
 
 def jsonl(path):
@@ -28,13 +31,16 @@ def unique_map(rows):
     return mapping
 
 
-def measure(cases, predictions):
+def measure(cases, predictions, *, workers: int = 4, gold_cache: dict | None = None):
     cases = unique_map(cases)
     predictions = unique_map(predictions)
     if predictions.keys() - cases.keys():
         raise ValueError("Prediction id outside the evaluation manifest")
-    rows = []
-    for ident, c in cases.items():
+    cache = {} if gold_cache is None else gold_cache
+    cache_lock = threading.Lock()
+
+    def _eval_case(item, runner):
+        ident, c = item
         ref = excel_formula(c["gold"])
         pred = predictions.get(ident, {}).get("formula")
         contexts = [c["table"], *c.get("variants", [])]
@@ -46,16 +52,31 @@ def measure(cases, predictions):
             if digest in seen:
                 raise ValueError(f"Repeated workbook for {ident}")
             seen.add(digest)
-            gold = execute_formula(ctx, c["target"], ref).as_dict()
+            cache_key = (digest, c["target"], ref)
+            with cache_lock:
+                gold = cache.get(cache_key)
+            if gold is None:
+                gold = runner(ctx, c["target"], ref).as_dict()
+                with cache_lock:
+                    cache[cache_key] = gold
             candidate = (
-                execute_formula(ctx, c["target"], pred).as_dict()
+                runner(ctx, c["target"], pred).as_dict()
                 if isinstance(pred, str)
                 else {"status": "missing_prediction", "value": None}
             )
             runs.append({"table_sha256": digest, "gold": gold, "pred": candidate})
-        rows.append(
-            dict(id=ident, error=c["error"], prediction=pred, reference=ref, runs=runs)
-        )
+        return dict(id=ident, error=c["error"], prediction=pred, reference=ref, runs=runs)
+
+    items = list(cases.items())
+    if workers <= 0:
+        rows = [_eval_case(item, execute_formula) for item in items]
+    else:
+        with FormulaExecutorPool(workers=workers) as pool:
+            if workers == 1:
+                rows = [_eval_case(item, pool.execute) for item in items]
+            else:
+                with ThreadPoolExecutor(max_workers=workers) as ex:
+                    rows = list(ex.map(lambda it: _eval_case(it, pool.execute), items))
     return {"metrics": score(rows), "rows": rows}
 
 
@@ -72,6 +93,12 @@ if __name__ == "__main__":
         action="store_true",
         help="Score all 618 rows, including rejected references.",
     )
+    parser.add_argument(
+        "--workers",
+        type=int,
+        default=4,
+        help="Parallel sandboxed Node daemon workers (0 = single-shot subprocess mode).",
+    )
     parser.add_argument("--out", required=True, type=Path)
     args = parser.parse_args()
     if args.cases and args.all_forep:
@@ -84,4 +111,6 @@ if __name__ == "__main__":
             ]
         )
         cases = [c for c in cases if c["id"] in ids]
-    save_json(args.out, measure(cases, jsonl(args.predictions)))
+    result = measure(cases, jsonl(args.predictions), workers=args.workers)
+    save_json(args.out, result)
+    print(json.dumps(result["metrics"], ensure_ascii=False, indent=2))

@@ -2,10 +2,12 @@
 
 import json
 import os
+import queue
 import re
 import shutil
 import subprocess
 import sys
+import threading
 from dataclasses import asdict, dataclass
 from pathlib import Path
 from time import perf_counter
@@ -122,6 +124,97 @@ def target_parts(target, names):
     return sheet, row - 1, col - 1
 
 
+def _node_cmd(daemon: bool = False):
+    node = shutil.which("node")
+    if not node:
+        raise InputIssue("engine_unavailable", "Node.js 22+ is required")
+    worker = HERE / "hf_worker.cjs"
+    flags = [
+        "--permission",
+        f"--allow-fs-read={HERE}",
+        f"--allow-fs-read={HERE.parent / 'node_modules'}",
+    ]
+    for entry in os.environ.get("NODE_PATH", "").split(os.pathsep):
+        if entry:
+            flags.append(f"--allow-fs-read={Path(entry).resolve()}")
+    cmd = [node, *flags, "--max-old-space-size=192", str(worker)]
+    if daemon:
+        cmd.append("--daemon")
+    env = {
+        k: v
+        for k, v in os.environ.items()
+        if k.upper()
+        in {
+            "SYSTEMROOT",
+            "WINDIR",
+            "PATH",
+            "NODE_PATH",
+            "TEMP",
+            "TMP",
+            "LANG",
+            "LC_ALL",
+        }
+    }
+    return cmd, env
+
+
+def _prepare_request(table_context, target_cell: str, formula: str, remaining):
+    loaded = False
+    remaining()
+    if isinstance(table_context, (str, Path)):
+        if str(table_context).startswith(("//", "\\\\")) or "://" in str(
+            table_context
+        ):
+            raise InputIssue("blocked", "Only local .xlsx paths are supported")
+        # Read OOXML in a killable, data-only Python process. Office never opens the input.
+        raw = subprocess.run(
+            [
+                sys.executable,
+                "-m",
+                "src.read_workbook",
+                str(Path(table_context).resolve()),
+            ],
+            cwd=HERE.parent,
+            capture_output=True,
+            timeout=remaining(),
+        )
+        if raw.returncode:
+            raise InputIssue(
+                "load_error", raw.stderr.decode("utf-8", "replace")[-400:]
+            )
+        decoded = json.loads(raw.stdout)
+        if "error" in decoded:
+            raise InputIssue(decoded["status"], decoded["error"])
+        table = decoded["table"]
+    else:
+        table = load_table(table_context)
+    loaded = True
+    sheet, row, col = target_parts(target_cell, table)
+    formula = portable_spelling(excel_formula(formula))
+    calls = inspect_formula(formula)
+    for cells in table.values():
+        for pair in cells.values():
+            kind, value = pair
+            if kind == "f":
+                pair[1] = portable_spelling(value)
+                calls |= inspect_formula(pair[1])
+    data = json.dumps(
+        dict(
+            table=table,
+            sheet=sheet,
+            row=row,
+            col=col,
+            formula=formula,
+            calls=sorted(calls),
+        ),
+        ensure_ascii=False,
+        allow_nan=False,
+    ).encode("utf-8")
+    if len(data) > 16 * 1024 * 1024:
+        raise InputIssue("resource_limit", "Evaluation request exceeds 16 MiB")
+    return loaded, data
+
+
 def execute_formula(
     table_context, target_cell: str, formula: str, *, timeout=8.0
 ) -> ExecutionResult:
@@ -135,87 +228,10 @@ def execute_formula(
 
     loaded = False
     try:
-        remaining()
-        if isinstance(table_context, (str, Path)):
-            if str(table_context).startswith(("//", "\\\\")) or "://" in str(
-                table_context
-            ):
-                raise InputIssue("blocked", "Only local .xlsx paths are supported")
-            # Read OOXML in a killable, data-only Python process. Office never opens the input.
-            raw = subprocess.run(
-                [
-                    sys.executable,
-                    "-m",
-                    "src.read_workbook",
-                    str(Path(table_context).resolve()),
-                ],
-                cwd=HERE.parent,
-                capture_output=True,
-                timeout=remaining(),
-            )
-            if raw.returncode:
-                raise InputIssue(
-                    "load_error", raw.stderr.decode("utf-8", "replace")[-400:]
-                )
-            decoded = json.loads(raw.stdout)
-            if "error" in decoded:
-                raise InputIssue(decoded["status"], decoded["error"])
-            table = decoded["table"]
-        else:
-            table = load_table(table_context)
-        loaded = True
-        sheet, row, col = target_parts(target_cell, table)
-        formula = portable_spelling(excel_formula(formula))
-        calls = inspect_formula(formula)
-        for cells in table.values():
-            for pair in cells.values():
-                kind, value = pair
-                if kind == "f":
-                    pair[1] = portable_spelling(value)
-                    calls |= inspect_formula(pair[1])
-        node = shutil.which("node")
-        if not node:
-            raise InputIssue("engine_unavailable", "Node.js 22+ is required")
-        worker = HERE / "hf_worker.cjs"
-        flags = [
-            "--permission",
-            f"--allow-fs-read={HERE}",
-            f"--allow-fs-read={HERE.parent / 'node_modules'}",
-        ]
-        for entry in os.environ.get("NODE_PATH", "").split(os.pathsep):
-            if entry:
-                flags.append(f"--allow-fs-read={Path(entry).resolve()}")
-        data = json.dumps(
-            dict(
-                table=table,
-                sheet=sheet,
-                row=row,
-                col=col,
-                formula=formula,
-                calls=sorted(calls),
-            ),
-            ensure_ascii=False,
-            allow_nan=False,
-        ).encode("utf-8")
-        if len(data) > 16 * 1024 * 1024:
-            raise InputIssue("resource_limit", "Evaluation request exceeds 16 MiB")
-        env = {
-            k: v
-            for k, v in os.environ.items()
-            if k.upper()
-            in {
-                "SYSTEMROOT",
-                "WINDIR",
-                "PATH",
-                "NODE_PATH",
-                "TEMP",
-                "TMP",
-                "LANG",
-                "LC_ALL",
-            }
-        }
+        loaded, data = _prepare_request(table_context, target_cell, formula, remaining)
+        cmd, env = _node_cmd(daemon=False)
         proc = subprocess.run(
-            [node, *flags, "--max-old-space-size=192", str(worker)],
+            cmd,
             input=data,
             capture_output=True,
             timeout=remaining(),
@@ -252,3 +268,153 @@ def execute_formula(
         )
     result.elapsed_ms = round((perf_counter() - start) * 1000, 3)
     return result
+
+
+class _DaemonWorker:
+    """Single isolated Node --permission worker process with fresh HyperFormula per call."""
+
+    def __init__(self, max_calls: int = 500):
+        self.max_calls = max_calls
+        self.proc = None
+        self.calls = 0
+
+    def _start(self):
+        self.close()
+        cmd, env = _node_cmd(daemon=True)
+        self.proc = subprocess.Popen(
+            cmd,
+            stdin=subprocess.PIPE,
+            stdout=subprocess.PIPE,
+            stderr=subprocess.PIPE,
+            env=env,
+        )
+        self.calls = 0
+
+    def close(self):
+        if self.proc is not None:
+            try:
+                self.proc.kill()
+            except OSError:
+                pass
+            try:
+                self.proc.wait(timeout=2)
+            except (OSError, subprocess.TimeoutExpired):
+                pass
+            for stream in (self.proc.stdin, self.proc.stdout, self.proc.stderr):
+                if stream is not None:
+                    try:
+                        stream.close()
+                    except OSError:
+                        pass
+            self.proc = None
+            self.calls = 0
+
+    def eval_bytes(self, payload: bytes, timeout: float) -> dict:
+        if self.proc is None or self.proc.poll() is not None or self.calls >= self.max_calls:
+            self._start()
+        proc = self.proc
+        box = []
+
+        def _io():
+            try:
+                proc.stdin.write(payload + b"\n")
+                proc.stdin.flush()
+                line = proc.stdout.readline()
+                box.append(("ok", line))
+            except Exception as exc:  # pragma: no cover - surfaced below
+                box.append(("err", exc))
+
+        t = threading.Thread(target=_io, daemon=True)
+        t.start()
+        t.join(timeout)
+        if t.is_alive():
+            self.close()
+            raise TimeoutError("Execution deadline exceeded")
+        if not box:
+            self.close()
+            raise InputIssue("engine_error", "Worker terminated unexpectedly")
+        tag, val = box[0]
+        if tag == "err" or not val:
+            stderr = ""
+            if proc.stderr is not None and proc.poll() is not None:
+                try:
+                    stderr = proc.stderr.read().decode("utf-8", "replace")[-450:]
+                except OSError:
+                    pass
+            self.close()
+            status = (
+                "engine_unavailable"
+                if "MODULE_NOT_FOUND" in stderr
+                else "engine_error"
+            )
+            raise InputIssue(status, stderr or str(val))
+        self.calls += 1
+        return json.loads(val)
+
+
+class FormulaExecutorPool:
+    """Thread-safe pool of sandboxed Node daemon workers for fast batch evaluation."""
+
+    def __init__(self, workers: int = 4, max_calls_per_worker: int = 500):
+        self.workers = max(1, int(workers))
+        self._pool = [_DaemonWorker(max_calls=max_calls_per_worker) for _ in range(self.workers)]
+        self._queue: queue.Queue[_DaemonWorker] = queue.Queue()
+        for w in self._pool:
+            self._queue.put(w)
+        self._closed = False
+
+    def __enter__(self):
+        return self
+
+    def __exit__(self, exc_type, exc, tb):
+        self.close()
+
+    def close(self):
+        if self._closed:
+            return
+        self._closed = True
+        for w in self._pool:
+            w.close()
+
+    def execute(
+        self, table_context, target_cell: str, formula: str, *, timeout=8.0
+    ) -> ExecutionResult:
+        start = perf_counter()
+
+        def remaining():
+            seconds = timeout - (perf_counter() - start)
+            if seconds <= 0:
+                raise TimeoutError("Execution deadline exceeded")
+            return seconds
+
+        loaded = False
+        try:
+            loaded, data = _prepare_request(table_context, target_cell, formula, remaining)
+            worker = self._queue.get(timeout=remaining())
+            try:
+                decoded = worker.eval_bytes(data, timeout=remaining())
+            finally:
+                self._queue.put(worker)
+            result = ExecutionResult(**decoded, table_loaded=loaded)
+        except (TimeoutError, queue.Empty, subprocess.TimeoutExpired):
+            result = ExecutionResult(
+                "timeout", table_loaded=loaded, detail="Wall-clock deadline exceeded"
+            )
+        except InputIssue as exc:
+            result = ExecutionResult(exc.status, table_loaded=loaded, detail=str(exc))
+        except (
+            TypeError,
+            ValueError,
+            KeyError,
+            OSError,
+            AttributeError,
+            IndexError,
+            OverflowError,
+        ) as exc:
+            result = ExecutionResult(
+                "engine_error" if loaded else "load_error",
+                table_loaded=loaded,
+                detail=str(exc),
+            )
+        result.elapsed_ms = round((perf_counter() - start) * 1000, 3)
+        return result

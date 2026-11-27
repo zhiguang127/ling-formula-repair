@@ -83,9 +83,24 @@ function evaluate(req) {
   }
 }
 
-try {
-  const req = JSON.parse(fs.readFileSync(0, "utf8"));
-  process.stdout.write(JSON.stringify(evaluate(req)));
-} catch (e) {
-  process.stdout.write(JSON.stringify({status:"engine_error", detail:String(e.message || e)}));
+if (process.argv.includes("--daemon")) {
+  const readline = require("node:readline");
+  const rl = readline.createInterface({ input: process.stdin, crlfDelay: Infinity });
+  rl.on("line", (line) => {
+    if (!line.trim()) return;
+    let out;
+    try {
+      out = evaluate(JSON.parse(line));
+    } catch (e) {
+      out = { status: "engine_error", detail: String(e.message || e) };
+    }
+    process.stdout.write(JSON.stringify(out) + "\n");
+  });
+} else {
+  try {
+    const req = JSON.parse(fs.readFileSync(0, "utf8"));
+    process.stdout.write(JSON.stringify(evaluate(req)));
+  } catch (e) {
+    process.stdout.write(JSON.stringify({status:"engine_error", detail:String(e.message || e)}));
+  }
 }
