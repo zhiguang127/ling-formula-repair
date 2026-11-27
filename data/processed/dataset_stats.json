@@ -1,0 +1,1026 @@
+{
+  "forep": {
+    "release": {
+      "n": 618,
+      "fields": {
+        "confidence_level": {
+          "present": 618,
+          "nonempty": 618
+        },
+        "correct_formula": {
+          "present": 618,
+          "nonempty": 618
+        },
+        "data": {
+          "present": 618,
+          "nonempty": 618
+        },
+        "difficulty_level_LLM": {
+          "present": 618,
+          "nonempty": 618
+        },
+        "difficulty_level_human": {
+          "present": 618,
+          "nonempty": 618
+        },
+        "explanation": {
+          "present": 618,
+          "nonempty": 618
+        },
+        "faulty_formula": {
+          "present": 618,
+          "nonempty": 618
+        },
+        "is_valid": {
+          "present": 618,
+          "nonempty": 618
+        },
+        "runtime_errors": {
+          "present": 618,
+          "nonempty": 618
+        },
+        "utterance": {
+          "present": 618,
+          "nonempty": 618
+        },
+        "validity_explanation": {
+          "present": 618,
+          "nonempty": 618
+        }
+      },
+      "data_fields": {
+        "sheetNames": {
+          "present": 618,
+          "nonempty": 618
+        },
+        "sheets": {
+          "present": 618,
+          "nonempty": 618
+        }
+      },
+      "errors": {
+        "#VALUE!": 64,
+        "#N/A": 140,
+        "#REF!": 12,
+        "#NAME?": 158,
+        "#DIV/0!": 244
+      },
+      "cell_types": {
+        "s": 3233,
+        "n": 3816,
+        "e": 4,
+        "nan": 7,
+        "d": 7,
+        "f": 38
+      },
+      "num_nan": 350,
+      "sheet_counts": {
+        "1": 618
+      },
+      "faulty_functions": {
+        "formula_count": {
+          "ADD": 2,
+          "AVE": 7,
+          "AVERAG": 4,
+          "AVERAGE": 7,
+          "AVERAGEI": 1,
+          "AVERAGEIF": 1,
+          "AVEREAGE": 1,
+          "AVEREG": 1,
+          "AVERG": 1,
+          "AVERGAE": 2,
+          "AVERGAGE": 1,
+          "AVERGE": 1,
+          "AVG": 4,
+          "AVGERAGE": 1,
+          "AVRAGE": 1,
+          "BUNOS": 1,
+          "COMISSION": 1,
+          "COUNTIF": 1,
+          "FAC": 1,
+          "FACT": 1,
+          "IF": 7,
+          "IFERROR": 2,
+          "INDEX": 7,
+          "MATCH": 8,
+          "MAXIMUM": 2,
+          "MIN": 4,
+          "MULTIPLY": 1,
+          "PRCE": 1,
+          "PRD": 1,
+          "PRDCT": 1,
+          "PRDUCT": 1,
+          "PRICEMULTIPLY": 1,
+          "PRICES": 2,
+          "PROD": 2,
+          "PRODUCT": 1,
+          "PRODYCT": 1,
+          "QUANITY": 1,
+          "SM": 1,
+          "SMM": 3,
+          "SOM": 2,
+          "SQRT": 1,
+          "SUM": 132,
+          "SUMA": 5,
+          "SUMAB": 1,
+          "SUMAPRODUCT": 1,
+          "SUME": 1,
+          "SUMIF": 11,
+          "SUMIFT": 1,
+          "SUMM": 67,
+          "SUMMA": 1,
+          "SUMPRICESC": 1,
+          "SUMPROD": 1,
+          "SUMQ": 1,
+          "SUMQUOTE": 1,
+          "SUMS": 2,
+          "SUMX": 5,
+          "SUMZ": 1,
+          "SUM_PRODUCT": 1,
+          "TEMPERATURE": 1,
+          "UNKOWN_FUNC": 1,
+          "UNRECOGNIZEDFUNCTION": 1,
+          "VAT": 1,
+          "VLOOKUP": 142
+        },
+        "call_count": {
+          "ADD": 2,
+          "AVE": 7,
+          "AVERAG": 4,
+          "AVERAGE": 7,
+          "AVERAGEI": 1,
+          "AVERAGEIF": 1,
+          "AVEREAGE": 1,
+          "AVEREG": 1,
+          "AVERG": 1,
+          "AVERGAE": 2,
+          "AVERGAGE": 1,
+          "AVERGE": 1,
+          "AVG": 4,
+          "AVGERAGE": 1,
+          "AVRAGE": 1,
+          "BUNOS": 1,
+          "COMISSION": 1,
+          "COUNTIF": 1,
+          "FAC": 1,
+          "FACT": 2,
+          "IF": 7,
+          "IFERROR": 2,
+          "INDEX": 7,
+          "MATCH": 8,
+          "MAXIMUM": 2,
+          "MIN": 4,
+          "MULTIPLY": 1,
+          "PRCE": 1,
+          "PRD": 1,
+          "PRDCT": 1,
+          "PRDUCT": 1,
+          "PRICEMULTIPLY": 1,
+          "PRICES": 2,
+          "PROD": 2,
+          "PRODUCT": 2,
+          "PRODYCT": 3,
+          "QUANITY": 1,
+          "SM": 1,
+          "SMM": 3,
+          "SOM": 2,
+          "SQRT": 1,
+          "SUM": 143,
+          "SUMA": 5,
+          "SUMAB": 1,
+          "SUMAPRODUCT": 1,
+          "SUME": 1,
+          "SUMIF": 11,
+          "SUMIFT": 1,
+          "SUMM": 67,
+          "SUMMA": 1,
+          "SUMPRICESC": 1,
+          "SUMPROD": 1,
+          "SUMQ": 1,
+          "SUMQUOTE": 1,
+          "SUMS": 2,
+          "SUMX": 5,
+          "SUMZ": 1,
+          "SUM_PRODUCT": 1,
+          "TEMPERATURE": 1,
+          "UNKOWN_FUNC": 1,
+          "UNRECOGNIZEDFUNCTION": 1,
+          "VAT": 1,
+          "VLOOKUP": 143
+        }
+      },
+      "correct_functions": {
+        "formula_count": {
+          "AVERAGE": 32,
+          "AVERAGEIF": 1,
+          "COUNTIF": 2,
+          "FACT": 1,
+          "IF": 241,
+          "IFERROR": 66,
+          "IFNA": 3,
+          "INDEX": 7,
+          "ISNUMBER": 9,
+          "LEFT": 1,
+          "LEN": 1,
+          "MATCH": 8,
+          "MAX": 3,
+          "MIN": 4,
+          "NA": 2,
+          "PI": 1,
+          "PRICE": 1,
+          "PRODUCT": 6,
+          "SQRT": 1,
+          "SUM": 203,
+          "SUMIF": 12,
+          "SUMPRODUCT": 17,
+          "VALUE": 20,
+          "VLOOKUP": 142
+        },
+        "call_count": {
+          "AVERAGE": 32,
+          "AVERAGEIF": 1,
+          "COUNTIF": 3,
+          "FACT": 3,
+          "IF": 263,
+          "IFERROR": 75,
+          "IFNA": 3,
+          "INDEX": 7,
+          "ISNUMBER": 9,
+          "LEFT": 1,
+          "LEN": 1,
+          "MATCH": 8,
+          "MAX": 3,
+          "MIN": 8,
+          "NA": 2,
+          "PI": 1,
+          "PRICE": 1,
+          "PRODUCT": 10,
+          "SQRT": 1,
+          "SUM": 227,
+          "SUMIF": 12,
+          "SUMPRODUCT": 17,
+          "VALUE": 20,
+          "VLOOKUP": 143
+        }
+      },
+      "formula_without_equals": {
+        "faulty_formula": 120,
+        "correct_formula": 123
+      },
+      "unique_tables": 595,
+      "is_valid": {
+        "True": 618
+      }
+    },
+    "seed": {
+      "n": 59,
+      "fields": {
+        "annotator(s) 1": {
+          "present": 31,
+          "nonempty": 31
+        },
+        "correct_formula": {
+          "present": 59,
+          "nonempty": 59
+        },
+        "correct_formula_info": {
+          "present": 52,
+          "nonempty": 49
+        },
+        "data": {
+          "present": 59,
+          "nonempty": 59
+        },
+        "faulty_formula": {
+          "present": 59,
+          "nonempty": 59
+        },
+        "faulty_formula_cell_location": {
+          "present": 59,
+          "nonempty": 49
+        },
+        "faulty_formula_info": {
+          "present": 52,
+          "nonempty": 49
+        },
+        "formula_difficulty_level": {
+          "present": 59,
+          "nonempty": 4
+        },
+        "id_in_seed_data_file": {
+          "present": 59,
+          "nonempty": 59
+        },
+        "localized_data": {
+          "present": 59,
+          "nonempty": 0
+        },
+        "localized_opt_id": {
+          "present": 59,
+          "nonempty": 0
+        },
+        "localized_output_values": {
+          "present": 59,
+          "nonempty": 0
+        },
+        "metadata": {
+          "present": 59,
+          "nonempty": 0
+        },
+        "pound_errors": {
+          "present": 59,
+          "nonempty": 0
+        },
+        "runtime_errors": {
+          "present": 59,
+          "nonempty": 59
+        },
+        "second verdict": {
+          "present": 10,
+          "nonempty": 10
+        },
+        "second_verdict": {
+          "present": 24,
+          "nonempty": 24
+        },
+        "utterance": {
+          "present": 59,
+          "nonempty": 59
+        },
+        "verdict": {
+          "present": 38,
+          "nonempty": 38
+        }
+      },
+      "data_fields": {
+        "context": {
+          "present": 59,
+          "nonempty": 58
+        },
+        "input_column_names": {
+          "present": 59,
+          "nonempty": 0
+        },
+        "other_data": {
+          "present": 59,
+          "nonempty": 0
+        },
+        "prefix": {
+          "present": 59,
+          "nonempty": 0
+        },
+        "query": {
+          "present": 59,
+          "nonempty": 0
+        },
+        "sheetNames": {
+          "present": 59,
+          "nonempty": 59
+        },
+        "sheets": {
+          "present": 59,
+          "nonempty": 59
+        },
+        "table": {
+          "present": 59,
+          "nonempty": 0
+        },
+        "target_column_name": {
+          "present": 59,
+          "nonempty": 0
+        },
+        "target_output_values": {
+          "present": 59,
+          "nonempty": 0
+        }
+      },
+      "errors": {
+        "#N/A": 24,
+        "#REF!": 1,
+        "#VALUE!": 26,
+        "#DIV/0!": 6,
+        "#NAME?": 2
+      },
+      "cell_types": {
+        "s": 1638,
+        "n": 1710,
+        "z": 2716,
+        "e": 278
+      },
+      "num_nan": 0,
+      "sheet_counts": {
+        "1": 58,
+        "2": 1
+      },
+      "faulty_functions": {
+        "formula_count": {
+          "ADDRESS": 1,
+          "AND": 3,
+          "AVERAGE": 1,
+          "AVERAGEIFS": 2,
+          "CHAR": 2,
+          "COUNTIF": 3,
+          "FIND": 4,
+          "HLOOKUP": 1,
+          "IF": 16,
+          "IFERROR": 1,
+          "IFS": 2,
+          "INDEX": 10,
+          "INT": 1,
+          "ISEVEN": 1,
+          "ISNUMBER": 1,
+          "ISODD": 1,
+          "LEFT": 5,
+          "LEN": 1,
+          "LOOKUP": 3,
+          "MATCH": 13,
+          "MAX": 1,
+          "MID": 4,
+          "MIN": 3,
+          "NETWORKDAYS": 1,
+          "OFFSET": 1,
+          "OR": 1,
+          "RIGHT": 1,
+          "ROUND": 2,
+          "SEARCH": 1,
+          "SEARCHARR": 1,
+          "SQRT": 1,
+          "SUBSTITUTE": 1,
+          "SUM": 4,
+          "SUMIFS": 1,
+          "TXTJN": 1,
+          "VALUE": 1,
+          "VLOOKUP": 7,
+          "YEAR": 1
+        },
+        "call_count": {
+          "ADDRESS": 2,
+          "AND": 13,
+          "AVERAGE": 1,
+          "AVERAGEIFS": 2,
+          "CHAR": 5,
+          "COUNTIF": 3,
+          "FIND": 9,
+          "HLOOKUP": 2,
+          "IF": 35,
+          "IFERROR": 1,
+          "IFS": 10,
+          "INDEX": 12,
+          "INT": 1,
+          "ISEVEN": 1,
+          "ISNUMBER": 1,
+          "ISODD": 1,
+          "LEFT": 8,
+          "LEN": 1,
+          "LOOKUP": 3,
+          "MATCH": 15,
+          "MAX": 4,
+          "MID": 5,
+          "MIN": 6,
+          "NETWORKDAYS": 4,
+          "OFFSET": 1,
+          "OR": 9,
+          "RIGHT": 1,
+          "ROUND": 4,
+          "SEARCH": 1,
+          "SEARCHARR": 1,
+          "SQRT": 1,
+          "SUBSTITUTE": 2,
+          "SUM": 6,
+          "SUMIFS": 1,
+          "TXTJN": 1,
+          "VALUE": 4,
+          "VLOOKUP": 7,
+          "YEAR": 1
+        }
+      },
+      "correct_functions": {
+        "formula_count": {
+          "ADDRESS": 1,
+          "AGGREGATE": 1,
+          "AND": 4,
+          "AVERAGE": 2,
+          "AVERAGEIFS": 1,
+          "CLEAN": 1,
+          "CONCAT": 1,
+          "COUNT": 1,
+          "COUNTA": 2,
+          "COUNTIF": 6,
+          "FIND": 2,
+          "HLOOKUP": 1,
+          "IF": 25,
+          "IFERROR": 11,
+          "IFNA": 1,
+          "INDEX": 10,
+          "INDIRECT": 2,
+          "INT": 1,
+          "ISBLANK": 1,
+          "ISEVEN": 1,
+          "ISNA": 1,
+          "ISNUMBER": 4,
+          "ISODD": 1,
+          "LEFT": 3,
+          "LEN": 1,
+          "LOOKUP": 3,
+          "MATCH": 12,
+          "MAX": 3,
+          "MID": 3,
+          "MIN": 4,
+          "N": 1,
+          "NETWORKDAYS": 1,
+          "OFFSET": 1,
+          "OR": 1,
+          "REPT": 1,
+          "RIGHT": 1,
+          "ROUND": 2,
+          "ROW": 2,
+          "SEARCH": 4,
+          "SIGN": 1,
+          "SQRT": 1,
+          "SUBSTITUTE": 4,
+          "SUM": 9,
+          "SUMIFS": 1,
+          "SUMPRODUCT": 1,
+          "TEXT": 1,
+          "TEXTJOIN": 2,
+          "TRIM": 1,
+          "VLOOKUP": 6,
+          "YEAR": 1
+        },
+        "call_count": {
+          "ADDRESS": 2,
+          "AGGREGATE": 1,
+          "AND": 12,
+          "AVERAGE": 2,
+          "AVERAGEIFS": 1,
+          "CLEAN": 1,
+          "CONCAT": 1,
+          "COUNT": 1,
+          "COUNTA": 2,
+          "COUNTIF": 6,
+          "FIND": 8,
+          "HLOOKUP": 1,
+          "IF": 51,
+          "IFERROR": 14,
+          "IFNA": 1,
+          "INDEX": 11,
+          "INDIRECT": 2,
+          "INT": 1,
+          "ISBLANK": 1,
+          "ISEVEN": 1,
+          "ISNA": 1,
+          "ISNUMBER": 4,
+          "ISODD": 1,
+          "LEFT": 4,
+          "LEN": 1,
+          "LOOKUP": 3,
+          "MATCH": 14,
+          "MAX": 6,
+          "MID": 6,
+          "MIN": 5,
+          "N": 4,
+          "NETWORKDAYS": 4,
+          "OFFSET": 1,
+          "OR": 1,
+          "REPT": 1,
+          "RIGHT": 1,
+          "ROUND": 5,
+          "ROW": 3,
+          "SEARCH": 4,
+          "SIGN": 1,
+          "SQRT": 1,
+          "SUBSTITUTE": 14,
+          "SUM": 13,
+          "SUMIFS": 1,
+          "SUMPRODUCT": 1,
+          "TEXT": 1,
+          "TEXTJOIN": 2,
+          "TRIM": 2,
+          "VLOOKUP": 7,
+          "YEAR": 1
+        }
+      },
+      "formula_without_equals": {
+        "faulty_formula": 52,
+        "correct_formula": 52
+      }
+    }
+  },
+  "nl2formula": {
+    "train": {
+      "tables": 15475,
+      "unique_names": 15475,
+      "pairs": 52203,
+      "group_fields": {
+        "Table": {
+          "present": 15475,
+          "nonempty": 15475
+        },
+        "TableName": {
+          "present": 15475,
+          "nonempty": 15475
+        },
+        "t5Formulas": {
+          "present": 15475,
+          "nonempty": 15475
+        }
+      },
+      "question_fields": {
+        "Formula": {
+          "present": 52203,
+          "nonempty": 52203
+        },
+        "Formula2": {
+          "present": 52203,
+          "nonempty": 52203
+        },
+        "Funcs": {
+          "present": 52203,
+          "nonempty": 52203
+        },
+        "Level": {
+          "present": 52203,
+          "nonempty": 52203
+        },
+        "Question": {
+          "present": 52203,
+          "nonempty": 52203
+        },
+        "Tokens": {
+          "present": 52203,
+          "nonempty": 52203
+        }
+      },
+      "functions": {
+        "formula_count": {
+          "AVERAGE": 1147,
+          "AVERAGEIFS": 281,
+          "AVERAGEX": 155,
+          "CHOOSE": 209,
+          "CHOOSECOLS": 30728,
+          "COUNTX": 51,
+          "DATE": 15,
+          "DCOUNTX": 280,
+          "FILTER": 45026,
+          "HSTACK": 764,
+          "IFERROR": 2,
+          "INDEX": 70,
+          "ISBLANK": 21,
+          "ISNA": 223,
+          "LEFT": 12,
+          "LEN": 12,
+          "LET": 5284,
+          "MAX": 1518,
+          "MAXIFS": 517,
+          "MAXX": 145,
+          "MEDIAN": 4,
+          "MEDIANX": 124,
+          "MIN": 1514,
+          "MINIFS": 546,
+          "MINX": 123,
+          "NOT": 223,
+          "ROWS": 2374,
+          "SEARCH": 2,
+          "SEQUENCE": 80,
+          "SORT": 1099,
+          "SORTBY": 220,
+          "SUM": 5115,
+          "SUMIFS": 2611,
+          "SUMMARIZE": 6184,
+          "SUMX": 5402,
+          "TAKE": 808,
+          "UNIQUE": 28258,
+          "XLOOKUP": 223,
+          "YEAR": 94
+        },
+        "call_count": {
+          "AVERAGE": 1167,
+          "AVERAGEIFS": 281,
+          "AVERAGEX": 158,
+          "CHOOSE": 209,
+          "CHOOSECOLS": 35228,
+          "COUNTX": 51,
+          "DATE": 19,
+          "DCOUNTX": 280,
+          "FILTER": 47032,
+          "HSTACK": 765,
+          "IFERROR": 3,
+          "INDEX": 70,
+          "ISBLANK": 21,
+          "ISNA": 223,
+          "LEFT": 12,
+          "LEN": 12,
+          "LET": 7163,
+          "MAX": 1518,
+          "MAXIFS": 517,
+          "MAXX": 145,
+          "MEDIAN": 4,
+          "MEDIANX": 129,
+          "MIN": 1516,
+          "MINIFS": 546,
+          "MINX": 126,
+          "NOT": 223,
+          "ROWS": 2389,
+          "SEARCH": 3,
+          "SEQUENCE": 80,
+          "SORT": 1099,
+          "SORTBY": 220,
+          "SUM": 5144,
+          "SUMIFS": 2611,
+          "SUMMARIZE": 6184,
+          "SUMX": 5996,
+          "TAKE": 808,
+          "UNIQUE": 28314,
+          "XLOOKUP": 223,
+          "YEAR": 118
+        }
+      },
+      "level": {
+        "easy": 18972,
+        "hard": 6116,
+        "medium": 27115
+      },
+      "custom_family": 6184,
+      "without_equals": 52203,
+      "cell_types": {
+        "str": 1332310
+      }
+    },
+    "valid": {
+      "tables": 1555,
+      "unique_names": 1555,
+      "pairs": 5083,
+      "group_fields": {
+        "Table": {
+          "present": 1555,
+          "nonempty": 1555
+        },
+        "TableName": {
+          "present": 1555,
+          "nonempty": 1555
+        },
+        "t5Formulas": {
+          "present": 1555,
+          "nonempty": 1555
+        }
+      },
+      "question_fields": {
+        "Formula": {
+          "present": 5083,
+          "nonempty": 5083
+        },
+        "Formula2": {
+          "present": 5083,
+          "nonempty": 5083
+        },
+        "Funcs": {
+          "present": 5083,
+          "nonempty": 5083
+        },
+        "Level": {
+          "present": 5083,
+          "nonempty": 5083
+        },
+        "Question": {
+          "present": 5083,
+          "nonempty": 5083
+        },
+        "Tokens": {
+          "present": 5083,
+          "nonempty": 5083
+        }
+      },
+      "functions": {
+        "formula_count": {
+          "AVERAGE": 101,
+          "AVERAGEIFS": 26,
+          "AVERAGEX": 7,
+          "CHOOSE": 10,
+          "CHOOSECOLS": 3089,
+          "COUNTX": 6,
+          "DCOUNTX": 27,
+          "FILTER": 4431,
+          "HSTACK": 33,
+          "INDEX": 2,
+          "ISNA": 5,
+          "LEFT": 2,
+          "LEN": 2,
+          "LET": 509,
+          "MAX": 136,
+          "MAXIFS": 55,
+          "MAXX": 3,
+          "MEDIANX": 1,
+          "MIN": 151,
+          "MINIFS": 56,
+          "MINX": 5,
+          "NOT": 5,
+          "ROWS": 195,
+          "SEQUENCE": 7,
+          "SORT": 52,
+          "SORTBY": 18,
+          "SUM": 510,
+          "SUMIFS": 307,
+          "SUMMARIZE": 553,
+          "SUMX": 505,
+          "TAKE": 39,
+          "UNIQUE": 2775,
+          "XLOOKUP": 5,
+          "YEAR": 10
+        },
+        "call_count": {
+          "AVERAGE": 101,
+          "AVERAGEIFS": 26,
+          "AVERAGEX": 7,
+          "CHOOSE": 10,
+          "CHOOSECOLS": 3621,
+          "COUNTX": 6,
+          "DCOUNTX": 27,
+          "FILTER": 4641,
+          "HSTACK": 33,
+          "INDEX": 2,
+          "ISNA": 5,
+          "LEFT": 2,
+          "LEN": 2,
+          "LET": 716,
+          "MAX": 136,
+          "MAXIFS": 55,
+          "MAXX": 3,
+          "MEDIANX": 1,
+          "MIN": 151,
+          "MINIFS": 56,
+          "MINX": 5,
+          "NOT": 5,
+          "ROWS": 195,
+          "SEQUENCE": 7,
+          "SORT": 52,
+          "SORTBY": 18,
+          "SUM": 510,
+          "SUMIFS": 307,
+          "SUMMARIZE": 553,
+          "SUMX": 594,
+          "TAKE": 39,
+          "UNIQUE": 2776,
+          "XLOOKUP": 5,
+          "YEAR": 11
+        }
+      },
+      "level": {
+        "easy": 1811,
+        "medium": 2727,
+        "hard": 545
+      },
+      "custom_family": 553,
+      "without_equals": 5083,
+      "cell_types": {
+        "str": 136720
+      }
+    },
+    "test": {
+      "tables": 3136,
+      "unique_names": 3136,
+      "pairs": 10111,
+      "group_fields": {
+        "Table": {
+          "present": 3136,
+          "nonempty": 3136
+        },
+        "TableName": {
+          "present": 3136,
+          "nonempty": 3136
+        },
+        "t5Formulas": {
+          "present": 3136,
+          "nonempty": 3136
+        }
+      },
+      "question_fields": {
+        "Formula": {
+          "present": 10111,
+          "nonempty": 10111
+        },
+        "Formula2": {
+          "present": 10111,
+          "nonempty": 10111
+        },
+        "Funcs": {
+          "present": 10111,
+          "nonempty": 10111
+        },
+        "Level": {
+          "present": 10111,
+          "nonempty": 10111
+        },
+        "Question": {
+          "present": 10111,
+          "nonempty": 10111
+        },
+        "Tokens": {
+          "present": 10111,
+          "nonempty": 10111
+        }
+      },
+      "functions": {
+        "formula_count": {
+          "AVERAGE": 209,
+          "AVERAGEIFS": 51,
+          "AVERAGEX": 12,
+          "CHOOSE": 40,
+          "CHOOSECOLS": 5515,
+          "COUNTX": 14,
+          "DCOUNTX": 21,
+          "FILTER": 8034,
+          "HSTACK": 139,
+          "INDEX": 8,
+          "ISBLANK": 1,
+          "ISNA": 34,
+          "LEFT": 1,
+          "LEN": 1,
+          "LET": 912,
+          "MAX": 266,
+          "MAXIFS": 97,
+          "MAXX": 6,
+          "MEDIANX": 7,
+          "MIN": 276,
+          "MINIFS": 78,
+          "MINX": 10,
+          "NOT": 34,
+          "ROWS": 404,
+          "SEQUENCE": 9,
+          "SORT": 140,
+          "SORTBY": 26,
+          "SUM": 888,
+          "SUMIFS": 495,
+          "SUMMARIZE": 995,
+          "SUMX": 934,
+          "TAKE": 107,
+          "UNIQUE": 5108,
+          "XLOOKUP": 34,
+          "YEAR": 7
+        },
+        "call_count": {
+          "AVERAGE": 209,
+          "AVERAGEIFS": 51,
+          "AVERAGEX": 14,
+          "CHOOSE": 40,
+          "CHOOSECOLS": 6231,
+          "COUNTX": 14,
+          "DCOUNTX": 21,
+          "FILTER": 8361,
+          "HSTACK": 139,
+          "INDEX": 8,
+          "ISBLANK": 1,
+          "ISNA": 34,
+          "LEFT": 1,
+          "LEN": 1,
+          "LET": 1213,
+          "MAX": 266,
+          "MAXIFS": 97,
+          "MAXX": 7,
+          "MEDIANX": 7,
+          "MIN": 276,
+          "MINIFS": 78,
+          "MINX": 11,
+          "NOT": 34,
+          "ROWS": 406,
+          "SEQUENCE": 9,
+          "SORT": 140,
+          "SORTBY": 26,
+          "SUM": 895,
+          "SUMIFS": 495,
+          "SUMMARIZE": 995,
+          "SUMX": 1026,
+          "TAKE": 107,
+          "UNIQUE": 5113,
+          "XLOOKUP": 34,
+          "YEAR": 9
+        }
+      },
+      "level": {
+        "easy": 3332,
+        "medium": 4900,
+        "hard": 1019,
+        "Calculation": 860
+      },
+      "custom_family": 995,
+      "without_equals": 10111,
+      "cell_types": {
+        "str": 260202
+      }
+    }
+  },
+  "split_overlap": {
+    "train-valid": {
+      "TableName": 0,
+      "Table_sha256": 18
+    },
+    "train-test": {
+      "TableName": 0,
+      "Table_sha256": 35
+    },
+    "valid-test": {
+      "TableName": 0,
+      "Table_sha256": 4
+    }
+  },
+  "nl_unique_names": 20166
+}

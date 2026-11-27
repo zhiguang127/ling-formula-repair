@@ -1,0 +1,6 @@
+{
+  "name": "ling-formula-repair-executor",
+  "version": "0.1.0",
+  "private": true,
+  "dependencies": {"hyperformula": "3.5.0"}
+}

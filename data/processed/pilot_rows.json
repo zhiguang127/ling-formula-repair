@@ -1,0 +1,1504 @@
+[
+  {
+    "id": "forep:547",
+    "error": "#DIV/0!",
+    "target": "Z100",
+    "target_source": "scratch_outside_table",
+    "bad": "=D7/B7",
+    "gold": "=IF(B7<>0, D7/B7, \"\")",
+    "bad_result": {
+      "status": "ok",
+      "value": 0,
+      "error_type": null,
+      "elapsed_ms": 196.925,
+      "engine_ms": 0.26,
+      "table_loaded": true,
+      "detail": "",
+      "unsupported": [],
+      "engine": "HyperFormula 3.5.0"
+    },
+    "gold_result": {
+      "status": "ok",
+      "value": 0,
+      "error_type": null,
+      "elapsed_ms": 193.644,
+      "engine_ms": 1.713,
+      "table_loaded": true,
+      "detail": "",
+      "unsupported": [],
+      "engine": "HyperFormula 3.5.0"
+    }
+  },
+  {
+    "id": "forep:563",
+    "error": "#N/A",
+    "target": "Z100",
+    "target_source": "scratch_outside_table",
+    "bad": "=VLOOKUP(1003, A2:D3, 2, FALSE)",
+    "gold": "=IFNA(VLOOKUP(1003, A2:D3, 2, FALSE),\"Not Found\")",
+    "bad_result": {
+      "status": "excel_error",
+      "value": null,
+      "error_type": "#N/A",
+      "elapsed_ms": 197.577,
+      "engine_ms": 2.175,
+      "table_loaded": true,
+      "detail": "Value not found.",
+      "unsupported": [],
+      "engine": "HyperFormula 3.5.0"
+    },
+    "gold_result": {
+      "status": "ok",
+      "value": "Not Found",
+      "error_type": null,
+      "elapsed_ms": 190.349,
+      "engine_ms": 2.393,
+      "table_loaded": true,
+      "detail": "",
+      "unsupported": [],
+      "engine": "HyperFormula 3.5.0"
+    }
+  },
+  {
+    "id": "forep:209",
+    "error": "#NAME?",
+    "target": "Z100",
+    "target_source": "scratch_outside_table",
+    "bad": "=SUMM(B2:D2)",
+    "gold": "=SUM(B2:D2)",
+    "bad_result": {
+      "status": "excel_error",
+      "value": null,
+      "error_type": "#NAME?",
+      "elapsed_ms": 195.821,
+      "engine_ms": 1.47,
+      "table_loaded": true,
+      "detail": "Function name SUMM not recognized.",
+      "unsupported": [],
+      "engine": "HyperFormula 3.5.0"
+    },
+    "gold_result": {
+      "status": "ok",
+      "value": 1800,
+      "error_type": null,
+      "elapsed_ms": 191.686,
+      "engine_ms": 1.404,
+      "table_loaded": true,
+      "detail": "",
+      "unsupported": [],
+      "engine": "HyperFormula 3.5.0"
+    }
+  },
+  {
+    "id": "forep:247",
+    "error": "#REF!",
+    "target": "Z100",
+    "target_source": "scratch_outside_table",
+    "bad": "=SUM(B2, C2, #REF!)",
+    "gold": "=SUM(B2, C2)",
+    "bad_result": {
+      "status": "excel_error",
+      "value": null,
+      "error_type": "#REF!",
+      "elapsed_ms": 182.604,
+      "engine_ms": 1.258,
+      "table_loaded": true,
+      "detail": "",
+      "unsupported": [],
+      "engine": "HyperFormula 3.5.0"
+    },
+    "gold_result": {
+      "status": "ok",
+      "value": 31.2,
+      "error_type": null,
+      "elapsed_ms": 177.736,
+      "engine_ms": 1.062,
+      "table_loaded": true,
+      "detail": "",
+      "unsupported": [],
+      "engine": "HyperFormula 3.5.0"
+    }
+  },
+  {
+    "id": "forep:352",
+    "error": "#VALUE!",
+    "target": "Z100",
+    "target_source": "scratch_outside_table",
+    "bad": "=SUM(B2*C2, B3*C3)",
+    "gold": "=SUM(B2*C2, IFERROR(VALUE(B3)*C3, 0))",
+    "bad_result": {
+      "status": "excel_error",
+      "value": null,
+      "error_type": "#VALUE!",
+      "elapsed_ms": 184.318,
+      "engine_ms": 1.516,
+      "table_loaded": true,
+      "detail": "Value cannot be coerced to number.",
+      "unsupported": [],
+      "engine": "HyperFormula 3.5.0"
+    },
+    "gold_result": {
+      "status": "ok",
+      "value": 15,
+      "error_type": null,
+      "elapsed_ms": 180.343,
+      "engine_ms": 1.768,
+      "table_loaded": true,
+      "detail": "",
+      "unsupported": [],
+      "engine": "HyperFormula 3.5.0"
+    }
+  },
+  {
+    "id": "forep:123",
+    "error": "#DIV/0!",
+    "target": "Z100",
+    "target_source": "scratch_outside_table",
+    "bad": "C4/B4",
+    "gold": "IF(B4=0, \"\", C4/B4)",
+    "bad_result": {
+      "status": "excel_error",
+      "value": null,
+      "error_type": "#DIV/0!",
+      "elapsed_ms": 181.891,
+      "engine_ms": 1.353,
+      "table_loaded": true,
+      "detail": "",
+      "unsupported": [],
+      "engine": "HyperFormula 3.5.0"
+    },
+    "gold_result": {
+      "status": "ok",
+      "value": "",
+      "error_type": null,
+      "elapsed_ms": 179.731,
+      "engine_ms": 1.484,
+      "table_loaded": true,
+      "detail": "",
+      "unsupported": [],
+      "engine": "HyperFormula 3.5.0"
+    }
+  },
+  {
+    "id": "forep:293",
+    "error": "#N/A",
+    "target": "Z100",
+    "target_source": "scratch_outside_table",
+    "bad": "VLOOKUP(\"Product D\", A2:C4, 2, FALSE)",
+    "gold": "IFERROR(VLOOKUP(\"Product D\", A2:C4, 2, FALSE), \"\")",
+    "bad_result": {
+      "status": "excel_error",
+      "value": null,
+      "error_type": "#N/A",
+      "elapsed_ms": 182.252,
+      "engine_ms": 2.066,
+      "table_loaded": true,
+      "detail": "Value not found.",
+      "unsupported": [],
+      "engine": "HyperFormula 3.5.0"
+    },
+    "gold_result": {
+      "status": "ok",
+      "value": "",
+      "error_type": null,
+      "elapsed_ms": 177.244,
+      "engine_ms": 2.041,
+      "table_loaded": true,
+      "detail": "",
+      "unsupported": [],
+      "engine": "HyperFormula 3.5.0"
+    }
+  },
+  {
+    "id": "forep:577",
+    "error": "#NAME?",
+    "target": "Z100",
+    "target_source": "scratch_outside_table",
+    "bad": "=SUMIF(B2:B4, \">=90\", B2:B4) + UNKOWN_FUNC(A2:A4)",
+    "gold": "=SUMIF(B2:B4, \">=90\", B2:B4) + COUNTIF(A2:A4, \"*\")",
+    "bad_result": {
+      "status": "excel_error",
+      "value": null,
+      "error_type": "#NAME?",
+      "elapsed_ms": 186.259,
+      "engine_ms": 2.587,
+      "table_loaded": true,
+      "detail": "Function name UNKOWN_FUNC not recognized.",
+      "unsupported": [],
+      "engine": "HyperFormula 3.5.0"
+    },
+    "gold_result": {
+      "status": "ok",
+      "value": 188,
+      "error_type": null,
+      "elapsed_ms": 185.775,
+      "engine_ms": 3.362,
+      "table_loaded": true,
+      "detail": "",
+      "unsupported": [],
+      "engine": "HyperFormula 3.5.0"
+    }
+  },
+  {
+    "id": "forep:452",
+    "error": "#REF!",
+    "target": "Z100",
+    "target_source": "scratch_outside_table",
+    "bad": "=B2-#REF!+C2",
+    "gold": "=B2-D2+C2",
+    "bad_result": {
+      "status": "excel_error",
+      "value": null,
+      "error_type": "#REF!",
+      "elapsed_ms": 224.175,
+      "engine_ms": 1.069,
+      "table_loaded": true,
+      "detail": "",
+      "unsupported": [],
+      "engine": "HyperFormula 3.5.0"
+    },
+    "gold_result": {
+      "status": "ok",
+      "value": 1100,
+      "error_type": null,
+      "elapsed_ms": 173.973,
+      "engine_ms": 1.092,
+      "table_loaded": true,
+      "detail": "",
+      "unsupported": [],
+      "engine": "HyperFormula 3.5.0"
+    }
+  },
+  {
+    "id": "forep:71",
+    "error": "#VALUE!",
+    "target": "Z100",
+    "target_source": "scratch_outside_table",
+    "bad": "=A1+B1+C1+D1",
+    "gold": "=A1+B1+D1",
+    "bad_result": {
+      "status": "excel_error",
+      "value": null,
+      "error_type": "#VALUE!",
+      "elapsed_ms": 185.695,
+      "engine_ms": 1.461,
+      "table_loaded": true,
+      "detail": "Value cannot be coerced to number.",
+      "unsupported": [],
+      "engine": "HyperFormula 3.5.0"
+    },
+    "gold_result": {
+      "status": "ok",
+      "value": 70,
+      "error_type": null,
+      "elapsed_ms": 179.577,
+      "engine_ms": 1.036,
+      "table_loaded": true,
+      "detail": "",
+      "unsupported": [],
+      "engine": "HyperFormula 3.5.0"
+    }
+  },
+  {
+    "id": "forep:464",
+    "error": "#DIV/0!",
+    "target": "Z100",
+    "target_source": "scratch_outside_table",
+    "bad": "=A2/C2",
+    "gold": "=IF(C2=0, \"\", A2/C2)",
+    "bad_result": {
+      "status": "excel_error",
+      "value": null,
+      "error_type": "#DIV/0!",
+      "elapsed_ms": 169.831,
+      "engine_ms": 1.31,
+      "table_loaded": true,
+      "detail": "",
+      "unsupported": [],
+      "engine": "HyperFormula 3.5.0"
+    },
+    "gold_result": {
+      "status": "ok",
+      "value": "",
+      "error_type": null,
+      "elapsed_ms": 173.52,
+      "engine_ms": 1.442,
+      "table_loaded": true,
+      "detail": "",
+      "unsupported": [],
+      "engine": "HyperFormula 3.5.0"
+    }
+  },
+  {
+    "id": "forep:77",
+    "error": "#N/A",
+    "target": "Z100",
+    "target_source": "scratch_outside_table",
+    "bad": "VLOOKUP(104, A2:C4, 2, FALSE)",
+    "gold": "VLOOKUP(102, A2:C4, 2, FALSE)",
+    "bad_result": {
+      "status": "excel_error",
+      "value": null,
+      "error_type": "#N/A",
+      "elapsed_ms": 173.351,
+      "engine_ms": 2.598,
+      "table_loaded": true,
+      "detail": "Value not found.",
+      "unsupported": [],
+      "engine": "HyperFormula 3.5.0"
+    },
+    "gold_result": {
+      "status": "ok",
+      "value": "Tablet",
+      "error_type": null,
+      "elapsed_ms": 170.187,
+      "engine_ms": 2.19,
+      "table_loaded": true,
+      "detail": "",
+      "unsupported": [],
+      "engine": "HyperFormula 3.5.0"
+    }
+  },
+  {
+    "id": "forep:305",
+    "error": "#NAME?",
+    "target": "Z100",
+    "target_source": "scratch_outside_table",
+    "bad": "=SUMM(B2, B3)",
+    "gold": "=SUM(B2, B3)",
+    "bad_result": {
+      "status": "excel_error",
+      "value": null,
+      "error_type": "#NAME?",
+      "elapsed_ms": 189.802,
+      "engine_ms": 1.432,
+      "table_loaded": true,
+      "detail": "Function name SUMM not recognized.",
+      "unsupported": [],
+      "engine": "HyperFormula 3.5.0"
+    },
+    "gold_result": {
+      "status": "ok",
+      "value": 3.5,
+      "error_type": null,
+      "elapsed_ms": 178.925,
+      "engine_ms": 1.03,
+      "table_loaded": true,
+      "detail": "",
+      "unsupported": [],
+      "engine": "HyperFormula 3.5.0"
+    }
+  },
+  {
+    "id": "forep:372",
+    "error": "#REF!",
+    "target": "Z100",
+    "target_source": "scratch_outside_table",
+    "bad": "=VLOOKUP(\"John\",A2:E4,6,FALSE)",
+    "gold": "=VLOOKUP(\"John\",A2:E4,5,FALSE)",
+    "bad_result": {
+      "status": "excel_error",
+      "value": null,
+      "error_type": "#REF!",
+      "elapsed_ms": 195.969,
+      "engine_ms": 2.179,
+      "table_loaded": true,
+      "detail": "Index too large.",
+      "unsupported": [],
+      "engine": "HyperFormula 3.5.0"
+    },
+    "gold_result": {
+      "status": "ok",
+      "value": 5000,
+      "error_type": null,
+      "elapsed_ms": 177.401,
+      "engine_ms": 2.04,
+      "table_loaded": true,
+      "detail": "",
+      "unsupported": [],
+      "engine": "HyperFormula 3.5.0"
+    }
+  },
+  {
+    "id": "forep:4",
+    "error": "#VALUE!",
+    "target": "Z100",
+    "target_source": "scratch_outside_table",
+    "bad": "=SUM(B2*C2, B3*C3, B4*C4, \"text\")",
+    "gold": "=SUM(B2*C2, B3*C3, B4*C4)",
+    "bad_result": {
+      "status": "excel_error",
+      "value": null,
+      "error_type": "#VALUE!",
+      "elapsed_ms": 174.689,
+      "engine_ms": 1.676,
+      "table_loaded": true,
+      "detail": "Value cannot be coerced to number.",
+      "unsupported": [],
+      "engine": "HyperFormula 3.5.0"
+    },
+    "gold_result": {
+      "status": "ok",
+      "value": 179,
+      "error_type": null,
+      "elapsed_ms": 177.057,
+      "engine_ms": 1.723,
+      "table_loaded": true,
+      "detail": "",
+      "unsupported": [],
+      "engine": "HyperFormula 3.5.0"
+    }
+  },
+  {
+    "id": "forep:43",
+    "error": "#DIV/0!",
+    "target": "Z100",
+    "target_source": "scratch_outside_table",
+    "bad": "=B2*C2/B2",
+    "gold": "=IF(B2=0,0,B2*C2/B2)",
+    "bad_result": {
+      "status": "excel_error",
+      "value": null,
+      "error_type": "#DIV/0!",
+      "elapsed_ms": 177.059,
+      "engine_ms": 1.132,
+      "table_loaded": true,
+      "detail": "",
+      "unsupported": [],
+      "engine": "HyperFormula 3.5.0"
+    },
+    "gold_result": {
+      "status": "ok",
+      "value": 0,
+      "error_type": null,
+      "elapsed_ms": 184.428,
+      "engine_ms": 1.487,
+      "table_loaded": true,
+      "detail": "",
+      "unsupported": [],
+      "engine": "HyperFormula 3.5.0"
+    }
+  },
+  {
+    "id": "forep:295",
+    "error": "#N/A",
+    "target": "Z100",
+    "target_source": "scratch_outside_table",
+    "bad": "VLOOKUP(\"Oranges\", A2:C3, 2, FALSE)",
+    "gold": "IFERROR(VLOOKUP(\"Oranges\", A2:C3, 2, FALSE), \"\")",
+    "bad_result": {
+      "status": "excel_error",
+      "value": null,
+      "error_type": "#N/A",
+      "elapsed_ms": 181.934,
+      "engine_ms": 3.732,
+      "table_loaded": true,
+      "detail": "Value not found.",
+      "unsupported": [],
+      "engine": "HyperFormula 3.5.0"
+    },
+    "gold_result": {
+      "status": "ok",
+      "value": "",
+      "error_type": null,
+      "elapsed_ms": 175.915,
+      "engine_ms": 2.347,
+      "table_loaded": true,
+      "detail": "",
+      "unsupported": [],
+      "engine": "HyperFormula 3.5.0"
+    }
+  },
+  {
+    "id": "forep:299",
+    "error": "#NAME?",
+    "target": "Z100",
+    "target_source": "scratch_outside_table",
+    "bad": "=SMM(B2:B4)",
+    "gold": "=SUM(B2:B4)",
+    "bad_result": {
+      "status": "excel_error",
+      "value": null,
+      "error_type": "#NAME?",
+      "elapsed_ms": 181.488,
+      "engine_ms": 0.598,
+      "table_loaded": true,
+      "detail": "Function name SMM not recognized.",
+      "unsupported": [],
+      "engine": "HyperFormula 3.5.0"
+    },
+    "gold_result": {
+      "status": "ok",
+      "value": 1,
+      "error_type": null,
+      "elapsed_ms": 175.927,
+      "engine_ms": 0.32,
+      "table_loaded": true,
+      "detail": "",
+      "unsupported": [],
+      "engine": "HyperFormula 3.5.0"
+    }
+  },
+  {
+    "id": "forep:24",
+    "error": "#REF!",
+    "target": "Z100",
+    "target_source": "scratch_outside_table",
+    "bad": "VLOOKUP(\"John Doe\", A1:D5, 5, FALSE)",
+    "gold": "VLOOKUP(\"John Doe\", A1:D5, 4, FALSE)",
+    "bad_result": {
+      "status": "excel_error",
+      "value": null,
+      "error_type": "#REF!",
+      "elapsed_ms": 178.858,
+      "engine_ms": 1.84,
+      "table_loaded": true,
+      "detail": "Index too large.",
+      "unsupported": [],
+      "engine": "HyperFormula 3.5.0"
+    },
+    "gold_result": {
+      "status": "ok",
+      "value": "Sales",
+      "error_type": null,
+      "elapsed_ms": 180.429,
+      "engine_ms": 1.938,
+      "table_loaded": true,
+      "detail": "",
+      "unsupported": [],
+      "engine": "HyperFormula 3.5.0"
+    }
+  },
+  {
+    "id": "forep:492",
+    "error": "#VALUE!",
+    "target": "Z100",
+    "target_source": "scratch_outside_table",
+    "bad": "Sheet1!C1 + Sheet1!B1",
+    "gold": "Sheet1!C1 + VALUE(Sheet1!B1)",
+    "bad_result": {
+      "status": "excel_error",
+      "value": null,
+      "error_type": "#VALUE!",
+      "elapsed_ms": 185.451,
+      "engine_ms": 1.219,
+      "table_loaded": true,
+      "detail": "Value cannot be coerced to number.",
+      "unsupported": [],
+      "engine": "HyperFormula 3.5.0"
+    },
+    "gold_result": {
+      "status": "excel_error",
+      "value": null,
+      "error_type": "#VALUE!",
+      "elapsed_ms": 177.908,
+      "engine_ms": 1.467,
+      "table_loaded": true,
+      "detail": "Value cannot be coerced to number.",
+      "unsupported": [],
+      "engine": "HyperFormula 3.5.0"
+    }
+  },
+  {
+    "id": "forep:54",
+    "error": "#DIV/0!",
+    "target": "Z100",
+    "target_source": "scratch_outside_table",
+    "bad": "=SUM(A1:A3)/A2",
+    "gold": "=IF(A2=0, 0, SUM(A1:A3)/A2)",
+    "bad_result": {
+      "status": "excel_error",
+      "value": null,
+      "error_type": "#DIV/0!",
+      "elapsed_ms": 184.995,
+      "engine_ms": 1.866,
+      "table_loaded": true,
+      "detail": "",
+      "unsupported": [],
+      "engine": "HyperFormula 3.5.0"
+    },
+    "gold_result": {
+      "status": "ok",
+      "value": 0,
+      "error_type": null,
+      "elapsed_ms": 176.606,
+      "engine_ms": 2.077,
+      "table_loaded": true,
+      "detail": "",
+      "unsupported": [],
+      "engine": "HyperFormula 3.5.0"
+    }
+  },
+  {
+    "id": "forep:190",
+    "error": "#N/A",
+    "target": "Z100",
+    "target_source": "scratch_outside_table",
+    "bad": "VLOOKUP(\"Desktop\", A2:C4, 2, FALSE)",
+    "gold": "VLOOKUP(\"Laptop\", A2:C4, 2, FALSE)",
+    "bad_result": {
+      "status": "excel_error",
+      "value": null,
+      "error_type": "#N/A",
+      "elapsed_ms": 185.021,
+      "engine_ms": 2.261,
+      "table_loaded": true,
+      "detail": "Value not found.",
+      "unsupported": [],
+      "engine": "HyperFormula 3.5.0"
+    },
+    "gold_result": {
+      "status": "ok",
+      "value": 1000,
+      "error_type": null,
+      "elapsed_ms": 183.772,
+      "engine_ms": 2.247,
+      "table_loaded": true,
+      "detail": "",
+      "unsupported": [],
+      "engine": "HyperFormula 3.5.0"
+    }
+  },
+  {
+    "id": "forep:150",
+    "error": "#NAME?",
+    "target": "Z100",
+    "target_source": "scratch_outside_table",
+    "bad": "=SUMM(B2*C2, B3*C3)",
+    "gold": "=SUM(B2*C2, B3*C3)",
+    "bad_result": {
+      "status": "excel_error",
+      "value": null,
+      "error_type": "#NAME?",
+      "elapsed_ms": 188.565,
+      "engine_ms": 1.103,
+      "table_loaded": true,
+      "detail": "Function name SUMM not recognized.",
+      "unsupported": [],
+      "engine": "HyperFormula 3.5.0"
+    },
+    "gold_result": {
+      "status": "ok",
+      "value": 9.5,
+      "error_type": null,
+      "elapsed_ms": 179.897,
+      "engine_ms": 1.417,
+      "table_loaded": true,
+      "detail": "",
+      "unsupported": [],
+      "engine": "HyperFormula 3.5.0"
+    }
+  },
+  {
+    "id": "forep:90",
+    "error": "#REF!",
+    "target": "Z100",
+    "target_source": "scratch_outside_table",
+    "bad": "=VLOOKUP(3,A2:C4,4,FALSE)",
+    "gold": "=VLOOKUP(3,A2:C4,3,FALSE)",
+    "bad_result": {
+      "status": "excel_error",
+      "value": null,
+      "error_type": "#REF!",
+      "elapsed_ms": 186.792,
+      "engine_ms": 1.958,
+      "table_loaded": true,
+      "detail": "Index too large.",
+      "unsupported": [],
+      "engine": "HyperFormula 3.5.0"
+    },
+    "gold_result": {
+      "status": "ok",
+      "value": 30,
+      "error_type": null,
+      "elapsed_ms": 178.271,
+      "engine_ms": 2.777,
+      "table_loaded": true,
+      "detail": "",
+      "unsupported": [],
+      "engine": "HyperFormula 3.5.0"
+    }
+  },
+  {
+    "id": "forep:179",
+    "error": "#VALUE!",
+    "target": "Z100",
+    "target_source": "scratch_outside_table",
+    "bad": "=B2*C2",
+    "gold": "=B2*VALUE(C2)",
+    "bad_result": {
+      "status": "excel_error",
+      "value": null,
+      "error_type": "#VALUE!",
+      "elapsed_ms": 180.7,
+      "engine_ms": 1.072,
+      "table_loaded": true,
+      "detail": "Value cannot be coerced to number.",
+      "unsupported": [],
+      "engine": "HyperFormula 3.5.0"
+    },
+    "gold_result": {
+      "status": "excel_error",
+      "value": null,
+      "error_type": "#VALUE!",
+      "elapsed_ms": 194.471,
+      "engine_ms": 1.337,
+      "table_loaded": true,
+      "detail": "Value cannot be coerced to number.",
+      "unsupported": [],
+      "engine": "HyperFormula 3.5.0"
+    }
+  },
+  {
+    "id": "forep:615",
+    "error": "#DIV/0!",
+    "target": "Z100",
+    "target_source": "scratch_outside_table",
+    "bad": "=C2/D3",
+    "gold": "=IF(D3=0, \"\", C2/D3)",
+    "bad_result": {
+      "status": "excel_error",
+      "value": null,
+      "error_type": "#DIV/0!",
+      "elapsed_ms": 183.074,
+      "engine_ms": 1.121,
+      "table_loaded": true,
+      "detail": "",
+      "unsupported": [],
+      "engine": "HyperFormula 3.5.0"
+    },
+    "gold_result": {
+      "status": "ok",
+      "value": "",
+      "error_type": null,
+      "elapsed_ms": 192.613,
+      "engine_ms": 2.336,
+      "table_loaded": true,
+      "detail": "",
+      "unsupported": [],
+      "engine": "HyperFormula 3.5.0"
+    }
+  },
+  {
+    "id": "forep:364",
+    "error": "#N/A",
+    "target": "Z100",
+    "target_source": "scratch_outside_table",
+    "bad": "VLOOKUP(\"Grapes\", A2:C4, 2, FALSE)",
+    "gold": "VLOOKUP(\"Apple\", A2:C4, 2, FALSE)",
+    "bad_result": {
+      "status": "excel_error",
+      "value": null,
+      "error_type": "#N/A",
+      "elapsed_ms": 181.01,
+      "engine_ms": 2.231,
+      "table_loaded": true,
+      "detail": "Value not found.",
+      "unsupported": [],
+      "engine": "HyperFormula 3.5.0"
+    },
+    "gold_result": {
+      "status": "ok",
+      "value": 1.2,
+      "error_type": null,
+      "elapsed_ms": 186.037,
+      "engine_ms": 1.896,
+      "table_loaded": true,
+      "detail": "",
+      "unsupported": [],
+      "engine": "HyperFormula 3.5.0"
+    }
+  },
+  {
+    "id": "forep:310",
+    "error": "#NAME?",
+    "target": "Z100",
+    "target_source": "scratch_outside_table",
+    "bad": "=SUMIF(A2:A4, \"Banana\", Prce(A2:A4))",
+    "gold": "=SUMIF(A2:A4, \"Banana\", Price(A2:A4))",
+    "bad_result": {
+      "status": "excel_error",
+      "value": null,
+      "error_type": "#NAME?",
+      "elapsed_ms": 186.084,
+      "engine_ms": 1.944,
+      "table_loaded": true,
+      "detail": "Function name PRCE not recognized.",
+      "unsupported": [],
+      "engine": "HyperFormula 3.5.0"
+    },
+    "gold_result": {
+      "status": "unsupported",
+      "value": null,
+      "error_type": null,
+      "elapsed_ms": 187.764,
+      "engine_ms": null,
+      "table_loaded": true,
+      "detail": "Function outside the shared Excel worksheet / engine dialect",
+      "unsupported": [
+        "PRICE"
+      ],
+      "engine": "HyperFormula 3.5.0"
+    }
+  },
+  {
+    "id": "forep:246",
+    "error": "#REF!",
+    "target": "Z100",
+    "target_source": "scratch_outside_table",
+    "bad": "=Sheet1!B2+Sheet1!C2+Sheet1!#REF!",
+    "gold": "=Sheet1!B2+Sheet1!C2+Sheet1!D2",
+    "bad_result": {
+      "status": "parse_error",
+      "value": null,
+      "error_type": "#ERROR!",
+      "elapsed_ms": 183.351,
+      "engine_ms": 0.605,
+      "table_loaded": true,
+      "detail": "Parsing error. unexpected character: ->!<- at offset: 27, skipped 1 characters.",
+      "unsupported": [],
+      "engine": "HyperFormula 3.5.0"
+    },
+    "gold_result": {
+      "status": "ok",
+      "value": 11,
+      "error_type": null,
+      "elapsed_ms": 188.672,
+      "engine_ms": 1.126,
+      "table_loaded": true,
+      "detail": "",
+      "unsupported": [],
+      "engine": "HyperFormula 3.5.0"
+    }
+  },
+  {
+    "id": "forep:283",
+    "error": "#VALUE!",
+    "target": "Z100",
+    "target_source": "scratch_outside_table",
+    "bad": "=SUM(B2*D5)",
+    "gold": "=SUM(B2*C2)",
+    "bad_result": {
+      "status": "excel_error",
+      "value": null,
+      "error_type": "#VALUE!",
+      "elapsed_ms": 180.969,
+      "engine_ms": 1.589,
+      "table_loaded": true,
+      "detail": "Value cannot be coerced to number.",
+      "unsupported": [],
+      "engine": "HyperFormula 3.5.0"
+    },
+    "gold_result": {
+      "status": "ok",
+      "value": 1500,
+      "error_type": null,
+      "elapsed_ms": 196.232,
+      "engine_ms": 1.309,
+      "table_loaded": true,
+      "detail": "",
+      "unsupported": [],
+      "engine": "HyperFormula 3.5.0"
+    }
+  },
+  {
+    "id": "forep:540",
+    "error": "#DIV/0!",
+    "target": "Z100",
+    "target_source": "scratch_outside_table",
+    "bad": "=B4/C4",
+    "gold": "=IF(C4=0, \"\", B4/C4)",
+    "bad_result": {
+      "status": "excel_error",
+      "value": null,
+      "error_type": "#DIV/0!",
+      "elapsed_ms": 193.871,
+      "engine_ms": 0.336,
+      "table_loaded": true,
+      "detail": "",
+      "unsupported": [],
+      "engine": "HyperFormula 3.5.0"
+    },
+    "gold_result": {
+      "status": "ok",
+      "value": "",
+      "error_type": null,
+      "elapsed_ms": 194.929,
+      "engine_ms": 1.048,
+      "table_loaded": true,
+      "detail": "",
+      "unsupported": [],
+      "engine": "HyperFormula 3.5.0"
+    }
+  },
+  {
+    "id": "forep:17",
+    "error": "#N/A",
+    "target": "Z100",
+    "target_source": "scratch_outside_table",
+    "bad": "=INDEX(B2:B4, MATCH(\"D\", A2:A4, 0))",
+    "gold": "=INDEX(B2:B4, MATCH(\"C\", A2:A4, 0))",
+    "bad_result": {
+      "status": "excel_error",
+      "value": null,
+      "error_type": "#N/A",
+      "elapsed_ms": 205.107,
+      "engine_ms": 2.292,
+      "table_loaded": true,
+      "detail": "Value not found.",
+      "unsupported": [],
+      "engine": "HyperFormula 3.5.0"
+    },
+    "gold_result": {
+      "status": "ok",
+      "value": 25,
+      "error_type": null,
+      "elapsed_ms": 192.28,
+      "engine_ms": 2.321,
+      "table_loaded": true,
+      "detail": "",
+      "unsupported": [],
+      "engine": "HyperFormula 3.5.0"
+    }
+  },
+  {
+    "id": "forep:146",
+    "error": "#NAME?",
+    "target": "Z100",
+    "target_source": "scratch_outside_table",
+    "bad": "=SUMM(B2*C2, B3*C3, B4*C4)",
+    "gold": "=SUM(B2*C2, B3*C3, B4*C4)",
+    "bad_result": {
+      "status": "excel_error",
+      "value": null,
+      "error_type": "#NAME?",
+      "elapsed_ms": 194.248,
+      "engine_ms": 1.251,
+      "table_loaded": true,
+      "detail": "Function name SUMM not recognized.",
+      "unsupported": [],
+      "engine": "HyperFormula 3.5.0"
+    },
+    "gold_result": {
+      "status": "ok",
+      "value": 34,
+      "error_type": null,
+      "elapsed_ms": 192.308,
+      "engine_ms": 1.401,
+      "table_loaded": true,
+      "detail": "",
+      "unsupported": [],
+      "engine": "HyperFormula 3.5.0"
+    }
+  },
+  {
+    "id": "forep:370",
+    "error": "#REF!",
+    "target": "Z100",
+    "target_source": "scratch_outside_table",
+    "bad": "=VLOOKUP(\"Charlie\", Sheet1!A:A, 2, FALSE)",
+    "gold": "=VLOOKUP(\"Charlie\", Sheet1!A:B, 2, FALSE)",
+    "bad_result": {
+      "status": "excel_error",
+      "value": null,
+      "error_type": "#REF!",
+      "elapsed_ms": 188.986,
+      "engine_ms": 2.022,
+      "table_loaded": true,
+      "detail": "Index too large.",
+      "unsupported": [],
+      "engine": "HyperFormula 3.5.0"
+    },
+    "gold_result": {
+      "status": "ok",
+      "value": 35,
+      "error_type": null,
+      "elapsed_ms": 198.089,
+      "engine_ms": 3.687,
+      "table_loaded": true,
+      "detail": "",
+      "unsupported": [],
+      "engine": "HyperFormula 3.5.0"
+    }
+  },
+  {
+    "id": "forep:126",
+    "error": "#VALUE!",
+    "target": "Z100",
+    "target_source": "scratch_outside_table",
+    "bad": "=B2+B3",
+    "gold": "=B2+VALUE(B3)",
+    "bad_result": {
+      "status": "excel_error",
+      "value": null,
+      "error_type": "#VALUE!",
+      "elapsed_ms": 186.608,
+      "engine_ms": 1.172,
+      "table_loaded": true,
+      "detail": "Value cannot be coerced to number.",
+      "unsupported": [],
+      "engine": "HyperFormula 3.5.0"
+    },
+    "gold_result": {
+      "status": "excel_error",
+      "value": null,
+      "error_type": "#VALUE!",
+      "elapsed_ms": 187.332,
+      "engine_ms": 1.679,
+      "table_loaded": true,
+      "detail": "Value cannot be coerced to number.",
+      "unsupported": [],
+      "engine": "HyperFormula 3.5.0"
+    }
+  },
+  {
+    "id": "forep:469",
+    "error": "#DIV/0!",
+    "target": "Z100",
+    "target_source": "scratch_outside_table",
+    "bad": "=A2/B2 + A3/B1",
+    "gold": "=IF(B2=0,0,A2/B2) + A3/B1",
+    "bad_result": {
+      "status": "excel_error",
+      "value": null,
+      "error_type": "#DIV/0!",
+      "elapsed_ms": 176.754,
+      "engine_ms": 2.143,
+      "table_loaded": true,
+      "detail": "",
+      "unsupported": [],
+      "engine": "HyperFormula 3.5.0"
+    },
+    "gold_result": {
+      "status": "ok",
+      "value": 3,
+      "error_type": null,
+      "elapsed_ms": 192.711,
+      "engine_ms": 1.916,
+      "table_loaded": true,
+      "detail": "",
+      "unsupported": [],
+      "engine": "HyperFormula 3.5.0"
+    }
+  },
+  {
+    "id": "forep:509",
+    "error": "#N/A",
+    "target": "Z100",
+    "target_source": "scratch_outside_table",
+    "bad": "VLOOKUP(105, A2:C4, 2, FALSE)",
+    "gold": "VLOOKUP(101, A2:C4, 2, FALSE)",
+    "bad_result": {
+      "status": "excel_error",
+      "value": null,
+      "error_type": "#N/A",
+      "elapsed_ms": 200.07,
+      "engine_ms": 2.004,
+      "table_loaded": true,
+      "detail": "Value not found.",
+      "unsupported": [],
+      "engine": "HyperFormula 3.5.0"
+    },
+    "gold_result": {
+      "status": "ok",
+      "value": "Apple",
+      "error_type": null,
+      "elapsed_ms": 182.391,
+      "engine_ms": 1.862,
+      "table_loaded": true,
+      "detail": "",
+      "unsupported": [],
+      "engine": "HyperFormula 3.5.0"
+    }
+  },
+  {
+    "id": "forep:216",
+    "error": "#NAME?",
+    "target": "Z100",
+    "target_source": "scratch_outside_table",
+    "bad": "=SUMM(B2:C2)",
+    "gold": "=SUM(B2:C2)",
+    "bad_result": {
+      "status": "excel_error",
+      "value": null,
+      "error_type": "#NAME?",
+      "elapsed_ms": 195.605,
+      "engine_ms": 1.457,
+      "table_loaded": true,
+      "detail": "Function name SUMM not recognized.",
+      "unsupported": [],
+      "engine": "HyperFormula 3.5.0"
+    },
+    "gold_result": {
+      "status": "ok",
+      "value": 50030,
+      "error_type": null,
+      "elapsed_ms": 181.032,
+      "engine_ms": 1.556,
+      "table_loaded": true,
+      "detail": "",
+      "unsupported": [],
+      "engine": "HyperFormula 3.5.0"
+    }
+  },
+  {
+    "id": "forep:248",
+    "error": "#REF!",
+    "target": "Z100",
+    "target_source": "scratch_outside_table",
+    "bad": "=VLOOKUP(\"Alice\",A2:B3,5,FALSE)",
+    "gold": "=VLOOKUP(\"Alice\",A2:C3,3,FALSE)",
+    "bad_result": {
+      "status": "excel_error",
+      "value": null,
+      "error_type": "#REF!",
+      "elapsed_ms": 193.656,
+      "engine_ms": 1.892,
+      "table_loaded": true,
+      "detail": "Index too large.",
+      "unsupported": [],
+      "engine": "HyperFormula 3.5.0"
+    },
+    "gold_result": {
+      "status": "ok",
+      "value": 1000,
+      "error_type": null,
+      "elapsed_ms": 179.761,
+      "engine_ms": 1.894,
+      "table_loaded": true,
+      "detail": "",
+      "unsupported": [],
+      "engine": "HyperFormula 3.5.0"
+    }
+  },
+  {
+    "id": "forep:233",
+    "error": "#VALUE!",
+    "target": "Z100",
+    "target_source": "scratch_outside_table",
+    "bad": "=A1+A3",
+    "gold": "=A1+B1",
+    "bad_result": {
+      "status": "excel_error",
+      "value": null,
+      "error_type": "#VALUE!",
+      "elapsed_ms": 180.938,
+      "engine_ms": 1.107,
+      "table_loaded": true,
+      "detail": "Value cannot be coerced to number.",
+      "unsupported": [],
+      "engine": "HyperFormula 3.5.0"
+    },
+    "gold_result": {
+      "status": "ok",
+      "value": 13,
+      "error_type": null,
+      "elapsed_ms": 184.13,
+      "engine_ms": 1.022,
+      "table_loaded": true,
+      "detail": "",
+      "unsupported": [],
+      "engine": "HyperFormula 3.5.0"
+    }
+  },
+  {
+    "id": "forep:114",
+    "error": "#DIV/0!",
+    "target": "Z100",
+    "target_source": "scratch_outside_table",
+    "bad": "=(A2+C2)/B2",
+    "gold": "=(A2+C2)/IF(B2=0, 1, B2)",
+    "bad_result": {
+      "status": "excel_error",
+      "value": null,
+      "error_type": "#DIV/0!",
+      "elapsed_ms": 180.59,
+      "engine_ms": 1.422,
+      "table_loaded": true,
+      "detail": "",
+      "unsupported": [],
+      "engine": "HyperFormula 3.5.0"
+    },
+    "gold_result": {
+      "status": "ok",
+      "value": 30,
+      "error_type": null,
+      "elapsed_ms": 185.856,
+      "engine_ms": 1.885,
+      "table_loaded": true,
+      "detail": "",
+      "unsupported": [],
+      "engine": "HyperFormula 3.5.0"
+    }
+  },
+  {
+    "id": "forep:514",
+    "error": "#N/A",
+    "target": "Z100",
+    "target_source": "scratch_outside_table",
+    "bad": "VLOOKUP(\"Grapes\", A2:C4, 2, FALSE)",
+    "gold": "IFERROR(VLOOKUP(\"Grapes\", A2:C4, 2, FALSE), \"\")",
+    "bad_result": {
+      "status": "excel_error",
+      "value": null,
+      "error_type": "#N/A",
+      "elapsed_ms": 181.392,
+      "engine_ms": 2.434,
+      "table_loaded": true,
+      "detail": "Value not found.",
+      "unsupported": [],
+      "engine": "HyperFormula 3.5.0"
+    },
+    "gold_result": {
+      "status": "ok",
+      "value": "",
+      "error_type": null,
+      "elapsed_ms": 182.371,
+      "engine_ms": 2.169,
+      "table_loaded": true,
+      "detail": "",
+      "unsupported": [],
+      "engine": "HyperFormula 3.5.0"
+    }
+  },
+  {
+    "id": "forep:588",
+    "error": "#NAME?",
+    "target": "Z100",
+    "target_source": "scratch_outside_table",
+    "bad": "=SUM(B2:B3) + MULTIPLY(C2, C3)",
+    "gold": "=SUM(B2:B3) + C2 * C3",
+    "bad_result": {
+      "status": "excel_error",
+      "value": null,
+      "error_type": "#NAME?",
+      "elapsed_ms": 184.722,
+      "engine_ms": 1.899,
+      "table_loaded": true,
+      "detail": "Function name MULTIPLY not recognized.",
+      "unsupported": [],
+      "engine": "HyperFormula 3.5.0"
+    },
+    "gold_result": {
+      "status": "ok",
+      "value": 37.5,
+      "error_type": null,
+      "elapsed_ms": 180.347,
+      "engine_ms": 2.598,
+      "table_loaded": true,
+      "detail": "",
+      "unsupported": [],
+      "engine": "HyperFormula 3.5.0"
+    }
+  },
+  {
+    "id": "forep:371",
+    "error": "#REF!",
+    "target": "Z100",
+    "target_source": "scratch_outside_table",
+    "bad": "=VLOOKUP(\"John\", A1:C4, 5, FALSE)",
+    "gold": "=VLOOKUP(\"John\", A1:C4, 3, FALSE)",
+    "bad_result": {
+      "status": "excel_error",
+      "value": null,
+      "error_type": "#REF!",
+      "elapsed_ms": 183.263,
+      "engine_ms": 1.926,
+      "table_loaded": true,
+      "detail": "Index too large.",
+      "unsupported": [],
+      "engine": "HyperFormula 3.5.0"
+    },
+    "gold_result": {
+      "status": "ok",
+      "value": 50000,
+      "error_type": null,
+      "elapsed_ms": 180.242,
+      "engine_ms": 2.644,
+      "table_loaded": true,
+      "detail": "",
+      "unsupported": [],
+      "engine": "HyperFormula 3.5.0"
+    }
+  },
+  {
+    "id": "forep:356",
+    "error": "#VALUE!",
+    "target": "Z100",
+    "target_source": "scratch_outside_table",
+    "bad": "Sheet1!C2=Sheet1!A2+Sheet1!B1",
+    "gold": "Sheet1!C2=Sheet1!A2+Sheet1!B2",
+    "bad_result": {
+      "status": "excel_error",
+      "value": null,
+      "error_type": "#VALUE!",
+      "elapsed_ms": 181.796,
+      "engine_ms": 1.243,
+      "table_loaded": true,
+      "detail": "Value cannot be coerced to number.",
+      "unsupported": [],
+      "engine": "HyperFormula 3.5.0"
+    },
+    "gold_result": {
+      "status": "ok",
+      "value": false,
+      "error_type": null,
+      "elapsed_ms": 180.275,
+      "engine_ms": 1.283,
+      "table_loaded": true,
+      "detail": "",
+      "unsupported": [],
+      "engine": "HyperFormula 3.5.0"
+    }
+  },
+  {
+    "id": "forep:598",
+    "error": "#DIV/0!",
+    "target": "Z100",
+    "target_source": "scratch_outside_table",
+    "bad": "=SUM(B3/C2, D3/E2)",
+    "gold": "=SUM(B3/C2, D3/(IF(E2=0,1,E2)))",
+    "bad_result": {
+      "status": "excel_error",
+      "value": null,
+      "error_type": "#DIV/0!",
+      "elapsed_ms": 190.079,
+      "engine_ms": 1.472,
+      "table_loaded": true,
+      "detail": "",
+      "unsupported": [],
+      "engine": "HyperFormula 3.5.0"
+    },
+    "gold_result": {
+      "status": "ok",
+      "value": 305,
+      "error_type": null,
+      "elapsed_ms": 184.73,
+      "engine_ms": 2.325,
+      "table_loaded": true,
+      "detail": "",
+      "unsupported": [],
+      "engine": "HyperFormula 3.5.0"
+    }
+  },
+  {
+    "id": "forep:366",
+    "error": "#N/A",
+    "target": "Z100",
+    "target_source": "scratch_outside_table",
+    "bad": "INDEX(B2:B4, MATCH(\"Grapes\", A2:A4, 0))",
+    "gold": "IFERROR(INDEX(B2:B4, MATCH(\"Grapes\", A2:A4, 0)), \"\")",
+    "bad_result": {
+      "status": "excel_error",
+      "value": null,
+      "error_type": "#N/A",
+      "elapsed_ms": 191.807,
+      "engine_ms": 2.379,
+      "table_loaded": true,
+      "detail": "Value not found.",
+      "unsupported": [],
+      "engine": "HyperFormula 3.5.0"
+    },
+    "gold_result": {
+      "status": "ok",
+      "value": "",
+      "error_type": null,
+      "elapsed_ms": 183.068,
+      "engine_ms": 2.445,
+      "table_loaded": true,
+      "detail": "",
+      "unsupported": [],
+      "engine": "HyperFormula 3.5.0"
+    }
+  },
+  {
+    "id": "forep:380",
+    "error": "#NAME?",
+    "target": "Z100",
+    "target_source": "scratch_outside_table",
+    "bad": "=SUMM(B2:C3)",
+    "gold": "=SUM(B2:C3)",
+    "bad_result": {
+      "status": "excel_error",
+      "value": null,
+      "error_type": "#NAME?",
+      "elapsed_ms": 188.446,
+      "engine_ms": 1.28,
+      "table_loaded": true,
+      "detail": "Function name SUMM not recognized.",
+      "unsupported": [],
+      "engine": "HyperFormula 3.5.0"
+    },
+    "gold_result": {
+      "status": "ok",
+      "value": 27,
+      "error_type": null,
+      "elapsed_ms": 176.949,
+      "engine_ms": 1.438,
+      "table_loaded": true,
+      "detail": "",
+      "unsupported": [],
+      "engine": "HyperFormula 3.5.0"
+    }
+  },
+  {
+    "id": "forep:298",
+    "error": "#REF!",
+    "target": "Z100",
+    "target_source": "scratch_outside_table",
+    "bad": "=VLOOKUP(\"Anna\", A:A, 4, FALSE)",
+    "gold": "=VLOOKUP(\"Anna\", A:C, 3, FALSE)",
+    "bad_result": {
+      "status": "excel_error",
+      "value": null,
+      "error_type": "#REF!",
+      "elapsed_ms": 177.57,
+      "engine_ms": 2.357,
+      "table_loaded": true,
+      "detail": "Index too large.",
+      "unsupported": [],
+      "engine": "HyperFormula 3.5.0"
+    },
+    "gold_result": {
+      "status": "ok",
+      "value": "UK",
+      "error_type": null,
+      "elapsed_ms": 176.385,
+      "engine_ms": 2.576,
+      "table_loaded": true,
+      "detail": "",
+      "unsupported": [],
+      "engine": "HyperFormula 3.5.0"
+    }
+  },
+  {
+    "id": "forep:430",
+    "error": "#VALUE!",
+    "target": "Z100",
+    "target_source": "scratch_outside_table",
+    "bad": "=SUM(B2*C2, B3*C3, \"abc\")",
+    "gold": "=SUM(B2*C2, B3*C3)",
+    "bad_result": {
+      "status": "excel_error",
+      "value": null,
+      "error_type": "#VALUE!",
+      "elapsed_ms": 175.23,
+      "engine_ms": 1.856,
+      "table_loaded": true,
+      "detail": "Value cannot be coerced to number.",
+      "unsupported": [],
+      "engine": "HyperFormula 3.5.0"
+    },
+    "gold_result": {
+      "status": "ok",
+      "value": 440,
+      "error_type": null,
+      "elapsed_ms": 174.748,
+      "engine_ms": 1.577,
+      "table_loaded": true,
+      "detail": "",
+      "unsupported": [],
+      "engine": "HyperFormula 3.5.0"
+    }
+  }
+]

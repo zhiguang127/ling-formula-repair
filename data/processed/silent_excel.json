@@ -1,0 +1,167 @@
+{
+  "engine": "Excel 16.0 build 17932.0",
+  "rows": [
+    {
+      "id": "silent:valid:132:0:0:gold",
+      "excel": {
+        "status": "ok",
+        "value": 39.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:valid:132:0:0:bad",
+      "excel": {
+        "status": "ok",
+        "value": 12.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:valid:132:0:1:gold",
+      "excel": {
+        "status": "ok",
+        "value": 41.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:valid:132:0:1:bad",
+      "excel": {
+        "status": "ok",
+        "value": 12.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:valid:132:0:2:gold",
+      "excel": {
+        "status": "ok",
+        "value": 35.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:valid:132:0:2:bad",
+      "excel": {
+        "status": "ok",
+        "value": 18.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:valid:53:4:0:gold",
+      "excel": {
+        "status": "ok",
+        "value": 62.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:valid:53:4:0:bad",
+      "excel": {
+        "status": "ok",
+        "value": 170.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:valid:53:4:1:gold",
+      "excel": {
+        "status": "ok",
+        "value": 75.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:valid:53:4:1:bad",
+      "excel": {
+        "status": "ok",
+        "value": 170.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:valid:53:4:2:gold",
+      "excel": {
+        "status": "ok",
+        "value": 85.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:valid:53:4:2:bad",
+      "excel": {
+        "status": "ok",
+        "value": 120.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:valid:384:2:0:gold",
+      "excel": {
+        "status": "ok",
+        "value": 99000.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:valid:384:2:0:bad",
+      "excel": {
+        "status": "ok",
+        "value": 99000.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:valid:384:2:1:gold",
+      "excel": {
+        "status": "ok",
+        "value": 100000.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:valid:384:2:1:bad",
+      "excel": {
+        "status": "ok",
+        "value": 99000.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:valid:384:2:2:gold",
+      "excel": {
+        "status": "ok",
+        "value": 99000.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:valid:384:2:2:bad",
+      "excel": {
+        "status": "ok",
+        "value": 97000.0,
+        "error_type": null
+      },
+      "agrees": true
+    }
+  ]
+}

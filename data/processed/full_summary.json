@@ -1,0 +1,275 @@
+{
+  "cases": 618,
+  "table_load": {
+    "n": 618,
+    "d": 618,
+    "rate": 1.0
+  },
+  "coverage": {
+    "n": 1226,
+    "d": 1236,
+    "rate": 0.9919093851132686
+  },
+  "faulty_error_reproduced": {
+    "n": 605,
+    "d": 618,
+    "rate": 0.9789644012944984
+  },
+  "gold_success": {
+    "n": 583,
+    "d": 618,
+    "rate": 0.9433656957928802
+  },
+  "paired_usable": {
+    "n": 573,
+    "d": 618,
+    "rate": 0.9271844660194175
+  },
+  "standard_result_match": {
+    "n": 0,
+    "d": 0,
+    "rate": null
+  },
+  "statuses": {
+    "excel_error": 640,
+    "ok": 586,
+    "unsupported": 6,
+    "parse_error": 4
+  },
+  "unsupported_functions": {
+    "SUMX": 5,
+    "PRICE": 1
+  },
+  "nonexecution_reasons": {
+    "Function outside the shared Excel worksheet / engine dialect": 6,
+    "Parsing error. Redundant input, expecting EOF but found: )": 3,
+    "Parsing error. unexpected character: ->!<- at offset: 27, skipped 1 characters.": 1
+  },
+  "elapsed_ms_mean": 179.80110598705502,
+  "compute_ms_mean": 1.743689430894309,
+  "by_error": {
+    "#DIV/0!": {
+      "cases": 244,
+      "table_load": {
+        "n": 244,
+        "d": 244,
+        "rate": 1.0
+      },
+      "coverage": {
+        "n": 485,
+        "d": 488,
+        "rate": 0.9938524590163934
+      },
+      "faulty_error_reproduced": {
+        "n": 242,
+        "d": 244,
+        "rate": 0.9918032786885246
+      },
+      "gold_success": {
+        "n": 235,
+        "d": 244,
+        "rate": 0.9631147540983607
+      },
+      "paired_usable": {
+        "n": 233,
+        "d": 244,
+        "rate": 0.9549180327868853
+      },
+      "standard_result_match": {
+        "n": 0,
+        "d": 0,
+        "rate": null
+      },
+      "statuses": {
+        "excel_error": 248,
+        "ok": 237,
+        "parse_error": 3
+      },
+      "unsupported_functions": {},
+      "nonexecution_reasons": {
+        "Parsing error. Redundant input, expecting EOF but found: )": 3
+      },
+      "elapsed_ms_mean": 179.51710040983608,
+      "compute_ms_mean": 1.5632602459016394
+    },
+    "#N/A": {
+      "cases": 140,
+      "table_load": {
+        "n": 140,
+        "d": 140,
+        "rate": 1.0
+      },
+      "coverage": {
+        "n": 280,
+        "d": 280,
+        "rate": 1.0
+      },
+      "faulty_error_reproduced": {
+        "n": 135,
+        "d": 140,
+        "rate": 0.9642857142857143
+      },
+      "gold_success": {
+        "n": 136,
+        "d": 140,
+        "rate": 0.9714285714285714
+      },
+      "paired_usable": {
+        "n": 134,
+        "d": 140,
+        "rate": 0.9571428571428572
+      },
+      "standard_result_match": {
+        "n": 0,
+        "d": 0,
+        "rate": null
+      },
+      "statuses": {
+        "excel_error": 143,
+        "ok": 137
+      },
+      "unsupported_functions": {},
+      "nonexecution_reasons": {},
+      "elapsed_ms_mean": 178.99903571428572,
+      "compute_ms_mean": 2.2085535714285713
+    },
+    "#NAME?": {
+      "cases": 158,
+      "table_load": {
+        "n": 158,
+        "d": 158,
+        "rate": 1.0
+      },
+      "coverage": {
+        "n": 310,
+        "d": 316,
+        "rate": 0.9810126582278481
+      },
+      "faulty_error_reproduced": {
+        "n": 153,
+        "d": 158,
+        "rate": 0.9683544303797469
+      },
+      "gold_success": {
+        "n": 155,
+        "d": 158,
+        "rate": 0.9810126582278481
+      },
+      "paired_usable": {
+        "n": 150,
+        "d": 158,
+        "rate": 0.9493670886075949
+      },
+      "standard_result_match": {
+        "n": 0,
+        "d": 0,
+        "rate": null
+      },
+      "statuses": {
+        "excel_error": 155,
+        "ok": 155,
+        "unsupported": 6
+      },
+      "unsupported_functions": {
+        "SUMX": 5,
+        "PRICE": 1
+      },
+      "nonexecution_reasons": {
+        "Function outside the shared Excel worksheet / engine dialect": 6
+      },
+      "elapsed_ms_mean": 180.22398101265821,
+      "compute_ms_mean": 1.6677387096774194
+    },
+    "#REF!": {
+      "cases": 12,
+      "table_load": {
+        "n": 12,
+        "d": 12,
+        "rate": 1.0
+      },
+      "coverage": {
+        "n": 23,
+        "d": 24,
+        "rate": 0.9583333333333334
+      },
+      "faulty_error_reproduced": {
+        "n": 11,
+        "d": 12,
+        "rate": 0.9166666666666666
+      },
+      "gold_success": {
+        "n": 12,
+        "d": 12,
+        "rate": 1.0
+      },
+      "paired_usable": {
+        "n": 11,
+        "d": 12,
+        "rate": 0.9166666666666666
+      },
+      "standard_result_match": {
+        "n": 0,
+        "d": 0,
+        "rate": null
+      },
+      "statuses": {
+        "excel_error": 11,
+        "ok": 12,
+        "parse_error": 1
+      },
+      "unsupported_functions": {},
+      "nonexecution_reasons": {
+        "Parsing error. unexpected character: ->!<- at offset: 27, skipped 1 characters.": 1
+      },
+      "elapsed_ms_mean": 181.552125,
+      "compute_ms_mean": 1.9075
+    },
+    "#VALUE!": {
+      "cases": 64,
+      "table_load": {
+        "n": 64,
+        "d": 64,
+        "rate": 1.0
+      },
+      "coverage": {
+        "n": 128,
+        "d": 128,
+        "rate": 1.0
+      },
+      "faulty_error_reproduced": {
+        "n": 64,
+        "d": 64,
+        "rate": 1.0
+      },
+      "gold_success": {
+        "n": 45,
+        "d": 64,
+        "rate": 0.703125
+      },
+      "paired_usable": {
+        "n": 45,
+        "d": 64,
+        "rate": 0.703125
+      },
+      "standard_result_match": {
+        "n": 0,
+        "d": 0,
+        "rate": null
+      },
+      "statuses": {
+        "excel_error": 83,
+        "ok": 45
+      },
+      "unsupported_functions": {},
+      "nonexecution_reasons": {},
+      "elapsed_ms_mean": 181.2661171875,
+      "compute_ms_mean": 1.5679140625
+    }
+  },
+  "seed": 20261124,
+  "workers": 3,
+  "timeout_seconds": 8,
+  "system": "Windows-11-10.0.26300-SP0",
+  "python": "3.12.8",
+  "operational_pass": true
+}

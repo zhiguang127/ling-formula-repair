@@ -1,0 +1,2252 @@
+{
+  "version": "1.3.4",
+  "seconds": 27.309364100015955,
+  "rows": [
+    {
+      "id": "control:product",
+      "target": "Z100",
+      "formula": "=B2*C2",
+      "expected": 6,
+      "group": "control",
+      "result": {
+        "status": "ok",
+        "value": 6.0,
+        "error_type": null
+      },
+      "matches_control": true
+    },
+    {
+      "id": "control:sum",
+      "target": "Z100",
+      "formula": "=SUM(B2:B4)",
+      "expected": 11,
+      "group": "control",
+      "result": {
+        "status": "ok",
+        "value": 11.0,
+        "error_type": null
+      },
+      "matches_control": true
+    },
+    {
+      "id": "control:if",
+      "target": "Z100",
+      "formula": "=IF(C3=0,0,B3/C3)",
+      "expected": 0,
+      "group": "control",
+      "result": {
+        "status": "ok",
+        "value": 0,
+        "error_type": null
+      },
+      "matches_control": true
+    },
+    {
+      "id": "control:iferror",
+      "target": "Z100",
+      "formula": "=IFERROR(B3/C3,\"\")",
+      "expected": "",
+      "group": "control",
+      "result": {
+        "status": "ok",
+        "value": "",
+        "error_type": null
+      },
+      "matches_control": true
+    },
+    {
+      "id": "control:exact-lookup",
+      "target": "Z100",
+      "formula": "=VLOOKUP(\"Pear\",A2:C4,2,FALSE)",
+      "expected": 4,
+      "group": "control",
+      "result": {
+        "status": "ok",
+        "value": 4,
+        "error_type": null
+      },
+      "matches_control": true
+    },
+    {
+      "id": "control:lookup-miss",
+      "target": "Z100",
+      "formula": "=VLOOKUP(\"Kiwi\",A2:C4,2,FALSE)",
+      "expected": {
+        "error": "#N/A"
+      },
+      "group": "control",
+      "result": {
+        "status": "excel_error",
+        "value": null,
+        "error_type": "#N/A"
+      },
+      "matches_control": true
+    },
+    {
+      "id": "control:lookup-column",
+      "target": "Z100",
+      "formula": "=VLOOKUP(\"Pear\",A2:C4,5,FALSE)",
+      "expected": {
+        "error": "#REF!"
+      },
+      "group": "control",
+      "result": {
+        "status": "excel_error",
+        "value": null,
+        "error_type": "#REF!"
+      },
+      "matches_control": true
+    },
+    {
+      "id": "control:name",
+      "target": "Z100",
+      "formula": "=SUMM(B2:B4)",
+      "expected": {
+        "error": "#NAME?"
+      },
+      "group": "control",
+      "result": {
+        "status": "excel_error",
+        "value": null,
+        "error_type": "#NAME?"
+      },
+      "matches_control": true
+    },
+    {
+      "id": "control:div0",
+      "target": "Z100",
+      "formula": "=B3/C3",
+      "expected": {
+        "error": "#DIV/0!"
+      },
+      "group": "control",
+      "result": {
+        "status": "excel_error",
+        "value": null,
+        "error_type": "#DIV/0!"
+      },
+      "matches_control": true
+    },
+    {
+      "id": "control:coercion",
+      "target": "Z100",
+      "formula": "=B2+\"abc\"",
+      "expected": {
+        "error": "#VALUE!"
+      },
+      "group": "control",
+      "result": {
+        "status": "excel_error",
+        "value": null,
+        "error_type": "#VALUE!"
+      },
+      "matches_control": true
+    },
+    {
+      "id": "control:numeric-text",
+      "target": "Z100",
+      "formula": "=VALUE(\"3\")+B2",
+      "expected": 5,
+      "group": "control",
+      "result": {
+        "status": "ok",
+        "value": 5.0,
+        "error_type": null
+      },
+      "matches_control": true
+    },
+    {
+      "id": "control:sumif",
+      "target": "Z100",
+      "formula": "=SUMIF(A2:A4,\"Apple\",B2:B4)",
+      "expected": 7,
+      "group": "control",
+      "result": {
+        "status": "ok",
+        "value": 7.0,
+        "error_type": null
+      },
+      "matches_control": true
+    },
+    {
+      "id": "control:sumproduct",
+      "target": "Z100",
+      "formula": "=SUMPRODUCT(B2:B4,C2:C4)",
+      "expected": 16,
+      "group": "control",
+      "result": {
+        "status": "ok",
+        "value": 16.0,
+        "error_type": null
+      },
+      "matches_control": true
+    },
+    {
+      "id": "control:index-match",
+      "target": "Z100",
+      "formula": "=INDEX(B2:B4,MATCH(\"Pear\",A2:A4,0))",
+      "expected": 4,
+      "group": "control",
+      "result": {
+        "status": "ok",
+        "value": 4,
+        "error_type": null
+      },
+      "matches_control": true
+    },
+    {
+      "id": "control:average",
+      "target": "Z100",
+      "formula": "=AVERAGE(C2:C4)",
+      "expected": 1.6666666666666667,
+      "group": "control",
+      "result": {
+        "status": "ok",
+        "value": 1.6666666666666667,
+        "error_type": null
+      },
+      "matches_control": true
+    },
+    {
+      "id": "control:filter-reduce",
+      "target": "Z100",
+      "formula": "=SUM(FILTER(B2:B4,A2:A4=\"Apple\"))",
+      "expected": 7,
+      "group": "control",
+      "result": {
+        "status": "ok",
+        "value": 7.0,
+        "error_type": null
+      },
+      "matches_control": true
+    },
+    {
+      "id": "control:filter-spill",
+      "target": "Z100",
+      "formula": "=FILTER(B2:B4,A2:A4=\"Apple\")",
+      "expected": [
+        [
+          2
+        ],
+        [
+          5
+        ]
+      ],
+      "group": "control",
+      "result": {
+        "status": "ok",
+        "value": [
+          [
+            2
+          ],
+          [
+            5
+          ]
+        ],
+        "error_type": null
+      },
+      "matches_control": true
+    },
+    {
+      "id": "control:unique",
+      "target": "Z100",
+      "formula": "=UNIQUE(A2:A4)",
+      "expected": [
+        [
+          "Apple"
+        ],
+        [
+          "Pear"
+        ]
+      ],
+      "group": "control",
+      "result": {
+        "status": "ok",
+        "value": [
+          [
+            "Apple"
+          ],
+          [
+            "Pear"
+          ]
+        ],
+        "error_type": null
+      },
+      "matches_control": true
+    },
+    {
+      "id": "control:choosecols",
+      "target": "Z100",
+      "formula": "=CHOOSECOLS(B2:C4,2)",
+      "expected": [
+        [
+          3
+        ],
+        [
+          0
+        ],
+        [
+          2
+        ]
+      ],
+      "group": "control",
+      "result": {
+        "status": "ok",
+        "value": [
+          [
+            3
+          ],
+          [
+            0
+          ],
+          [
+            2
+          ]
+        ],
+        "error_type": null
+      },
+      "matches_control": true
+    },
+    {
+      "id": "control:let",
+      "target": "Z100",
+      "formula": "=LET(q,B2*C2,q+1)",
+      "expected": 7,
+      "group": "control",
+      "result": {
+        "status": "ok",
+        "value": 7.0,
+        "error_type": null
+      },
+      "matches_control": true
+    },
+    {
+      "id": "control:hstack",
+      "target": "Z100",
+      "formula": "=HSTACK(B2,C2)",
+      "expected": [
+        [
+          2,
+          3
+        ]
+      ],
+      "group": "control",
+      "result": {
+        "status": "ok",
+        "value": [
+          [
+            2,
+            3
+          ]
+        ],
+        "error_type": null
+      },
+      "matches_control": true
+    },
+    {
+      "id": "control:take",
+      "target": "Z100",
+      "formula": "=TAKE(B2:B4,2)",
+      "expected": [
+        [
+          2
+        ],
+        [
+          4
+        ]
+      ],
+      "group": "control",
+      "result": {
+        "status": "ok",
+        "value": [
+          [
+            2
+          ],
+          [
+            4
+          ]
+        ],
+        "error_type": null
+      },
+      "matches_control": true
+    },
+    {
+      "id": "control:xlookup",
+      "target": "Z100",
+      "formula": "=XLOOKUP(\"Pear\",A2:A4,B2:B4)",
+      "expected": 4,
+      "group": "control",
+      "result": {
+        "status": "ok",
+        "value": 4,
+        "error_type": null
+      },
+      "matches_control": true
+    },
+    {
+      "id": "control:logic",
+      "target": "Z100",
+      "formula": "=ISNUMBER(B2)",
+      "expected": true,
+      "group": "control",
+      "result": {
+        "status": "ok",
+        "value": true,
+        "error_type": null
+      },
+      "matches_control": true
+    },
+    {
+      "id": "control:literal-error",
+      "target": "Z100",
+      "formula": "=\"#N/A\"",
+      "expected": "#N/A",
+      "group": "control",
+      "result": {
+        "status": "ok",
+        "value": "#N/A",
+        "error_type": null
+      },
+      "matches_control": true
+    },
+    {
+      "id": "control:empty-reference",
+      "target": "Z100",
+      "formula": "=H1",
+      "expected": 0,
+      "group": "control",
+      "result": {
+        "status": "ok",
+        "value": 0,
+        "error_type": null
+      },
+      "matches_control": true
+    },
+    {
+      "id": "control:date",
+      "target": "Z100",
+      "formula": "=DATE(2024,1,1)",
+      "expected": 45292,
+      "group": "control",
+      "result": {
+        "status": "ok",
+        "value": 45292,
+        "error_type": null
+      },
+      "matches_control": true
+    },
+    {
+      "id": "control:custom",
+      "target": "Z100",
+      "formula": "=SUMX(B2:B4)",
+      "expected": {
+        "error": "#NAME?"
+      },
+      "group": "control",
+      "result": {
+        "status": "excel_error",
+        "value": null,
+        "error_type": "#NAME?"
+      },
+      "matches_control": true
+    },
+    {
+      "id": "control:empty-filter",
+      "target": "Z100",
+      "formula": "=FILTER(B2:B4,A2:A4=\"Kiwi\")",
+      "expected": {
+        "error": "#CALC!"
+      },
+      "group": "control",
+      "result": {
+        "status": "excel_error",
+        "value": null,
+        "error_type": "#VALUE!"
+      },
+      "matches_control": false
+    },
+    {
+      "id": "forep:547:bad",
+      "target": "Z100",
+      "formula": "=D7/B7",
+      "group": "forep_bad",
+      "result": {
+        "status": "ok",
+        "value": 0.0,
+        "error_type": null
+      }
+    },
+    {
+      "id": "forep:547:gold",
+      "target": "Z100",
+      "formula": "=IF(B7<>0, D7/B7, \"\")",
+      "group": "forep_gold",
+      "result": {
+        "status": "ok",
+        "value": 0.0,
+        "error_type": null
+      }
+    },
+    {
+      "id": "forep:563:bad",
+      "target": "Z100",
+      "formula": "=VLOOKUP(1003, A2:D3, 2, FALSE)",
+      "group": "forep_bad",
+      "result": {
+        "status": "excel_error",
+        "value": null,
+        "error_type": "#N/A"
+      }
+    },
+    {
+      "id": "forep:563:gold",
+      "target": "Z100",
+      "formula": "=IFNA(VLOOKUP(1003, A2:D3, 2, FALSE),\"Not Found\")",
+      "group": "forep_gold",
+      "result": {
+        "status": "ok",
+        "value": "Not Found",
+        "error_type": null
+      }
+    },
+    {
+      "id": "forep:209:bad",
+      "target": "Z100",
+      "formula": "=SUMM(B2:D2)",
+      "group": "forep_bad",
+      "result": {
+        "status": "excel_error",
+        "value": null,
+        "error_type": "#NAME?"
+      }
+    },
+    {
+      "id": "forep:209:gold",
+      "target": "Z100",
+      "formula": "=SUM(B2:D2)",
+      "group": "forep_gold",
+      "result": {
+        "status": "ok",
+        "value": 1800.0,
+        "error_type": null
+      }
+    },
+    {
+      "id": "forep:247:bad",
+      "target": "Z100",
+      "formula": "=SUM(B2, C2, #REF!)",
+      "group": "forep_bad",
+      "result": {
+        "status": "excel_error",
+        "value": null,
+        "error_type": "#REF!"
+      }
+    },
+    {
+      "id": "forep:247:gold",
+      "target": "Z100",
+      "formula": "=SUM(B2, C2)",
+      "group": "forep_gold",
+      "result": {
+        "status": "ok",
+        "value": 31.2,
+        "error_type": null
+      }
+    },
+    {
+      "id": "forep:352:bad",
+      "target": "Z100",
+      "formula": "=SUM(B2*C2, B3*C3)",
+      "group": "forep_bad",
+      "result": {
+        "status": "excel_error",
+        "value": null,
+        "error_type": "#VALUE!"
+      }
+    },
+    {
+      "id": "forep:352:gold",
+      "target": "Z100",
+      "formula": "=SUM(B2*C2, IFERROR(VALUE(B3)*C3, 0))",
+      "group": "forep_gold",
+      "result": {
+        "status": "ok",
+        "value": 15.0,
+        "error_type": null
+      }
+    },
+    {
+      "id": "forep:123:bad",
+      "target": "Z100",
+      "formula": "=C4/B4",
+      "group": "forep_bad",
+      "result": {
+        "status": "excel_error",
+        "value": null,
+        "error_type": "#DIV/0!"
+      }
+    },
+    {
+      "id": "forep:123:gold",
+      "target": "Z100",
+      "formula": "=IF(B4=0, \"\", C4/B4)",
+      "group": "forep_gold",
+      "result": {
+        "status": "ok",
+        "value": "",
+        "error_type": null
+      }
+    },
+    {
+      "id": "forep:293:bad",
+      "target": "Z100",
+      "formula": "=VLOOKUP(\"Product D\", A2:C4, 2, FALSE)",
+      "group": "forep_bad",
+      "result": {
+        "status": "excel_error",
+        "value": null,
+        "error_type": "#N/A"
+      }
+    },
+    {
+      "id": "forep:293:gold",
+      "target": "Z100",
+      "formula": "=IFERROR(VLOOKUP(\"Product D\", A2:C4, 2, FALSE), \"\")",
+      "group": "forep_gold",
+      "result": {
+        "status": "ok",
+        "value": "",
+        "error_type": null
+      }
+    },
+    {
+      "id": "forep:577:bad",
+      "target": "Z100",
+      "formula": "=SUMIF(B2:B4, \">=90\", B2:B4) + UNKOWN_FUNC(A2:A4)",
+      "group": "forep_bad",
+      "result": {
+        "status": "excel_error",
+        "value": null,
+        "error_type": "#NAME?"
+      }
+    },
+    {
+      "id": "forep:577:gold",
+      "target": "Z100",
+      "formula": "=SUMIF(B2:B4, \">=90\", B2:B4) + COUNTIF(A2:A4, \"*\")",
+      "group": "forep_gold",
+      "result": {
+        "status": "ok",
+        "value": 188.0,
+        "error_type": null
+      }
+    },
+    {
+      "id": "forep:452:bad",
+      "target": "Z100",
+      "formula": "=B2-#REF!+C2",
+      "group": "forep_bad",
+      "result": {
+        "status": "excel_error",
+        "value": null,
+        "error_type": "#REF!"
+      }
+    },
+    {
+      "id": "forep:452:gold",
+      "target": "Z100",
+      "formula": "=B2-D2+C2",
+      "group": "forep_gold",
+      "result": {
+        "status": "ok",
+        "value": 1100.0,
+        "error_type": null
+      }
+    },
+    {
+      "id": "forep:71:bad",
+      "target": "Z100",
+      "formula": "=A1+B1+C1+D1",
+      "group": "forep_bad",
+      "result": {
+        "status": "excel_error",
+        "value": null,
+        "error_type": "#VALUE!"
+      }
+    },
+    {
+      "id": "forep:71:gold",
+      "target": "Z100",
+      "formula": "=A1+B1+D1",
+      "group": "forep_gold",
+      "result": {
+        "status": "ok",
+        "value": 70.0,
+        "error_type": null
+      }
+    },
+    {
+      "id": "forep:464:bad",
+      "target": "Z100",
+      "formula": "=A2/C2",
+      "group": "forep_bad",
+      "result": {
+        "status": "excel_error",
+        "value": null,
+        "error_type": "#DIV/0!"
+      }
+    },
+    {
+      "id": "forep:464:gold",
+      "target": "Z100",
+      "formula": "=IF(C2=0, \"\", A2/C2)",
+      "group": "forep_gold",
+      "result": {
+        "status": "ok",
+        "value": "",
+        "error_type": null
+      }
+    },
+    {
+      "id": "forep:77:bad",
+      "target": "Z100",
+      "formula": "=VLOOKUP(104, A2:C4, 2, FALSE)",
+      "group": "forep_bad",
+      "result": {
+        "status": "excel_error",
+        "value": null,
+        "error_type": "#N/A"
+      }
+    },
+    {
+      "id": "forep:77:gold",
+      "target": "Z100",
+      "formula": "=VLOOKUP(102, A2:C4, 2, FALSE)",
+      "group": "forep_gold",
+      "result": {
+        "status": "ok",
+        "value": "Tablet",
+        "error_type": null
+      }
+    },
+    {
+      "id": "forep:305:bad",
+      "target": "Z100",
+      "formula": "=SUMM(B2, B3)",
+      "group": "forep_bad",
+      "result": {
+        "status": "excel_error",
+        "value": null,
+        "error_type": "#NAME?"
+      }
+    },
+    {
+      "id": "forep:305:gold",
+      "target": "Z100",
+      "formula": "=SUM(B2, B3)",
+      "group": "forep_gold",
+      "result": {
+        "status": "ok",
+        "value": 3.5,
+        "error_type": null
+      }
+    },
+    {
+      "id": "forep:372:bad",
+      "target": "Z100",
+      "formula": "=VLOOKUP(\"John\",A2:E4,6,FALSE)",
+      "group": "forep_bad",
+      "result": {
+        "status": "excel_error",
+        "value": null,
+        "error_type": "#REF!"
+      }
+    },
+    {
+      "id": "forep:372:gold",
+      "target": "Z100",
+      "formula": "=VLOOKUP(\"John\",A2:E4,5,FALSE)",
+      "group": "forep_gold",
+      "result": {
+        "status": "ok",
+        "value": 5000,
+        "error_type": null
+      }
+    },
+    {
+      "id": "forep:4:bad",
+      "target": "Z100",
+      "formula": "=SUM(B2*C2, B3*C3, B4*C4, \"text\")",
+      "group": "forep_bad",
+      "result": {
+        "status": "excel_error",
+        "value": null,
+        "error_type": "#VALUE!"
+      }
+    },
+    {
+      "id": "forep:4:gold",
+      "target": "Z100",
+      "formula": "=SUM(B2*C2, B3*C3, B4*C4)",
+      "group": "forep_gold",
+      "result": {
+        "status": "ok",
+        "value": 179.0,
+        "error_type": null
+      }
+    },
+    {
+      "id": "forep:43:bad",
+      "target": "Z100",
+      "formula": "=B2*C2/B2",
+      "group": "forep_bad",
+      "result": {
+        "status": "excel_error",
+        "value": null,
+        "error_type": "#DIV/0!"
+      }
+    },
+    {
+      "id": "forep:43:gold",
+      "target": "Z100",
+      "formula": "=IF(B2=0,0,B2*C2/B2)",
+      "group": "forep_gold",
+      "result": {
+        "status": "ok",
+        "value": 0,
+        "error_type": null
+      }
+    },
+    {
+      "id": "forep:295:bad",
+      "target": "Z100",
+      "formula": "=VLOOKUP(\"Oranges\", A2:C3, 2, FALSE)",
+      "group": "forep_bad",
+      "result": {
+        "status": "excel_error",
+        "value": null,
+        "error_type": "#N/A"
+      }
+    },
+    {
+      "id": "forep:295:gold",
+      "target": "Z100",
+      "formula": "=IFERROR(VLOOKUP(\"Oranges\", A2:C3, 2, FALSE), \"\")",
+      "group": "forep_gold",
+      "result": {
+        "status": "ok",
+        "value": "",
+        "error_type": null
+      }
+    },
+    {
+      "id": "forep:299:bad",
+      "target": "Z100",
+      "formula": "=SMM(B2:B4)",
+      "group": "forep_bad",
+      "result": {
+        "status": "excel_error",
+        "value": null,
+        "error_type": "#NAME?"
+      }
+    },
+    {
+      "id": "forep:299:gold",
+      "target": "Z100",
+      "formula": "=SUM(B2:B4)",
+      "group": "forep_gold",
+      "result": {
+        "status": "ok",
+        "value": 1.0,
+        "error_type": null
+      }
+    },
+    {
+      "id": "forep:24:bad",
+      "target": "Z100",
+      "formula": "=VLOOKUP(\"John Doe\", A1:D5, 5, FALSE)",
+      "group": "forep_bad",
+      "result": {
+        "status": "excel_error",
+        "value": null,
+        "error_type": "#REF!"
+      }
+    },
+    {
+      "id": "forep:24:gold",
+      "target": "Z100",
+      "formula": "=VLOOKUP(\"John Doe\", A1:D5, 4, FALSE)",
+      "group": "forep_gold",
+      "result": {
+        "status": "ok",
+        "value": "Sales",
+        "error_type": null
+      }
+    },
+    {
+      "id": "forep:492:bad",
+      "target": "Z100",
+      "formula": "=Sheet1!C1 + Sheet1!B1",
+      "group": "forep_bad",
+      "result": {
+        "status": "excel_error",
+        "value": null,
+        "error_type": "#VALUE!"
+      }
+    },
+    {
+      "id": "forep:492:gold",
+      "target": "Z100",
+      "formula": "=Sheet1!C1 + VALUE(Sheet1!B1)",
+      "group": "forep_gold",
+      "result": {
+        "status": "excel_error",
+        "value": null,
+        "error_type": "#VALUE!"
+      }
+    },
+    {
+      "id": "forep:54:bad",
+      "target": "Z100",
+      "formula": "=SUM(A1:A3)/A2",
+      "group": "forep_bad",
+      "result": {
+        "status": "excel_error",
+        "value": null,
+        "error_type": "#DIV/0!"
+      }
+    },
+    {
+      "id": "forep:54:gold",
+      "target": "Z100",
+      "formula": "=IF(A2=0, 0, SUM(A1:A3)/A2)",
+      "group": "forep_gold",
+      "result": {
+        "status": "ok",
+        "value": 0,
+        "error_type": null
+      }
+    },
+    {
+      "id": "forep:190:bad",
+      "target": "Z100",
+      "formula": "=VLOOKUP(\"Desktop\", A2:C4, 2, FALSE)",
+      "group": "forep_bad",
+      "result": {
+        "status": "excel_error",
+        "value": null,
+        "error_type": "#N/A"
+      }
+    },
+    {
+      "id": "forep:190:gold",
+      "target": "Z100",
+      "formula": "=VLOOKUP(\"Laptop\", A2:C4, 2, FALSE)",
+      "group": "forep_gold",
+      "result": {
+        "status": "ok",
+        "value": 1000,
+        "error_type": null
+      }
+    },
+    {
+      "id": "forep:150:bad",
+      "target": "Z100",
+      "formula": "=SUMM(B2*C2, B3*C3)",
+      "group": "forep_bad",
+      "result": {
+        "status": "excel_error",
+        "value": null,
+        "error_type": "#NAME?"
+      }
+    },
+    {
+      "id": "forep:150:gold",
+      "target": "Z100",
+      "formula": "=SUM(B2*C2, B3*C3)",
+      "group": "forep_gold",
+      "result": {
+        "status": "ok",
+        "value": 9.5,
+        "error_type": null
+      }
+    },
+    {
+      "id": "forep:90:bad",
+      "target": "Z100",
+      "formula": "=VLOOKUP(3,A2:C4,4,FALSE)",
+      "group": "forep_bad",
+      "result": {
+        "status": "excel_error",
+        "value": null,
+        "error_type": "#REF!"
+      }
+    },
+    {
+      "id": "forep:90:gold",
+      "target": "Z100",
+      "formula": "=VLOOKUP(3,A2:C4,3,FALSE)",
+      "group": "forep_gold",
+      "result": {
+        "status": "ok",
+        "value": 30,
+        "error_type": null
+      }
+    },
+    {
+      "id": "forep:179:bad",
+      "target": "Z100",
+      "formula": "=B2*C2",
+      "group": "forep_bad",
+      "result": {
+        "status": "excel_error",
+        "value": null,
+        "error_type": "#VALUE!"
+      }
+    },
+    {
+      "id": "forep:179:gold",
+      "target": "Z100",
+      "formula": "=B2*VALUE(C2)",
+      "group": "forep_gold",
+      "result": {
+        "status": "excel_error",
+        "value": null,
+        "error_type": "#VALUE!"
+      }
+    },
+    {
+      "id": "forep:615:bad",
+      "target": "Z100",
+      "formula": "=C2/D3",
+      "group": "forep_bad",
+      "result": {
+        "status": "excel_error",
+        "value": null,
+        "error_type": "#DIV/0!"
+      }
+    },
+    {
+      "id": "forep:615:gold",
+      "target": "Z100",
+      "formula": "=IF(D3=0, \"\", C2/D3)",
+      "group": "forep_gold",
+      "result": {
+        "status": "ok",
+        "value": "",
+        "error_type": null
+      }
+    },
+    {
+      "id": "forep:364:bad",
+      "target": "Z100",
+      "formula": "=VLOOKUP(\"Grapes\", A2:C4, 2, FALSE)",
+      "group": "forep_bad",
+      "result": {
+        "status": "excel_error",
+        "value": null,
+        "error_type": "#N/A"
+      }
+    },
+    {
+      "id": "forep:364:gold",
+      "target": "Z100",
+      "formula": "=VLOOKUP(\"Apple\", A2:C4, 2, FALSE)",
+      "group": "forep_gold",
+      "result": {
+        "status": "ok",
+        "value": 1.2,
+        "error_type": null
+      }
+    },
+    {
+      "id": "forep:310:bad",
+      "target": "Z100",
+      "formula": "=SUMIF(A2:A4, \"Banana\", Prce(A2:A4))",
+      "group": "forep_bad",
+      "result": {
+        "status": "excel_error",
+        "value": null,
+        "error_type": "#VALUE!"
+      }
+    },
+    {
+      "id": "forep:310:gold",
+      "target": "Z100",
+      "formula": "=SUMIF(A2:A4, \"Banana\", Price(A2:A4))",
+      "group": "forep_gold",
+      "result": {
+        "status": "excel_error",
+        "value": null,
+        "error_type": "#VALUE!"
+      }
+    },
+    {
+      "id": "forep:246:bad",
+      "target": "Z100",
+      "formula": "=Sheet1!B2+Sheet1!C2+Sheet1!#REF!",
+      "group": "forep_bad",
+      "result": {
+        "status": "excel_error",
+        "value": null,
+        "error_type": "#REF!"
+      }
+    },
+    {
+      "id": "forep:246:gold",
+      "target": "Z100",
+      "formula": "=Sheet1!B2+Sheet1!C2+Sheet1!D2",
+      "group": "forep_gold",
+      "result": {
+        "status": "ok",
+        "value": 11.0,
+        "error_type": null
+      }
+    },
+    {
+      "id": "forep:283:bad",
+      "target": "Z100",
+      "formula": "=SUM(B2*D5)",
+      "group": "forep_bad",
+      "result": {
+        "status": "excel_error",
+        "value": null,
+        "error_type": "#VALUE!"
+      }
+    },
+    {
+      "id": "forep:283:gold",
+      "target": "Z100",
+      "formula": "=SUM(B2*C2)",
+      "group": "forep_gold",
+      "result": {
+        "status": "ok",
+        "value": 1500.0,
+        "error_type": null
+      }
+    },
+    {
+      "id": "forep:540:bad",
+      "target": "Z100",
+      "formula": "=B4/C4",
+      "group": "forep_bad",
+      "result": {
+        "status": "excel_error",
+        "value": null,
+        "error_type": "#DIV/0!"
+      }
+    },
+    {
+      "id": "forep:540:gold",
+      "target": "Z100",
+      "formula": "=IF(C4=0, \"\", B4/C4)",
+      "group": "forep_gold",
+      "result": {
+        "status": "ok",
+        "value": "",
+        "error_type": null
+      }
+    },
+    {
+      "id": "forep:17:bad",
+      "target": "Z100",
+      "formula": "=INDEX(B2:B4, MATCH(\"D\", A2:A4, 0))",
+      "group": "forep_bad",
+      "result": {
+        "status": "excel_error",
+        "value": null,
+        "error_type": "#N/A"
+      }
+    },
+    {
+      "id": "forep:17:gold",
+      "target": "Z100",
+      "formula": "=INDEX(B2:B4, MATCH(\"C\", A2:A4, 0))",
+      "group": "forep_gold",
+      "result": {
+        "status": "ok",
+        "value": 25,
+        "error_type": null
+      }
+    },
+    {
+      "id": "forep:146:bad",
+      "target": "Z100",
+      "formula": "=SUMM(B2*C2, B3*C3, B4*C4)",
+      "group": "forep_bad",
+      "result": {
+        "status": "excel_error",
+        "value": null,
+        "error_type": "#NAME?"
+      }
+    },
+    {
+      "id": "forep:146:gold",
+      "target": "Z100",
+      "formula": "=SUM(B2*C2, B3*C3, B4*C4)",
+      "group": "forep_gold",
+      "result": {
+        "status": "ok",
+        "value": 34.0,
+        "error_type": null
+      }
+    },
+    {
+      "id": "forep:370:bad",
+      "target": "Z100",
+      "formula": "=VLOOKUP(\"Charlie\", Sheet1!A:A, 2, FALSE)",
+      "group": "forep_bad",
+      "result": {
+        "status": "resource_limit",
+        "detail": "Whole-axis expansion excluded for formulas",
+        "value": null,
+        "error_type": null
+      }
+    },
+    {
+      "id": "forep:370:gold",
+      "target": "Z100",
+      "formula": "=VLOOKUP(\"Charlie\", Sheet1!A:B, 2, FALSE)",
+      "group": "forep_gold",
+      "result": {
+        "status": "resource_limit",
+        "detail": "Whole-axis expansion excluded for formulas",
+        "value": null,
+        "error_type": null
+      }
+    },
+    {
+      "id": "forep:126:bad",
+      "target": "Z100",
+      "formula": "=B2+B3",
+      "group": "forep_bad",
+      "result": {
+        "status": "excel_error",
+        "value": null,
+        "error_type": "#VALUE!"
+      }
+    },
+    {
+      "id": "forep:126:gold",
+      "target": "Z100",
+      "formula": "=B2+VALUE(B3)",
+      "group": "forep_gold",
+      "result": {
+        "status": "excel_error",
+        "value": null,
+        "error_type": "#VALUE!"
+      }
+    },
+    {
+      "id": "forep:469:bad",
+      "target": "Z100",
+      "formula": "=A2/B2 + A3/B1",
+      "group": "forep_bad",
+      "result": {
+        "status": "excel_error",
+        "value": null,
+        "error_type": "#DIV/0!"
+      }
+    },
+    {
+      "id": "forep:469:gold",
+      "target": "Z100",
+      "formula": "=IF(B2=0,0,A2/B2) + A3/B1",
+      "group": "forep_gold",
+      "result": {
+        "status": "ok",
+        "value": 3.0,
+        "error_type": null
+      }
+    },
+    {
+      "id": "forep:509:bad",
+      "target": "Z100",
+      "formula": "=VLOOKUP(105, A2:C4, 2, FALSE)",
+      "group": "forep_bad",
+      "result": {
+        "status": "excel_error",
+        "value": null,
+        "error_type": "#N/A"
+      }
+    },
+    {
+      "id": "forep:509:gold",
+      "target": "Z100",
+      "formula": "=VLOOKUP(101, A2:C4, 2, FALSE)",
+      "group": "forep_gold",
+      "result": {
+        "status": "ok",
+        "value": "Apple",
+        "error_type": null
+      }
+    },
+    {
+      "id": "forep:216:bad",
+      "target": "Z100",
+      "formula": "=SUMM(B2:C2)",
+      "group": "forep_bad",
+      "result": {
+        "status": "excel_error",
+        "value": null,
+        "error_type": "#NAME?"
+      }
+    },
+    {
+      "id": "forep:216:gold",
+      "target": "Z100",
+      "formula": "=SUM(B2:C2)",
+      "group": "forep_gold",
+      "result": {
+        "status": "ok",
+        "value": 50030.0,
+        "error_type": null
+      }
+    },
+    {
+      "id": "forep:248:bad",
+      "target": "Z100",
+      "formula": "=VLOOKUP(\"Alice\",A2:B3,5,FALSE)",
+      "group": "forep_bad",
+      "result": {
+        "status": "excel_error",
+        "value": null,
+        "error_type": "#REF!"
+      }
+    },
+    {
+      "id": "forep:248:gold",
+      "target": "Z100",
+      "formula": "=VLOOKUP(\"Alice\",A2:C3,3,FALSE)",
+      "group": "forep_gold",
+      "result": {
+        "status": "ok",
+        "value": 1000,
+        "error_type": null
+      }
+    },
+    {
+      "id": "forep:233:bad",
+      "target": "Z100",
+      "formula": "=A1+A3",
+      "group": "forep_bad",
+      "result": {
+        "status": "excel_error",
+        "value": null,
+        "error_type": "#VALUE!"
+      }
+    },
+    {
+      "id": "forep:233:gold",
+      "target": "Z100",
+      "formula": "=A1+B1",
+      "group": "forep_gold",
+      "result": {
+        "status": "ok",
+        "value": 13.0,
+        "error_type": null
+      }
+    },
+    {
+      "id": "forep:114:bad",
+      "target": "Z100",
+      "formula": "=(A2+C2)/B2",
+      "group": "forep_bad",
+      "result": {
+        "status": "excel_error",
+        "value": null,
+        "error_type": "#DIV/0!"
+      }
+    },
+    {
+      "id": "forep:114:gold",
+      "target": "Z100",
+      "formula": "=(A2+C2)/IF(B2=0, 1, B2)",
+      "group": "forep_gold",
+      "result": {
+        "status": "ok",
+        "value": 30.0,
+        "error_type": null
+      }
+    },
+    {
+      "id": "forep:514:bad",
+      "target": "Z100",
+      "formula": "=VLOOKUP(\"Grapes\", A2:C4, 2, FALSE)",
+      "group": "forep_bad",
+      "result": {
+        "status": "excel_error",
+        "value": null,
+        "error_type": "#N/A"
+      }
+    },
+    {
+      "id": "forep:514:gold",
+      "target": "Z100",
+      "formula": "=IFERROR(VLOOKUP(\"Grapes\", A2:C4, 2, FALSE), \"\")",
+      "group": "forep_gold",
+      "result": {
+        "status": "ok",
+        "value": "",
+        "error_type": null
+      }
+    },
+    {
+      "id": "forep:588:bad",
+      "target": "Z100",
+      "formula": "=SUM(B2:B3) + MULTIPLY(C2, C3)",
+      "group": "forep_bad",
+      "result": {
+        "status": "excel_error",
+        "value": null,
+        "error_type": "#NAME?"
+      }
+    },
+    {
+      "id": "forep:588:gold",
+      "target": "Z100",
+      "formula": "=SUM(B2:B3) + C2 * C3",
+      "group": "forep_gold",
+      "result": {
+        "status": "ok",
+        "value": 37.5,
+        "error_type": null
+      }
+    },
+    {
+      "id": "forep:371:bad",
+      "target": "Z100",
+      "formula": "=VLOOKUP(\"John\", A1:C4, 5, FALSE)",
+      "group": "forep_bad",
+      "result": {
+        "status": "excel_error",
+        "value": null,
+        "error_type": "#REF!"
+      }
+    },
+    {
+      "id": "forep:371:gold",
+      "target": "Z100",
+      "formula": "=VLOOKUP(\"John\", A1:C4, 3, FALSE)",
+      "group": "forep_gold",
+      "result": {
+        "status": "ok",
+        "value": 50000,
+        "error_type": null
+      }
+    },
+    {
+      "id": "forep:356:bad",
+      "target": "Z100",
+      "formula": "=Sheet1!C2=Sheet1!A2+Sheet1!B1",
+      "group": "forep_bad",
+      "result": {
+        "status": "excel_error",
+        "value": null,
+        "error_type": "#VALUE!"
+      }
+    },
+    {
+      "id": "forep:356:gold",
+      "target": "Z100",
+      "formula": "=Sheet1!C2=Sheet1!A2+Sheet1!B2",
+      "group": "forep_gold",
+      "result": {
+        "status": "ok",
+        "value": false,
+        "error_type": null
+      }
+    },
+    {
+      "id": "forep:598:bad",
+      "target": "Z100",
+      "formula": "=SUM(B3/C2, D3/E2)",
+      "group": "forep_bad",
+      "result": {
+        "status": "excel_error",
+        "value": null,
+        "error_type": "#DIV/0!"
+      }
+    },
+    {
+      "id": "forep:598:gold",
+      "target": "Z100",
+      "formula": "=SUM(B3/C2, D3/(IF(E2=0,1,E2)))",
+      "group": "forep_gold",
+      "result": {
+        "status": "ok",
+        "value": 305.0,
+        "error_type": null
+      }
+    },
+    {
+      "id": "forep:366:bad",
+      "target": "Z100",
+      "formula": "=INDEX(B2:B4, MATCH(\"Grapes\", A2:A4, 0))",
+      "group": "forep_bad",
+      "result": {
+        "status": "excel_error",
+        "value": null,
+        "error_type": "#N/A"
+      }
+    },
+    {
+      "id": "forep:366:gold",
+      "target": "Z100",
+      "formula": "=IFERROR(INDEX(B2:B4, MATCH(\"Grapes\", A2:A4, 0)), \"\")",
+      "group": "forep_gold",
+      "result": {
+        "status": "ok",
+        "value": "",
+        "error_type": null
+      }
+    },
+    {
+      "id": "forep:380:bad",
+      "target": "Z100",
+      "formula": "=SUMM(B2:C3)",
+      "group": "forep_bad",
+      "result": {
+        "status": "excel_error",
+        "value": null,
+        "error_type": "#NAME?"
+      }
+    },
+    {
+      "id": "forep:380:gold",
+      "target": "Z100",
+      "formula": "=SUM(B2:C3)",
+      "group": "forep_gold",
+      "result": {
+        "status": "ok",
+        "value": 27.0,
+        "error_type": null
+      }
+    },
+    {
+      "id": "forep:298:bad",
+      "target": "Z100",
+      "formula": "=VLOOKUP(\"Anna\", A:A, 4, FALSE)",
+      "group": "forep_bad",
+      "result": {
+        "status": "resource_limit",
+        "detail": "Whole-axis expansion excluded for formulas",
+        "value": null,
+        "error_type": null
+      }
+    },
+    {
+      "id": "forep:298:gold",
+      "target": "Z100",
+      "formula": "=VLOOKUP(\"Anna\", A:C, 3, FALSE)",
+      "group": "forep_gold",
+      "result": {
+        "status": "resource_limit",
+        "detail": "Whole-axis expansion excluded for formulas",
+        "value": null,
+        "error_type": null
+      }
+    },
+    {
+      "id": "forep:430:bad",
+      "target": "Z100",
+      "formula": "=SUM(B2*C2, B3*C3, \"abc\")",
+      "group": "forep_bad",
+      "result": {
+        "status": "excel_error",
+        "value": null,
+        "error_type": "#VALUE!"
+      }
+    },
+    {
+      "id": "forep:430:gold",
+      "target": "Z100",
+      "formula": "=SUM(B2*C2, B3*C3)",
+      "group": "forep_gold",
+      "result": {
+        "status": "ok",
+        "value": 440.0,
+        "error_type": null
+      }
+    },
+    {
+      "id": "nl:train:4789:1",
+      "target": "Z100",
+      "formula": "=MIN(FILTER(B2:B6, (E2:E6>5)*(G2:G6>38)))",
+      "group": "nl_easy",
+      "result": {
+        "status": "excel_error",
+        "value": null,
+        "error_type": "#VALUE!"
+      }
+    },
+    {
+      "id": "nl:train:106:4",
+      "target": "Z100",
+      "formula": "=FILTER(C2:C6,A2:A6=\"australia\")",
+      "group": "nl_easy",
+      "result": {
+        "status": "ok",
+        "value": "Arista",
+        "error_type": null
+      }
+    },
+    {
+      "id": "nl:train:1172:1",
+      "target": "Z100",
+      "formula": "=SUM(FILTER(D2:D13, B2:B13=180))",
+      "group": "nl_easy",
+      "result": {
+        "status": "ok",
+        "value": 6.0,
+        "error_type": null
+      }
+    },
+    {
+      "id": "nl:train:3855:3",
+      "target": "Z100",
+      "formula": "=FILTER(C2:C7,E2:E7=\"western oval\")",
+      "group": "nl_easy",
+      "result": {
+        "status": "ok",
+        "value": "Melbourne",
+        "error_type": null
+      }
+    },
+    {
+      "id": "nl:train:12516:2",
+      "target": "Z100",
+      "formula": "=FILTER(A2:A18,(C2:C18=\"united states\")*(B2:B18=\"raymond floyd\"))",
+      "group": "nl_easy",
+      "result": {
+        "status": "ok",
+        "value": "T10",
+        "error_type": null
+      }
+    },
+    {
+      "id": "nl:train:13135:3",
+      "target": "Z100",
+      "formula": "=SUM(FILTER(F2:F13, (D2:D13=14)*(C2:C13>0)))",
+      "group": "nl_easy",
+      "result": {
+        "status": "excel_error",
+        "value": null,
+        "error_type": "#VALUE!"
+      }
+    },
+    {
+      "id": "nl:train:4453:3",
+      "target": "Z100",
+      "formula": "=MAXIFS(A2:A15,D2:D15,\"L 96–103 (OT)\")",
+      "group": "nl_easy",
+      "result": {
+        "status": "ok",
+        "value": 64,
+        "error_type": null
+      }
+    },
+    {
+      "id": "nl:train:11826:0",
+      "target": "Z100",
+      "formula": "=FILTER(D2:D6,(C2:C6=\"center\")*(B2:B6=\"joakim andersson\"))",
+      "group": "nl_easy",
+      "result": {
+        "status": "ok",
+        "value": "Sweden",
+        "error_type": null
+      }
+    },
+    {
+      "id": "nl:train:11444:0",
+      "target": "Z100",
+      "formula": "=FILTER(B2:B19,(C2:C19=\"Indy F3 Challenge\")*(E2:E19=\"John Martin\"))",
+      "group": "nl_easy",
+      "result": {
+        "status": "ok",
+        "value": 1,
+        "error_type": null
+      }
+    },
+    {
+      "id": "nl:train:15203:3",
+      "target": "Z100",
+      "formula": "=SUMIFS(F2:F7,C2:C7,\"carlton\")",
+      "group": "nl_easy",
+      "result": {
+        "status": "ok",
+        "value": 0.0,
+        "error_type": null
+      }
+    },
+    {
+      "id": "nl:train:6816:0",
+      "target": "Z100",
+      "formula": "=FILTER(C2:C12,B2:B12=\"90.3 fm\")",
+      "group": "nl_easy",
+      "result": {
+        "status": "ok",
+        "value": "Bay Minette, Alabama",
+        "error_type": null
+      }
+    },
+    {
+      "id": "nl:train:2104:1",
+      "target": "Z100",
+      "formula": "=SUMIFS(A2:A18,C2:C18,\"san diego chargers\")",
+      "group": "nl_easy",
+      "result": {
+        "status": "ok",
+        "value": 4.0,
+        "error_type": null
+      }
+    },
+    {
+      "id": "nl:train:34:1",
+      "target": "Z100",
+      "formula": "=FILTER(E2:E13,(B2:B13<1991)*(A2:A13=\"runner-up\"))",
+      "group": "nl_easy",
+      "result": {
+        "status": "ok",
+        "value": "Martín Jaite",
+        "error_type": null
+      }
+    },
+    {
+      "id": "nl:train:15057:2",
+      "target": "Z100",
+      "formula": "=SUM(FILTER(I2:I17, (G2:G17<49)*(A2:A17<8)))",
+      "group": "nl_easy",
+      "result": {
+        "status": "excel_error",
+        "value": null,
+        "error_type": "#VALUE!"
+      }
+    },
+    {
+      "id": "nl:train:1588:0",
+      "target": "Z100",
+      "formula": "=SUMIFS(E2:E11,B2:B11,\"潜山县 / 潛山縣\")",
+      "group": "nl_easy",
+      "result": {
+        "status": "ok",
+        "value": 246300.0,
+        "error_type": null
+      }
+    },
+    {
+      "id": "nl:train:3944:0",
+      "target": "Z100",
+      "formula": "=SUM(FILTER(E2:E9, A2:A9=1))",
+      "group": "nl_easy",
+      "result": {
+        "status": "ok",
+        "value": 515.0,
+        "error_type": null
+      }
+    },
+    {
+      "id": "nl:train:12219:0",
+      "target": "Z100",
+      "formula": "=SUM(FILTER(B2:B8, A2:A8>83))",
+      "group": "nl_easy",
+      "result": {
+        "status": "ok",
+        "value": 14.0,
+        "error_type": null
+      }
+    },
+    {
+      "id": "nl:train:7961:19",
+      "target": "Z100",
+      "formula": "=SUMMARIZE(C2:C12,SUMX(A2:A12))",
+      "group": "nl_easy",
+      "result": {
+        "status": "excel_error",
+        "value": null,
+        "error_type": "#NAME?"
+      }
+    },
+    {
+      "id": "nl:train:732:0",
+      "target": "Z100",
+      "formula": "=FILTER(F2:F12,B2:B12=\"Cuenca\")",
+      "group": "nl_easy",
+      "result": {
+        "status": "ok",
+        "value": 2004,
+        "error_type": null
+      }
+    },
+    {
+      "id": "nl:train:14554:1",
+      "target": "Z100",
+      "formula": "=MAX(FILTER(B2:B15, (C2:C15>2003)*(J2:J15<27)))",
+      "group": "nl_easy",
+      "result": {
+        "status": "ok",
+        "value": 1978,
+        "error_type": null
+      }
+    },
+    {
+      "id": "nl:train:7379:0",
+      "target": "Z100",
+      "formula": "=LET(query1,SUMMARIZE(G2:G6,SUMX(E2:E6)),FILTER(query1,CHOOSECOLS(query1,2)=127.5))",
+      "group": "nl_hard",
+      "result": {
+        "status": "engine_error",
+        "value": null,
+        "error_type": null,
+        "detail": "Missing calculated cell Z100"
+      }
+    },
+    {
+      "id": "nl:train:12205:1",
+      "target": "Z100",
+      "formula": "=LET(query1,LET(query1,FILTER(A2:G7,A2:A7=\"carlton\"),SUMMARIZE(CHOOSECOLS(query1,3),SUMX(CHOOSECOLS(query1,6)))),FILTER(query1,CHOOSECOLS(query1,2)>23365))",
+      "group": "nl_hard",
+      "result": {
+        "status": "engine_error",
+        "value": null,
+        "error_type": null,
+        "detail": "Missing calculated cell Z100"
+      }
+    },
+    {
+      "id": "nl:train:5314:4",
+      "target": "Z100",
+      "formula": "=LET(query1,SUMMARIZE(E2:E13,SUMX(A2:A13)),FILTER(query1,CHOOSECOLS(query1,2)=1))",
+      "group": "nl_hard",
+      "result": {
+        "status": "engine_error",
+        "value": null,
+        "error_type": null,
+        "detail": "Missing calculated cell Z100"
+      }
+    },
+    {
+      "id": "nl:train:1768:3",
+      "target": "Z100",
+      "formula": "=LET(query1,SUMMARIZE(F2:F20,SUMX(A2:A20)),FILTER(query1,CHOOSECOLS(query1,2)=113))",
+      "group": "nl_hard",
+      "result": {
+        "status": "engine_error",
+        "value": null,
+        "error_type": null,
+        "detail": "Missing calculated cell Z100"
+      }
+    },
+    {
+      "id": "nl:train:1859:3",
+      "target": "Z100",
+      "formula": "=LET(query1,SUMMARIZE(E2:E9,SUMX(B2:B9),SUMX(A2:A9)),FILTER(query1,(CHOOSECOLS(query1,2)<4)*(CHOOSECOLS(query1,3)>4)))",
+      "group": "nl_hard",
+      "result": {
+        "status": "engine_error",
+        "value": null,
+        "error_type": null,
+        "detail": "Missing calculated cell Z100"
+      }
+    },
+    {
+      "id": "nl:train:10807:0",
+      "target": "Z100",
+      "formula": "=LET(query1,SUMMARIZE(B2:B13,SUMX(F2:F13)),FILTER(query1,CHOOSECOLS(query1,2)>342))",
+      "group": "nl_hard",
+      "result": {
+        "status": "engine_error",
+        "value": null,
+        "error_type": null,
+        "detail": "Missing calculated cell Z100"
+      }
+    },
+    {
+      "id": "nl:train:5433:2",
+      "target": "Z100",
+      "formula": "=LET(query1,LET(query1,FILTER(A2:H15,D2:D15=\"Charles Haid\"),SUMMARIZE(CHOOSECOLS(query1,5),SUMX(CHOOSECOLS(query1,1)))),FILTER(query1,CHOOSECOLS(query1,2)=54))",
+      "group": "nl_hard",
+      "result": {
+        "status": "engine_error",
+        "value": null,
+        "error_type": null,
+        "detail": "Missing calculated cell Z100"
+      }
+    },
+    {
+      "id": "nl:train:13302:12",
+      "target": "Z100",
+      "formula": "=LET(query1,SUMMARIZE(B2:B16,SUMX(A2:A16)),FILTER(query1,CHOOSECOLS(query1,3)>=2))",
+      "group": "nl_hard",
+      "result": {
+        "status": "engine_error",
+        "value": null,
+        "error_type": null,
+        "detail": "Missing calculated cell Z100"
+      }
+    },
+    {
+      "id": "nl:train:4034:30",
+      "target": "Z100",
+      "formula": "=TAKE(SORT(SUMMARIZE(A2:A13,MAXX(F2:F13)), 2, -1), 2)",
+      "group": "nl_hard",
+      "result": {
+        "status": "engine_error",
+        "value": null,
+        "error_type": null,
+        "detail": "(\"Failed DISPATCHING '%s' due to:\\n  %r\", 'MAXX', NotImplementedError())"
+      }
+    },
+    {
+      "id": "nl:train:9106:0",
+      "target": "Z100",
+      "formula": "=LET(query1,SUMMARIZE(B2:B11,SUMX(D2:D11),SUMX(E2:E11)),FILTER(query1,(CHOOSECOLS(query1,2)<2)*(CHOOSECOLS(query1,3)>200000)))",
+      "group": "nl_hard",
+      "result": {
+        "status": "engine_error",
+        "value": null,
+        "error_type": null,
+        "detail": "Missing calculated cell Z100"
+      }
+    },
+    {
+      "id": "nl:train:11283:3",
+      "target": "Z100",
+      "formula": "=LET(query1,SUMMARIZE(B2:B6,SUMX(D2:D6)),FILTER(query1,CHOOSECOLS(query1,2)=13598))",
+      "group": "nl_hard",
+      "result": {
+        "status": "engine_error",
+        "value": null,
+        "error_type": null,
+        "detail": "Missing calculated cell Z100"
+      }
+    },
+    {
+      "id": "nl:train:15372:2",
+      "target": "Z100",
+      "formula": "=LET(query1,SUMMARIZE(C2:C9,SUMX(F2:F9)),FILTER(query1,CHOOSECOLS(query1,2)=1300))",
+      "group": "nl_hard",
+      "result": {
+        "status": "engine_error",
+        "value": null,
+        "error_type": null,
+        "detail": "Missing calculated cell Z100"
+      }
+    },
+    {
+      "id": "nl:train:6957:12",
+      "target": "Z100",
+      "formula": "=LET(query1,LET(query1,FILTER(A2:F5,A2:A5>3),SUMMARIZE(CHOOSECOLS(query1,6),SUMX(CHOOSECOLS(query1,5)))),FILTER(query1,CHOOSECOLS(query1,2)>500))",
+      "group": "nl_hard",
+      "result": {
+        "status": "engine_error",
+        "value": null,
+        "error_type": null,
+        "detail": "Missing calculated cell Z100"
+      }
+    },
+    {
+      "id": "nl:train:4824:0",
+      "target": "Z100",
+      "formula": "=LET(query1,LET(query1,FILTER(A2:F13,F2:F13=2007),SUMMARIZE(CHOOSECOLS(query1,5),SUMX(CHOOSECOLS(query1,3)))),FILTER(query1,CHOOSECOLS(query1,2)>1797))",
+      "group": "nl_hard",
+      "result": {
+        "status": "engine_error",
+        "value": null,
+        "error_type": null,
+        "detail": "Missing calculated cell Z100"
+      }
+    },
+    {
+      "id": "nl:train:5570:0",
+      "target": "Z100",
+      "formula": "=LET(query1,LET(query1,FILTER(A2:E6,A2:A6=\"tri-city storm\"),SUMMARIZE(CHOOSECOLS(query1,5),SUMX(CHOOSECOLS(query1,4)))),FILTER(query1,CHOOSECOLS(query1,2)>1))",
+      "group": "nl_hard",
+      "result": {
+        "status": "engine_error",
+        "value": null,
+        "error_type": null,
+        "detail": "Missing calculated cell Z100"
+      }
+    },
+    {
+      "id": "nl:train:12205:0",
+      "target": "Z100",
+      "formula": "=LET(query1,LET(query1,FILTER(A2:G7,E2:E7=\"vfl park\"),SUMMARIZE(CHOOSECOLS(query1,3),SUMX(CHOOSECOLS(query1,6)))),FILTER(query1,CHOOSECOLS(query1,2)>10530))",
+      "group": "nl_hard",
+      "result": {
+        "status": "engine_error",
+        "value": null,
+        "error_type": null,
+        "detail": "Missing calculated cell Z100"
+      }
+    },
+    {
+      "id": "nl:train:13814:2",
+      "target": "Z100",
+      "formula": "=LET(query1,SUMMARIZE(C2:C7,SUMX(A2:A7)),FILTER(query1,CHOOSECOLS(query1,2)>3))",
+      "group": "nl_hard",
+      "result": {
+        "status": "engine_error",
+        "value": null,
+        "error_type": null,
+        "detail": "Missing calculated cell Z100"
+      }
+    },
+    {
+      "id": "nl:train:5690:0",
+      "target": "Z100",
+      "formula": "=LET(query1,SUMMARIZE(A2:A12,SUMX(D2:D12),SUMX(G2:G12)),FILTER(query1,(CHOOSECOLS(query1,2)>18)*(CHOOSECOLS(query1,3)=36)))",
+      "group": "nl_hard",
+      "result": {
+        "status": "engine_error",
+        "value": null,
+        "error_type": null,
+        "detail": "Missing calculated cell Z100"
+      }
+    },
+    {
+      "id": "nl:train:5814:1",
+      "target": "Z100",
+      "formula": "=LET(query1,LET(query1,FILTER(A2:E7,B2:B7=\"fiji\"),SUMMARIZE(CHOOSECOLS(query1,1),SUMX(CHOOSECOLS(query1,5)))),FILTER(query1,CHOOSECOLS(query1,2)=12))",
+      "group": "nl_hard",
+      "result": {
+        "status": "engine_error",
+        "value": null,
+        "error_type": null,
+        "detail": "Missing calculated cell Z100"
+      }
+    },
+    {
+      "id": "nl:train:7646:12",
+      "target": "Z100",
+      "formula": "=HSTACK(SUM(B2:B16), ROWS(UNIQUE(C2:C16)))",
+      "group": "nl_hard",
+      "result": {
+        "status": "excel_error",
+        "value": null,
+        "error_type": "#VALUE!"
+      }
+    },
+    {
+      "id": "nl:train:15033:1",
+      "target": "Z100",
+      "formula": "=UNIQUE(CHOOSECOLS(FILTER(A2:E12,B2:B12=\"philip parkin\"),5))",
+      "group": "nl_medium",
+      "result": {
+        "status": "ok",
+        "value": "–2",
+        "error_type": null
+      }
+    },
+    {
+      "id": "nl:train:10747:3",
+      "target": "Z100",
+      "formula": "=UNIQUE(CHOOSECOLS(FILTER(A2:F6,(D2:D6=\"(none)\")*(F2:F6=\"belle j. rosen\")),5))",
+      "group": "nl_medium",
+      "result": {
+        "status": "ok",
+        "value": "Darwin J. Meserole",
+        "error_type": null
+      }
+    },
+    {
+      "id": "nl:train:2701:0",
+      "target": "Z100",
+      "formula": "=UNIQUE(CHOOSECOLS(FILTER(A2:E14,E2:E14=\"rd 26, 2001\"),2))",
+      "group": "nl_medium",
+      "result": {
+        "status": "ok",
+        "value": "60-18",
+        "error_type": null
+      }
+    },
+    {
+      "id": "nl:train:9450:2",
+      "target": "Z100",
+      "formula": "=UNIQUE(CHOOSECOLS(FILTER(A2:E11,(C2:C11=\"2–0\")*(B2:B11=\"wolverhampton wanderers\")),4))",
+      "group": "nl_medium",
+      "result": {
+        "status": "ok",
+        "value": "Stoke",
+        "error_type": null
+      }
+    },
+    {
+      "id": "nl:train:6305:1",
+      "target": "Z100",
+      "formula": "=UNIQUE(CHOOSECOLS(FILTER(A2:E13,(D2:D13=\"playstation 3\")*(A2:A13<2009)),2))",
+      "group": "nl_medium",
+      "result": {
+        "status": "ok",
+        "value": "Metal Gear Solid 4: Guns of the Patriots",
+        "error_type": null
+      }
+    },
+    {
+      "id": "nl:train:601:3",
+      "target": "Z100",
+      "formula": "=UNIQUE(CHOOSECOLS(FILTER(A2:G12,A2:A12=\"albert daeger\"),6))",
+      "group": "nl_medium",
+      "result": {
+        "status": "ok",
+        "value": "December 2, 1932",
+        "error_type": null
+      }
+    },
+    {
+      "id": "nl:train:5679:3",
+      "target": "Z100",
+      "formula": "=UNIQUE(CHOOSECOLS(FILTER(A2:E14,C2:C14=\"at edmonton oilers\"),4))",
+      "group": "nl_medium",
+      "result": {
+        "status": "ok",
+        "value": "6 - 3",
+        "error_type": null
+      }
+    },
+    {
+      "id": "nl:train:863:1",
+      "target": "Z100",
+      "formula": "=UNIQUE(CHOOSECOLS(FILTER(A2:G7,C2:C7=\"geelong\"),5))",
+      "group": "nl_medium",
+      "result": {
+        "status": "ok",
+        "value": "VFL Park",
+        "error_type": null
+      }
+    },
+    {
+      "id": "nl:train:2931:1",
+      "target": "Z100",
+      "formula": "=UNIQUE(CHOOSECOLS(FILTER(A2:F12,B2:B12=\"Milton H. West\"),5))",
+      "group": "nl_medium",
+      "result": {
+        "status": "ok",
+        "value": "Retired Democratic hold",
+        "error_type": null
+      }
+    },
+    {
+      "id": "nl:train:548:1",
+      "target": "Z100",
+      "formula": "=UNIQUE(CHOOSECOLS(FILTER(A2:E10,D2:D10=\"l7-33\"),3))",
+      "group": "nl_medium",
+      "result": {
+        "status": "ok",
+        "value": "Memorial Stadium • Minneapolis, MN",
+        "error_type": null
+      }
+    },
+    {
+      "id": "nl:train:5383:3",
+      "target": "Z100",
+      "formula": "=UNIQUE(CHOOSECOLS(FILTER(A2:E17,(A2:A17=\"t10\")*(B2:B17=\"jay haas\")),3))",
+      "group": "nl_medium",
+      "result": {
+        "status": "ok",
+        "value": "United States",
+        "error_type": null
+      }
+    },
+    {
+      "id": "nl:train:9673:3",
+      "target": "Z100",
+      "formula": "=UNIQUE(CHOOSECOLS(FILTER(A2:E6,C2:C6=\"0:1\"),2))",
+      "group": "nl_medium",
+      "result": {
+        "status": "ok",
+        "value": "Vida",
+        "error_type": null
+      }
+    },
+    {
+      "id": "nl:train:14510:2",
+      "target": "Z100",
+      "formula": "=UNIQUE(CHOOSECOLS(FILTER(A2:G7,C2:C7=\"richmond\"),2))",
+      "group": "nl_medium",
+      "result": {
+        "status": "ok",
+        "value": "2.16 (28)",
+        "error_type": null
+      }
+    },
+    {
+      "id": "nl:train:8749:0",
+      "target": "Z100",
+      "formula": "=UNIQUE(CHOOSECOLS(FILTER(A2:F7,D2:D7=\"2nd, southeast\"),3))",
+      "group": "nl_medium",
+      "result": {
+        "status": "ok",
+        "value": "NPSL",
+        "error_type": null
+      }
+    },
+    {
+      "id": "nl:train:14576:1",
+      "target": "Z100",
+      "formula": "=UNIQUE(CHOOSECOLS(FILTER(A2:E7,B2:B7=\"min patel\"),1))",
+      "group": "nl_medium",
+      "result": {
+        "status": "ok",
+        "value": "4-26",
+        "error_type": null
+      }
+    },
+    {
+      "id": "nl:train:7596:5",
+      "target": "Z100",
+      "formula": "=ROWS(UNIQUE(FILTER(E2:E13, B2:B13=\"Saturday, May 9, 2009\")))",
+      "group": "nl_medium",
+      "result": {
+        "status": "excel_error",
+        "value": null,
+        "error_type": "#VALUE!"
+      }
+    },
+    {
+      "id": "nl:train:8967:0",
+      "target": "Z100",
+      "formula": "=UNIQUE(CHOOSECOLS(FILTER(A2:E9,E2:E9=\"1-2\"),3))",
+      "group": "nl_medium",
+      "result": {
+        "status": "ok",
+        "value": "Triestina",
+        "error_type": null
+      }
+    },
+    {
+      "id": "nl:train:7623:4",
+      "target": "Z100",
+      "formula": "=UNIQUE(CHOOSECOLS(FILTER(A2:F7,B2:B7=\"cbfx-fm-6\"),5))",
+      "group": "nl_medium",
+      "result": {
+        "status": "ok",
+        "value": "C1",
+        "error_type": null
+      }
+    },
+    {
+      "id": "nl:train:13775:1",
+      "target": "Z100",
+      "formula": "=UNIQUE(CHOOSECOLS(FILTER(A2:E9,C2:C9=\"fk ibar\"),1))",
+      "group": "nl_medium",
+      "result": {
+        "status": "ok",
+        "value": "Gradski stadion",
+        "error_type": null
+      }
+    },
+    {
+      "id": "nl:train:11392:3",
+      "target": "Z100",
+      "formula": "=UNIQUE(CHOOSECOLS(FILTER(A2:G14,C2:C14=\"little sycamores\"),7))",
+      "group": "nl_medium",
+      "result": {
+        "status": "ok",
+        "value": "none (school closed)",
+        "error_type": null
+      }
+    }
+  ]
+}

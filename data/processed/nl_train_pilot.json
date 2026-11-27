@@ -1,0 +1,2418 @@
+{
+  "summary": {
+    "training_pairs": 52203,
+    "static_candidates": 19695,
+    "after_table_dedup_against_heldout": 19563,
+    "sample": 100,
+    "hf_ok": 73,
+    "excel_ok": 75,
+    "matched_normal": 73
+  },
+  "seed": 20261124,
+  "rows": [
+    {
+      "id": "nl:train:4569:1",
+      "target": "Z100",
+      "formula": "=SUMIFS(E2:E6,F2:F6,\"0-1\")",
+      "group": "easy",
+      "hf": {
+        "status": "ok",
+        "value": 0,
+        "error_type": null,
+        "elapsed_ms": 202.062,
+        "engine_ms": 4.135,
+        "table_loaded": true,
+        "detail": "",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      },
+      "excel": {
+        "status": "ok",
+        "value": 0.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "nl:train:98:3",
+      "target": "Z100",
+      "formula": "=MIN(FILTER(G2:G14, (F2:F14>6)*(A2:A14=\"broomfield school\")))",
+      "group": "easy",
+      "hf": {
+        "status": "ok",
+        "value": 114,
+        "error_type": null,
+        "elapsed_ms": 200.429,
+        "engine_ms": 2.611,
+        "table_loaded": true,
+        "detail": "",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      },
+      "excel": {
+        "status": "ok",
+        "value": 114.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "nl:train:1147:2",
+      "target": "Z100",
+      "formula": "=MAX(FILTER(H2:H6, (B2:B6>52)*(C2:C6>130)*(D2:D6<1990)))",
+      "group": "easy",
+      "hf": {
+        "status": "unsupported",
+        "value": null,
+        "error_type": "#N/A",
+        "elapsed_ms": 199.728,
+        "engine_ms": 4.044,
+        "table_loaded": true,
+        "detail": "Empty FILTER: Excel emits #CALC!, engine emits #N/A",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      },
+      "excel": {
+        "status": "excel_error",
+        "value": null,
+        "error_type": "#CALC!"
+      },
+      "agrees": false
+    },
+    {
+      "id": "nl:train:3710:1",
+      "target": "Z100",
+      "formula": "=FILTER(E2:E10,G2:G10=1995)",
+      "group": "easy",
+      "hf": {
+        "status": "ok",
+        "value": "Mass suicide",
+        "error_type": null,
+        "elapsed_ms": 223.243,
+        "engine_ms": 4.059,
+        "table_loaded": true,
+        "detail": "",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      },
+      "excel": {
+        "status": "ok",
+        "value": "Mass suicide",
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "nl:train:12227:0",
+      "target": "Z100",
+      "formula": "=FILTER(F2:F16,E2:E16=\"Medhurst\")",
+      "group": "easy",
+      "hf": {
+        "status": "ok",
+        "value": 1,
+        "error_type": null,
+        "elapsed_ms": 221.29,
+        "engine_ms": 3.671,
+        "table_loaded": true,
+        "detail": "",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      },
+      "excel": {
+        "status": "ok",
+        "value": 1.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "nl:train:12839:0",
+      "target": "Z100",
+      "formula": "=SUM(FILTER(E2:E11, (C2:C11=\"rothmans honda\")*(A2:A11=1992)))",
+      "group": "easy",
+      "hf": {
+        "status": "ok",
+        "value": 78,
+        "error_type": null,
+        "elapsed_ms": 210.819,
+        "engine_ms": 3.744,
+        "table_loaded": true,
+        "detail": "",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      },
+      "excel": {
+        "status": "ok",
+        "value": 78.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "nl:train:4287:0",
+      "target": "Z100",
+      "formula": "=FILTER(A2:A14,B2:B14=\"december 4, 1960\")",
+      "group": "easy",
+      "hf": {
+        "status": "ok",
+        "value": 11,
+        "error_type": null,
+        "elapsed_ms": 212.108,
+        "engine_ms": 3.07,
+        "table_loaded": true,
+        "detail": "",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      },
+      "excel": {
+        "status": "ok",
+        "value": 11.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "nl:train:11506:1",
+      "target": "Z100",
+      "formula": "=SUM(FILTER(E2:E11, (B2:B11=\"Formula Renault 2.0 NEC\")*(J2:J11=\"18th\")))",
+      "group": "easy",
+      "hf": {
+        "status": "ok",
+        "value": 0,
+        "error_type": null,
+        "elapsed_ms": 212.033,
+        "engine_ms": 2.614,
+        "table_loaded": true,
+        "detail": "",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      },
+      "excel": {
+        "status": "ok",
+        "value": 0.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "nl:train:11154:3",
+      "target": "Z100",
+      "formula": "=SUMIFS(D2:D9,B2:B9,\"Cenovus Energy\")",
+      "group": "easy",
+      "hf": {
+        "status": "ok",
+        "value": 427,
+        "error_type": null,
+        "elapsed_ms": 211.693,
+        "engine_ms": 2.88,
+        "table_loaded": true,
+        "detail": "",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      },
+      "excel": {
+        "status": "ok",
+        "value": 427.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "nl:train:14798:4",
+      "target": "Z100",
+      "formula": "=FILTER(E2:E18,(A2:A18>12)*(F2:F18=\"bye\"))",
+      "group": "easy",
+      "hf": {
+        "status": "ok",
+        "value": "Bye",
+        "error_type": null,
+        "elapsed_ms": 209.388,
+        "engine_ms": 5.323,
+        "table_loaded": true,
+        "detail": "",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      },
+      "excel": {
+        "status": "ok",
+        "value": "Bye",
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "nl:train:6594:0",
+      "target": "Z100",
+      "formula": "=FILTER(A2:A13,E2:E13=\"zarechie odintsovo\")",
+      "group": "easy",
+      "hf": {
+        "status": "ok",
+        "value": [
+          [
+            "Olga Fateyeva Category:Articles with hCards"
+          ],
+          [
+            "Lioubov Sokolova Category:Articles with hCards"
+          ],
+          [
+            "Yulia Merkulova Category:Articles with hCards"
+          ]
+        ],
+        "error_type": null,
+        "elapsed_ms": 201.67,
+        "engine_ms": 3.321,
+        "table_loaded": true,
+        "detail": "",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      },
+      "excel": {
+        "status": "ok",
+        "value": [
+          [
+            "Olga Fateyeva Category:Articles with hCards"
+          ],
+          [
+            "Lioubov Sokolova Category:Articles with hCards"
+          ],
+          [
+            "Yulia Merkulova Category:Articles with hCards"
+          ]
+        ],
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "nl:train:2052:2",
+      "target": "Z100",
+      "formula": "=FILTER(G2:G6,B2:B6=\"October 19\")",
+      "group": "easy",
+      "hf": {
+        "status": "ok",
+        "value": "Newman/Haas Racing",
+        "error_type": null,
+        "elapsed_ms": 206.887,
+        "engine_ms": 4.337,
+        "table_loaded": true,
+        "detail": "",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      },
+      "excel": {
+        "status": "ok",
+        "value": "Newman/Haas Racing",
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "nl:train:24:1",
+      "target": "Z100",
+      "formula": "=SUM(FILTER(D2:D9, (E2:E9=16.325)*(C2:C9>7.3)))",
+      "group": "easy",
+      "hf": {
+        "status": "unsupported",
+        "value": null,
+        "error_type": "#N/A",
+        "elapsed_ms": 210.554,
+        "engine_ms": 3.427,
+        "table_loaded": true,
+        "detail": "Empty FILTER: Excel emits #CALC!, engine emits #N/A",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      },
+      "excel": {
+        "status": "excel_error",
+        "value": null,
+        "error_type": "#CALC!"
+      },
+      "agrees": false
+    },
+    {
+      "id": "nl:train:15150:1",
+      "target": "Z100",
+      "formula": "=FILTER(C2:C13,(D2:D13=\"running back\")*(E2:E13=\"san jose state\"))",
+      "group": "easy",
+      "hf": {
+        "status": "ok",
+        "value": "Johnny Johnson",
+        "error_type": null,
+        "elapsed_ms": 203.801,
+        "engine_ms": 3.839,
+        "table_loaded": true,
+        "detail": "",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      },
+      "excel": {
+        "status": "ok",
+        "value": "Johnny Johnson",
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "nl:train:14636:2",
+      "target": "Z100",
+      "formula": "=FILTER(B2:B15,C2:C15=\"m (ft 6in)\")",
+      "group": "easy",
+      "hf": {
+        "status": "ok",
+        "value": "D",
+        "error_type": null,
+        "elapsed_ms": 192.004,
+        "engine_ms": 4.593,
+        "table_loaded": true,
+        "detail": "",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      },
+      "excel": {
+        "status": "ok",
+        "value": "D",
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "nl:train:1546:2",
+      "target": "Z100",
+      "formula": "=FILTER(E2:E7,C2:C7=\"essendon\")",
+      "group": "easy",
+      "hf": {
+        "status": "ok",
+        "value": "Western Oval",
+        "error_type": null,
+        "elapsed_ms": 203.983,
+        "engine_ms": 3.494,
+        "table_loaded": true,
+        "detail": "",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      },
+      "excel": {
+        "status": "ok",
+        "value": "Western Oval",
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "nl:train:3805:2",
+      "target": "Z100",
+      "formula": "=SUM(FILTER(A2:A13, (E2:E13>16901)*(B2:B13=\"september 25, 1955\")))",
+      "group": "easy",
+      "hf": {
+        "status": "ok",
+        "value": 1,
+        "error_type": null,
+        "elapsed_ms": 201.819,
+        "engine_ms": 5.632,
+        "table_loaded": true,
+        "detail": "",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      },
+      "excel": {
+        "status": "ok",
+        "value": 1.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "nl:train:11911:1",
+      "target": "Z100",
+      "formula": "=MIN(FILTER(F2:F13,A2:A13<1))",
+      "group": "easy",
+      "hf": {
+        "status": "unsupported",
+        "value": null,
+        "error_type": "#N/A",
+        "elapsed_ms": 206.661,
+        "engine_ms": 2.35,
+        "table_loaded": true,
+        "detail": "Empty FILTER: Excel emits #CALC!, engine emits #N/A",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      },
+      "excel": {
+        "status": "excel_error",
+        "value": null,
+        "error_type": "#CALC!"
+      },
+      "agrees": false
+    },
+    {
+      "id": "nl:train:7761:2",
+      "target": "Z100",
+      "formula": "=MAX(FILTER(C2:C9, (E2:E9>0)*(A2:A9=\"bostick\")*(B2:B9<91.77)))",
+      "group": "easy",
+      "hf": {
+        "status": "unsupported",
+        "value": null,
+        "error_type": "#N/A",
+        "elapsed_ms": 206.831,
+        "engine_ms": 2.977,
+        "table_loaded": true,
+        "detail": "Empty FILTER: Excel emits #CALC!, engine emits #N/A",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      },
+      "excel": {
+        "status": "excel_error",
+        "value": null,
+        "error_type": "#CALC!"
+      },
+      "agrees": false
+    },
+    {
+      "id": "nl:train:721:1",
+      "target": "Z100",
+      "formula": "=SUMIFS(A2:A12,F2:F12,\"Andre Miller , Rudy Fernandez (7)\")",
+      "group": "easy",
+      "hf": {
+        "status": "ok",
+        "value": 60,
+        "error_type": null,
+        "elapsed_ms": 204.064,
+        "engine_ms": 4.749,
+        "table_loaded": true,
+        "detail": "",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      },
+      "excel": {
+        "status": "ok",
+        "value": 60.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "nl:train:14110:3",
+      "target": "Z100",
+      "formula": "=SUM(FILTER(E2:E13,(C2:C13>2)*(A2:A13<3)*(D2:D13<22)))",
+      "group": "easy",
+      "hf": {
+        "status": "ok",
+        "value": 9,
+        "error_type": null,
+        "elapsed_ms": 209.629,
+        "engine_ms": 3.247,
+        "table_loaded": true,
+        "detail": "",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      },
+      "excel": {
+        "status": "ok",
+        "value": 9.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "nl:train:9305:1",
+      "target": "Z100",
+      "formula": "=FILTER(F2:F9,A2:A9=\"launceston\")",
+      "group": "easy",
+      "hf": {
+        "status": "ok",
+        "value": "Shell Ultra-Hi Racing",
+        "error_type": null,
+        "elapsed_ms": 202.336,
+        "engine_ms": 3.529,
+        "table_loaded": true,
+        "detail": "",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      },
+      "excel": {
+        "status": "ok",
+        "value": "Shell Ultra-Hi Racing",
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "nl:train:15305:0",
+      "target": "Z100",
+      "formula": "=SUM(FILTER(E2:E11, (D2:D11>66)*(A2:A11<2010)))",
+      "group": "easy",
+      "hf": {
+        "status": "unsupported",
+        "value": null,
+        "error_type": "#N/A",
+        "elapsed_ms": 203.08,
+        "engine_ms": 2.743,
+        "table_loaded": true,
+        "detail": "Empty FILTER: Excel emits #CALC!, engine emits #N/A",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      },
+      "excel": {
+        "status": "excel_error",
+        "value": null,
+        "error_type": "#CALC!"
+      },
+      "agrees": false
+    },
+    {
+      "id": "nl:train:6729:0",
+      "target": "Z100",
+      "formula": "=SUM(FILTER(A2:A10, (C2:C10=\"toronto, on\")*(D2:D10<1438)))",
+      "group": "easy",
+      "hf": {
+        "status": "unsupported",
+        "value": null,
+        "error_type": "#N/A",
+        "elapsed_ms": 187.734,
+        "engine_ms": 2.937,
+        "table_loaded": true,
+        "detail": "Empty FILTER: Excel emits #CALC!, engine emits #N/A",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      },
+      "excel": {
+        "status": "excel_error",
+        "value": null,
+        "error_type": "#CALC!"
+      },
+      "agrees": false
+    },
+    {
+      "id": "nl:train:1969:0",
+      "target": "Z100",
+      "formula": "=MIN(FILTER(A2:A9, (C2:C9=\"best supporting actress\")*(B2:B9=\"asian film awards\")))",
+      "group": "easy",
+      "hf": {
+        "status": "ok",
+        "value": 2013,
+        "error_type": null,
+        "elapsed_ms": 195.695,
+        "engine_ms": 3.11,
+        "table_loaded": true,
+        "detail": "",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      },
+      "excel": {
+        "status": "ok",
+        "value": 2013.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "nl:train:2050:0",
+      "target": "Z100",
+      "formula": "=SUMIFS(H2:H13,C2:C13,\"Guyana\")",
+      "group": "easy",
+      "hf": {
+        "status": "ok",
+        "value": 10,
+        "error_type": null,
+        "elapsed_ms": 194.912,
+        "engine_ms": 2.588,
+        "table_loaded": true,
+        "detail": "",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      },
+      "excel": {
+        "status": "ok",
+        "value": 10.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "nl:train:13711:2",
+      "target": "Z100",
+      "formula": "=MIN(FILTER(E2:E6, (F2:F6=12)*(C2:C6=1)*(G2:G6<11)))",
+      "group": "easy",
+      "hf": {
+        "status": "unsupported",
+        "value": null,
+        "error_type": "#N/A",
+        "elapsed_ms": 192.057,
+        "engine_ms": 2.755,
+        "table_loaded": true,
+        "detail": "Empty FILTER: Excel emits #CALC!, engine emits #N/A",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      },
+      "excel": {
+        "status": "excel_error",
+        "value": null,
+        "error_type": "#CALC!"
+      },
+      "agrees": false
+    },
+    {
+      "id": "nl:train:6805:1",
+      "target": "Z100",
+      "formula": "=SUM(FILTER(E2:E12, (D2:D12<4)*(B2:B12<16)))",
+      "group": "easy",
+      "hf": {
+        "status": "unsupported",
+        "value": null,
+        "error_type": "#N/A",
+        "elapsed_ms": 185.946,
+        "engine_ms": 2.855,
+        "table_loaded": true,
+        "detail": "Empty FILTER: Excel emits #CALC!, engine emits #N/A",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      },
+      "excel": {
+        "status": "excel_error",
+        "value": null,
+        "error_type": "#CALC!"
+      },
+      "agrees": false
+    },
+    {
+      "id": "nl:train:4305:2",
+      "target": "Z100",
+      "formula": "=MIN(FILTER(C2:C6, (A2:A6=\"josé bermúdez\")*(B2:B6>18)))",
+      "group": "easy",
+      "hf": {
+        "status": "unsupported",
+        "value": null,
+        "error_type": "#N/A",
+        "elapsed_ms": 200.959,
+        "engine_ms": 2.973,
+        "table_loaded": true,
+        "detail": "Empty FILTER: Excel emits #CALC!, engine emits #N/A",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      },
+      "excel": {
+        "status": "excel_error",
+        "value": null,
+        "error_type": "#CALC!"
+      },
+      "agrees": false
+    },
+    {
+      "id": "nl:train:11831:2",
+      "target": "Z100",
+      "formula": "=ROWS(FILTER(D2:D9,G2:G9=\"Replaced by BSI-35\"))",
+      "group": "easy",
+      "hf": {
+        "status": "ok",
+        "value": 1,
+        "error_type": null,
+        "elapsed_ms": 187.595,
+        "engine_ms": 2.03,
+        "table_loaded": true,
+        "detail": "",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      },
+      "excel": {
+        "status": "ok",
+        "value": 1.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "nl:train:14261:0",
+      "target": "Z100",
+      "formula": "=AVERAGE(FILTER(D2:D7, (C2:C7>14)*(G2:G7>17)))",
+      "group": "easy",
+      "hf": {
+        "status": "unsupported",
+        "value": null,
+        "error_type": "#N/A",
+        "elapsed_ms": 210.856,
+        "engine_ms": 3.318,
+        "table_loaded": true,
+        "detail": "Empty FILTER: Excel emits #CALC!, engine emits #N/A",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      },
+      "excel": {
+        "status": "excel_error",
+        "value": null,
+        "error_type": "#CALC!"
+      },
+      "agrees": false
+    },
+    {
+      "id": "nl:train:8543:2",
+      "target": "Z100",
+      "formula": "=SUM(FILTER(D2:D7, A2:A7=2))",
+      "group": "easy",
+      "hf": {
+        "status": "ok",
+        "value": 10,
+        "error_type": null,
+        "elapsed_ms": 204.127,
+        "engine_ms": 2.476,
+        "table_loaded": true,
+        "detail": "",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      },
+      "excel": {
+        "status": "ok",
+        "value": 10.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "nl:train:6114:4",
+      "target": "Z100",
+      "formula": "=MAX(C2:C7)",
+      "group": "easy",
+      "hf": {
+        "status": "ok",
+        "value": 0,
+        "error_type": null,
+        "elapsed_ms": 196.06,
+        "engine_ms": 1.555,
+        "table_loaded": true,
+        "detail": "",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      },
+      "excel": {
+        "status": "ok",
+        "value": 0.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "nl:train:6956:1",
+      "target": "Z100",
+      "formula": "=SUM(FILTER(F2:F12, (E2:E12=\"brodeur\")*(D2:D12=\"ottawa\")))",
+      "group": "easy",
+      "hf": {
+        "status": "excel_error",
+        "value": null,
+        "error_type": "#VALUE!",
+        "elapsed_ms": 199.406,
+        "engine_ms": 3.008,
+        "table_loaded": true,
+        "detail": "Value cannot be coerced to number.",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      },
+      "excel": {
+        "status": "ok",
+        "value": 0.0,
+        "error_type": null
+      },
+      "agrees": false
+    },
+    {
+      "id": "nl:train:15300:0",
+      "target": "Z100",
+      "formula": "=FILTER(A2:A10,B2:B10=\"Richard J. Welch\")",
+      "group": "easy",
+      "hf": {
+        "status": "ok",
+        "value": "California 5",
+        "error_type": null,
+        "elapsed_ms": 203.542,
+        "engine_ms": 2.764,
+        "table_loaded": true,
+        "detail": "",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      },
+      "excel": {
+        "status": "ok",
+        "value": "California 5",
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "nl:train:7074:4",
+      "target": "Z100",
+      "formula": "=SUM(FILTER(B2:B7, (C2:C7<145)*(F2:F7=\"ohio state\")))",
+      "group": "easy",
+      "hf": {
+        "status": "ok",
+        "value": 13,
+        "error_type": null,
+        "elapsed_ms": 205.326,
+        "engine_ms": 3.814,
+        "table_loaded": true,
+        "detail": "",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      },
+      "excel": {
+        "status": "ok",
+        "value": 13.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "nl:train:7195:0",
+      "target": "Z100",
+      "formula": "=MAX(FILTER(F2:F17, (A2:A17=6)*(C2:C17<1)))",
+      "group": "easy",
+      "hf": {
+        "status": "unsupported",
+        "value": null,
+        "error_type": "#N/A",
+        "elapsed_ms": 197.997,
+        "engine_ms": 2.722,
+        "table_loaded": true,
+        "detail": "Empty FILTER: Excel emits #CALC!, engine emits #N/A",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      },
+      "excel": {
+        "status": "excel_error",
+        "value": null,
+        "error_type": "#CALC!"
+      },
+      "agrees": false
+    },
+    {
+      "id": "nl:train:9577:2",
+      "target": "Z100",
+      "formula": "=SUMIFS(F2:F9,B2:B9,\"January 9, 1988\")",
+      "group": "easy",
+      "hf": {
+        "status": "ok",
+        "value": 6624,
+        "error_type": null,
+        "elapsed_ms": 203.177,
+        "engine_ms": 2.845,
+        "table_loaded": true,
+        "detail": "",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      },
+      "excel": {
+        "status": "ok",
+        "value": 6624.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "nl:train:14952:0",
+      "target": "Z100",
+      "formula": "=SUMIFS(A2:A15,H2:H15,\"Staples Center 18,997\")",
+      "group": "easy",
+      "hf": {
+        "status": "ok",
+        "value": 11,
+        "error_type": null,
+        "elapsed_ms": 198.635,
+        "engine_ms": 3.697,
+        "table_loaded": true,
+        "detail": "",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      },
+      "excel": {
+        "status": "ok",
+        "value": 11.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "nl:train:3760:1",
+      "target": "Z100",
+      "formula": "=SUMIFS(E2:E7,B2:B7,\"nick jonas\")",
+      "group": "easy",
+      "hf": {
+        "status": "ok",
+        "value": 34,
+        "error_type": null,
+        "elapsed_ms": 195.454,
+        "engine_ms": 2.539,
+        "table_loaded": true,
+        "detail": "",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      },
+      "excel": {
+        "status": "ok",
+        "value": 34.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "nl:train:13183:1",
+      "target": "Z100",
+      "formula": "=SUM(B2:B6)",
+      "group": "easy",
+      "hf": {
+        "status": "ok",
+        "value": 62,
+        "error_type": null,
+        "elapsed_ms": 190.849,
+        "engine_ms": 1.421,
+        "table_loaded": true,
+        "detail": "",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      },
+      "excel": {
+        "status": "ok",
+        "value": 62.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "nl:train:8893:0",
+      "target": "Z100",
+      "formula": "=MAXIFS(E2:E19,A2:A19,\"piers courage\")",
+      "group": "easy",
+      "hf": {
+        "status": "ok",
+        "value": 7,
+        "error_type": null,
+        "elapsed_ms": 191.233,
+        "engine_ms": 2.861,
+        "table_loaded": true,
+        "detail": "",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      },
+      "excel": {
+        "status": "ok",
+        "value": 7.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "nl:train:794:2",
+      "target": "Z100",
+      "formula": "=ROWS(UNIQUE(FILTER(E2:E6, D2:D6=1916)))",
+      "group": "medium",
+      "hf": {
+        "status": "ok",
+        "value": 1,
+        "error_type": null,
+        "elapsed_ms": 188.898,
+        "engine_ms": 2.377,
+        "table_loaded": true,
+        "detail": "",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      },
+      "excel": {
+        "status": "ok",
+        "value": 1.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "nl:train:7981:0",
+      "target": "Z100",
+      "formula": "=FILTER(D2:D7,A2:A7=6)",
+      "group": "easy",
+      "hf": {
+        "status": "ok",
+        "value": "W 83–69 (OT)",
+        "error_type": null,
+        "elapsed_ms": 199.41,
+        "engine_ms": 3.449,
+        "table_loaded": true,
+        "detail": "",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      },
+      "excel": {
+        "status": "ok",
+        "value": "W 83–69 (OT)",
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "nl:train:1134:0",
+      "target": "Z100",
+      "formula": "=SUM(FILTER(C2:C8, (F2:F8>156)*(E2:E8=127)*(B2:B8>17)))",
+      "group": "easy",
+      "hf": {
+        "status": "unsupported",
+        "value": null,
+        "error_type": "#N/A",
+        "elapsed_ms": 197.099,
+        "engine_ms": 3.367,
+        "table_loaded": true,
+        "detail": "Empty FILTER: Excel emits #CALC!, engine emits #N/A",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      },
+      "excel": {
+        "status": "excel_error",
+        "value": null,
+        "error_type": "#CALC!"
+      },
+      "agrees": false
+    },
+    {
+      "id": "nl:train:4043:3",
+      "target": "Z100",
+      "formula": "=SUMIFS(D2:D11,A2:A11,\"Glo Mobile\")",
+      "group": "easy",
+      "hf": {
+        "status": "ok",
+        "value": 11000,
+        "error_type": null,
+        "elapsed_ms": 196.201,
+        "engine_ms": 2.764,
+        "table_loaded": true,
+        "detail": "",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      },
+      "excel": {
+        "status": "ok",
+        "value": 11000.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "nl:train:722:0",
+      "target": "Z100",
+      "formula": "=FILTER(B2:B9,D2:D9=\"Steven Spielberg\")",
+      "group": "easy",
+      "hf": {
+        "status": "ok",
+        "value": [
+          [
+            "E.T."
+          ],
+          [
+            "Raiders of the Lost Ark"
+          ]
+        ],
+        "error_type": null,
+        "elapsed_ms": 187.181,
+        "engine_ms": 3.828,
+        "table_loaded": true,
+        "detail": "",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      },
+      "excel": {
+        "status": "ok",
+        "value": [
+          [
+            "E.T."
+          ],
+          [
+            "Raiders of the Lost Ark"
+          ]
+        ],
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "nl:train:7577:0",
+      "target": "Z100",
+      "formula": "=ROWS(UNIQUE(FILTER(B2:B9, C2:C9=\"Spring High School\")))",
+      "group": "medium",
+      "hf": {
+        "status": "ok",
+        "value": 1,
+        "error_type": null,
+        "elapsed_ms": 188.03,
+        "engine_ms": 2.287,
+        "table_loaded": true,
+        "detail": "",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      },
+      "excel": {
+        "status": "ok",
+        "value": 1.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "nl:train:13444:11",
+      "target": "Z100",
+      "formula": "=ROWS(UNIQUE(FILTER(B2:B5, (C2:C5=\"linkedin alighment\")*(D2:D5=\"fast design\"))))",
+      "group": "medium",
+      "hf": {
+        "status": "ok",
+        "value": 1,
+        "error_type": null,
+        "elapsed_ms": 193.453,
+        "engine_ms": 2.942,
+        "table_loaded": true,
+        "detail": "",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      },
+      "excel": {
+        "status": "ok",
+        "value": 1.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "nl:train:12273:0",
+      "target": "Z100",
+      "formula": "=SUM(FILTER(A2:A14, (B2:B14<2002)*(C2:C14=\"43:24\")))",
+      "group": "easy",
+      "hf": {
+        "status": "ok",
+        "value": 9,
+        "error_type": null,
+        "elapsed_ms": 210.317,
+        "engine_ms": 3.344,
+        "table_loaded": true,
+        "detail": "",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      },
+      "excel": {
+        "status": "ok",
+        "value": 9.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "nl:train:10589:1",
+      "target": "Z100",
+      "formula": "=ROWS(FILTER(D2:D14,C2:C14=\"10\"))",
+      "group": "easy",
+      "hf": {
+        "status": "unsupported",
+        "value": null,
+        "error_type": "#N/A",
+        "elapsed_ms": 199.059,
+        "engine_ms": 2.607,
+        "table_loaded": true,
+        "detail": "Empty FILTER: Excel emits #CALC!, engine emits #N/A",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      },
+      "excel": {
+        "status": "excel_error",
+        "value": null,
+        "error_type": "#CALC!"
+      },
+      "agrees": false
+    },
+    {
+      "id": "nl:train:12548:1",
+      "target": "Z100",
+      "formula": "=SUMIFS(A2:A18,D2:D18,\"l 24–21\")",
+      "group": "easy",
+      "hf": {
+        "status": "ok",
+        "value": 1,
+        "error_type": null,
+        "elapsed_ms": 201.11,
+        "engine_ms": 4.196,
+        "table_loaded": true,
+        "detail": "",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      },
+      "excel": {
+        "status": "ok",
+        "value": 1.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "nl:train:10620:2",
+      "target": "Z100",
+      "formula": "=ROWS(UNIQUE(FILTER(A2:A6, (B2:B6=\"newman/haas racing\")*(E2:E6=\"1st\"))))",
+      "group": "medium",
+      "hf": {
+        "status": "ok",
+        "value": 3,
+        "error_type": null,
+        "elapsed_ms": 193.152,
+        "engine_ms": 2.615,
+        "table_loaded": true,
+        "detail": "",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      },
+      "excel": {
+        "status": "ok",
+        "value": 3.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "nl:train:13417:3",
+      "target": "Z100",
+      "formula": "=MIN(B2:B6)",
+      "group": "easy",
+      "hf": {
+        "status": "ok",
+        "value": 1,
+        "error_type": null,
+        "elapsed_ms": 185.127,
+        "engine_ms": 1.425,
+        "table_loaded": true,
+        "detail": "",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      },
+      "excel": {
+        "status": "ok",
+        "value": 1.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "nl:train:11229:1",
+      "target": "Z100",
+      "formula": "=SUM(FILTER(F2:F10, (D2:D10<91)*(E2:E10=\"25th\")))",
+      "group": "easy",
+      "hf": {
+        "status": "ok",
+        "value": 0,
+        "error_type": null,
+        "elapsed_ms": 188.327,
+        "engine_ms": 3.735,
+        "table_loaded": true,
+        "detail": "",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      },
+      "excel": {
+        "status": "ok",
+        "value": 0.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "nl:train:5590:1",
+      "target": "Z100",
+      "formula": "=MINIFS(E2:E13,B2:B13,\"andy williams\")",
+      "group": "easy",
+      "hf": {
+        "status": "ok",
+        "value": 14,
+        "error_type": null,
+        "elapsed_ms": 192.857,
+        "engine_ms": 2.7,
+        "table_loaded": true,
+        "detail": "",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      },
+      "excel": {
+        "status": "ok",
+        "value": 14.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "nl:train:8353:0",
+      "target": "Z100",
+      "formula": "=MIN(FILTER(E2:E16, A2:A16>13))",
+      "group": "easy",
+      "hf": {
+        "status": "ok",
+        "value": 1,
+        "error_type": null,
+        "elapsed_ms": 192.34,
+        "engine_ms": 2.419,
+        "table_loaded": true,
+        "detail": "",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      },
+      "excel": {
+        "status": "ok",
+        "value": 1.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "nl:train:5121:0",
+      "target": "Z100",
+      "formula": "=ROWS(UNIQUE(E2:E7))",
+      "group": "easy",
+      "hf": {
+        "status": "ok",
+        "value": 1,
+        "error_type": null,
+        "elapsed_ms": 186.516,
+        "engine_ms": 1.864,
+        "table_loaded": true,
+        "detail": "",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      },
+      "excel": {
+        "status": "ok",
+        "value": 1.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "nl:train:4777:2",
+      "target": "Z100",
+      "formula": "=SUMIFS(E2:E6,C2:C6,\"1:1\")",
+      "group": "easy",
+      "hf": {
+        "status": "ok",
+        "value": 2709,
+        "error_type": null,
+        "elapsed_ms": 186.821,
+        "engine_ms": 2.865,
+        "table_loaded": true,
+        "detail": "",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      },
+      "excel": {
+        "status": "ok",
+        "value": 2709.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "nl:train:3315:0",
+      "target": "Z100",
+      "formula": "=SUM(FILTER(D2:D8, (C2:C8=1)*(G2:G8<1)))",
+      "group": "easy",
+      "hf": {
+        "status": "unsupported",
+        "value": null,
+        "error_type": "#N/A",
+        "elapsed_ms": 186.025,
+        "engine_ms": 3.723,
+        "table_loaded": true,
+        "detail": "Empty FILTER: Excel emits #CALC!, engine emits #N/A",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      },
+      "excel": {
+        "status": "excel_error",
+        "value": null,
+        "error_type": "#CALC!"
+      },
+      "agrees": false
+    },
+    {
+      "id": "nl:train:5326:0",
+      "target": "Z100",
+      "formula": "=FILTER(B2:B9,A2:A9=3)",
+      "group": "easy",
+      "hf": {
+        "status": "ok",
+        "value": "25 July 2004",
+        "error_type": null,
+        "elapsed_ms": 190.331,
+        "engine_ms": 2.902,
+        "table_loaded": true,
+        "detail": "",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      },
+      "excel": {
+        "status": "ok",
+        "value": "25 July 2004",
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "nl:train:12875:2",
+      "target": "Z100",
+      "formula": "=SUMIFS(A2:A18,C2:C18,\"pittsburgh steelers\")",
+      "group": "easy",
+      "hf": {
+        "status": "ok",
+        "value": 6,
+        "error_type": null,
+        "elapsed_ms": 188.025,
+        "engine_ms": 2.813,
+        "table_loaded": true,
+        "detail": "",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      },
+      "excel": {
+        "status": "ok",
+        "value": 6.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "nl:train:10469:5",
+      "target": "Z100",
+      "formula": "=UNIQUE(H2:H15)",
+      "group": "easy",
+      "hf": {
+        "status": "ok",
+        "value": 0,
+        "error_type": null,
+        "elapsed_ms": 190.543,
+        "engine_ms": 3.014,
+        "table_loaded": true,
+        "detail": "",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      },
+      "excel": {
+        "status": "ok",
+        "value": 0.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "nl:train:5150:1",
+      "target": "Z100",
+      "formula": "=SUM(FILTER(E2:E17, (D2:D17=3)*(C2:C17>3)))",
+      "group": "easy",
+      "hf": {
+        "status": "ok",
+        "value": 2,
+        "error_type": null,
+        "elapsed_ms": 188.633,
+        "engine_ms": 2.829,
+        "table_loaded": true,
+        "detail": "",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      },
+      "excel": {
+        "status": "ok",
+        "value": 2.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "nl:train:2068:1",
+      "target": "Z100",
+      "formula": "=SUM(FILTER(F2:F14, C2:C14=367))",
+      "group": "easy",
+      "hf": {
+        "status": "ok",
+        "value": 0.28,
+        "error_type": null,
+        "elapsed_ms": 191.999,
+        "engine_ms": 3.017,
+        "table_loaded": true,
+        "detail": "",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      },
+      "excel": {
+        "status": "ok",
+        "value": 0.28,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "nl:train:10979:1",
+      "target": "Z100",
+      "formula": "=FILTER(D2:D8,B2:B8=\"european u23 championships\")",
+      "group": "easy",
+      "hf": {
+        "status": "ok",
+        "value": "3rd",
+        "error_type": null,
+        "elapsed_ms": 189.345,
+        "engine_ms": 3.838,
+        "table_loaded": true,
+        "detail": "",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      },
+      "excel": {
+        "status": "ok",
+        "value": "3rd",
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "nl:train:4373:4",
+      "target": "Z100",
+      "formula": "=FILTER(B2:B12,(C2:C12=\"england\")*(A2:A12=\"t7\"))",
+      "group": "easy",
+      "hf": {
+        "status": "ok",
+        "value": "Lee Westwood",
+        "error_type": null,
+        "elapsed_ms": 188.482,
+        "engine_ms": 3.492,
+        "table_loaded": true,
+        "detail": "",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      },
+      "excel": {
+        "status": "ok",
+        "value": "Lee Westwood",
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "nl:train:15401:1",
+      "target": "Z100",
+      "formula": "=MAX(FILTER(F2:F19, (B2:B19=\"cheadle town\")*(D2:D19>7)))",
+      "group": "easy",
+      "hf": {
+        "status": "unsupported",
+        "value": null,
+        "error_type": "#N/A",
+        "elapsed_ms": 189.833,
+        "engine_ms": 4.742,
+        "table_loaded": true,
+        "detail": "Empty FILTER: Excel emits #CALC!, engine emits #N/A",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      },
+      "excel": {
+        "status": "excel_error",
+        "value": null,
+        "error_type": "#CALC!"
+      },
+      "agrees": false
+    },
+    {
+      "id": "nl:train:11323:1",
+      "target": "Z100",
+      "formula": "=ROWS(UNIQUE(FILTER(E2:E6, H2:H6=\"Wachovia Center 18,347\")))",
+      "group": "medium",
+      "hf": {
+        "status": "ok",
+        "value": 1,
+        "error_type": null,
+        "elapsed_ms": 187.04,
+        "engine_ms": 2.347,
+        "table_loaded": true,
+        "detail": "",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      },
+      "excel": {
+        "status": "ok",
+        "value": 1.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "nl:train:10250:2",
+      "target": "Z100",
+      "formula": "=FILTER(D2:D9,E2:E9=\"WXYZUV\")",
+      "group": "easy",
+      "hf": {
+        "status": "ok",
+        "value": 6,
+        "error_type": null,
+        "elapsed_ms": 189.913,
+        "engine_ms": 2.933,
+        "table_loaded": true,
+        "detail": "",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      },
+      "excel": {
+        "status": "ok",
+        "value": 6.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "nl:train:12799:2",
+      "target": "Z100",
+      "formula": "=SUMIFS(G2:G15,D2:D15,\"mahia\")",
+      "group": "easy",
+      "hf": {
+        "status": "ok",
+        "value": 48,
+        "error_type": null,
+        "elapsed_ms": 191.029,
+        "engine_ms": 3.682,
+        "table_loaded": true,
+        "detail": "",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      },
+      "excel": {
+        "status": "ok",
+        "value": 48.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "nl:train:2912:1",
+      "target": "Z100",
+      "formula": "=MIN(FILTER(E2:E6, (D2:D6<20)*(C2:C6<30)*(A2:A6=\"hexahedron or cube\")*(B2:B6<8)))",
+      "group": "easy",
+      "hf": {
+        "status": "unsupported",
+        "value": null,
+        "error_type": "#N/A",
+        "elapsed_ms": 190.181,
+        "engine_ms": 4.151,
+        "table_loaded": true,
+        "detail": "Empty FILTER: Excel emits #CALC!, engine emits #N/A",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      },
+      "excel": {
+        "status": "excel_error",
+        "value": null,
+        "error_type": "#CALC!"
+      },
+      "agrees": false
+    },
+    {
+      "id": "nl:train:12113:1",
+      "target": "Z100",
+      "formula": "=FILTER(G2:G8,C2:C8=\"Fremantle\")",
+      "group": "easy",
+      "hf": {
+        "status": "ok",
+        "value": "Saturday, 23 February",
+        "error_type": null,
+        "elapsed_ms": 193.693,
+        "engine_ms": 3.744,
+        "table_loaded": true,
+        "detail": "",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      },
+      "excel": {
+        "status": "ok",
+        "value": "Saturday, 23 February",
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "nl:train:847:1",
+      "target": "Z100",
+      "formula": "=SUM(FILTER(A2:A13, F2:F13=1.11))",
+      "group": "easy",
+      "hf": {
+        "status": "ok",
+        "value": 11,
+        "error_type": null,
+        "elapsed_ms": 194.075,
+        "engine_ms": 2.208,
+        "table_loaded": true,
+        "detail": "",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      },
+      "excel": {
+        "status": "ok",
+        "value": 11.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "nl:train:12651:0",
+      "target": "Z100",
+      "formula": "=MAX(FILTER(C2:C19, (B2:B19=18)*(E2:E19=19)))",
+      "group": "easy",
+      "hf": {
+        "status": "ok",
+        "value": 1,
+        "error_type": null,
+        "elapsed_ms": 192.842,
+        "engine_ms": 2.567,
+        "table_loaded": true,
+        "detail": "",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      },
+      "excel": {
+        "status": "ok",
+        "value": 1.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "nl:train:10919:28",
+      "target": "Z100",
+      "formula": "=UNIQUE(C2:C7)",
+      "group": "easy",
+      "hf": {
+        "status": "ok",
+        "value": [
+          [
+            "goalie"
+          ],
+          [
+            "striker"
+          ],
+          [
+            "mid"
+          ]
+        ],
+        "error_type": null,
+        "elapsed_ms": 189.376,
+        "engine_ms": 3.146,
+        "table_loaded": true,
+        "detail": "",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      },
+      "excel": {
+        "status": "ok",
+        "value": [
+          [
+            "goalie"
+          ],
+          [
+            "striker"
+          ],
+          [
+            "mid"
+          ]
+        ],
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "nl:train:14841:3",
+      "target": "Z100",
+      "formula": "=MAX(FILTER(C2:C7, (A2:A7=\"cobden\")*(B2:B7<1)))",
+      "group": "easy",
+      "hf": {
+        "status": "unsupported",
+        "value": null,
+        "error_type": "#N/A",
+        "elapsed_ms": 180.591,
+        "engine_ms": 2.791,
+        "table_loaded": true,
+        "detail": "Empty FILTER: Excel emits #CALC!, engine emits #N/A",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      },
+      "excel": {
+        "status": "excel_error",
+        "value": null,
+        "error_type": "#CALC!"
+      },
+      "agrees": false
+    },
+    {
+      "id": "nl:train:2581:1",
+      "target": "Z100",
+      "formula": "=SUM(FILTER(D2:D7, (F2:F7=12)*(C2:C7<10)))",
+      "group": "easy",
+      "hf": {
+        "status": "unsupported",
+        "value": null,
+        "error_type": "#N/A",
+        "elapsed_ms": 179.874,
+        "engine_ms": 2.523,
+        "table_loaded": true,
+        "detail": "Empty FILTER: Excel emits #CALC!, engine emits #N/A",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      },
+      "excel": {
+        "status": "excel_error",
+        "value": null,
+        "error_type": "#CALC!"
+      },
+      "agrees": false
+    },
+    {
+      "id": "nl:train:887:1",
+      "target": "Z100",
+      "formula": "=ROWS(UNIQUE(FILTER(D2:D7, A2:A7=\"University of Toledo\")))",
+      "group": "medium",
+      "hf": {
+        "status": "ok",
+        "value": 1,
+        "error_type": null,
+        "elapsed_ms": 181.127,
+        "engine_ms": 3.307,
+        "table_loaded": true,
+        "detail": "",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      },
+      "excel": {
+        "status": "ok",
+        "value": 1.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "nl:train:12872:3",
+      "target": "Z100",
+      "formula": "=SUMIFS(A2:A20,C2:C20,\"roma\")",
+      "group": "easy",
+      "hf": {
+        "status": "ok",
+        "value": 10,
+        "error_type": null,
+        "elapsed_ms": 190.67,
+        "engine_ms": 2.492,
+        "table_loaded": true,
+        "detail": "",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      },
+      "excel": {
+        "status": "ok",
+        "value": 10.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "nl:train:5718:0",
+      "target": "Z100",
+      "formula": "=SUM(FILTER(F2:F8, (B2:B8=4)*(D2:D8>0)))",
+      "group": "easy",
+      "hf": {
+        "status": "unsupported",
+        "value": null,
+        "error_type": "#N/A",
+        "elapsed_ms": 190.572,
+        "engine_ms": 2.605,
+        "table_loaded": true,
+        "detail": "Empty FILTER: Excel emits #CALC!, engine emits #N/A",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      },
+      "excel": {
+        "status": "excel_error",
+        "value": null,
+        "error_type": "#CALC!"
+      },
+      "agrees": false
+    },
+    {
+      "id": "nl:train:14500:1",
+      "target": "Z100",
+      "formula": "=FILTER(D2:D8,C2:C8=\"88.5 fm\")",
+      "group": "easy",
+      "hf": {
+        "status": "ok",
+        "value": "820 s watt",
+        "error_type": null,
+        "elapsed_ms": 184.217,
+        "engine_ms": 2.874,
+        "table_loaded": true,
+        "detail": "",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      },
+      "excel": {
+        "status": "ok",
+        "value": "820 s watt",
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "nl:train:9579:0",
+      "target": "Z100",
+      "formula": "=ROWS(UNIQUE(FILTER(F2:F6, B2:B6=\"Bud Shuster\")))",
+      "group": "medium",
+      "hf": {
+        "status": "ok",
+        "value": 1,
+        "error_type": null,
+        "elapsed_ms": 185.637,
+        "engine_ms": 2.76,
+        "table_loaded": true,
+        "detail": "",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      },
+      "excel": {
+        "status": "ok",
+        "value": 1.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "nl:train:12955:0",
+      "target": "Z100",
+      "formula": "=SUM(FILTER(B2:B7, C2:C7=34.5))",
+      "group": "easy",
+      "hf": {
+        "status": "ok",
+        "value": 539158,
+        "error_type": null,
+        "elapsed_ms": 179.594,
+        "engine_ms": 2.123,
+        "table_loaded": true,
+        "detail": "",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      },
+      "excel": {
+        "status": "ok",
+        "value": 539158.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "nl:train:4361:4",
+      "target": "Z100",
+      "formula": "=SUM(FILTER(F2:F11, (C2:C11=0)*(B2:B11>0)))",
+      "group": "easy",
+      "hf": {
+        "status": "unsupported",
+        "value": null,
+        "error_type": "#N/A",
+        "elapsed_ms": 190.408,
+        "engine_ms": 2.905,
+        "table_loaded": true,
+        "detail": "Empty FILTER: Excel emits #CALC!, engine emits #N/A",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      },
+      "excel": {
+        "status": "excel_error",
+        "value": null,
+        "error_type": "#CALC!"
+      },
+      "agrees": false
+    },
+    {
+      "id": "nl:train:3842:0",
+      "target": "Z100",
+      "formula": "=SUM(FILTER(F2:F13, (E2:E13<9)*(C2:C13=26)*(D2:D13<21)))",
+      "group": "easy",
+      "hf": {
+        "status": "unsupported",
+        "value": null,
+        "error_type": "#N/A",
+        "elapsed_ms": 189.676,
+        "engine_ms": 2.849,
+        "table_loaded": true,
+        "detail": "Empty FILTER: Excel emits #CALC!, engine emits #N/A",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      },
+      "excel": {
+        "status": "excel_error",
+        "value": null,
+        "error_type": "#CALC!"
+      },
+      "agrees": false
+    },
+    {
+      "id": "nl:train:12290:1",
+      "target": "Z100",
+      "formula": "=MIN(FILTER(E2:E7, (C2:C7=\"montreal\")*(I2:I7>5100)))",
+      "group": "easy",
+      "hf": {
+        "status": "ok",
+        "value": 1898,
+        "error_type": null,
+        "elapsed_ms": 186.866,
+        "engine_ms": 2.986,
+        "table_loaded": true,
+        "detail": "",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      },
+      "excel": {
+        "status": "ok",
+        "value": 1898.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "nl:train:8566:3",
+      "target": "Z100",
+      "formula": "=AVERAGE(FILTER(A2:A12,D2:D12=\"9th\"))",
+      "group": "easy",
+      "hf": {
+        "status": "ok",
+        "value": 2007,
+        "error_type": null,
+        "elapsed_ms": 188.877,
+        "engine_ms": 2.269,
+        "table_loaded": true,
+        "detail": "",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      },
+      "excel": {
+        "status": "ok",
+        "value": 2007.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "nl:train:916:2",
+      "target": "Z100",
+      "formula": "=SUM(FILTER(D2:D7, (C2:C7<2002)*(A2:A7=\"bob tway\")*(E2:E7>7)))",
+      "group": "easy",
+      "hf": {
+        "status": "unsupported",
+        "value": null,
+        "error_type": "#N/A",
+        "elapsed_ms": 191.908,
+        "engine_ms": 3.127,
+        "table_loaded": true,
+        "detail": "Empty FILTER: Excel emits #CALC!, engine emits #N/A",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      },
+      "excel": {
+        "status": "excel_error",
+        "value": null,
+        "error_type": "#CALC!"
+      },
+      "agrees": false
+    },
+    {
+      "id": "nl:train:7030:7",
+      "target": "Z100",
+      "formula": "=AVERAGE(D2:D7)",
+      "group": "easy",
+      "hf": {
+        "status": "ok",
+        "value": 93166.666667,
+        "error_type": null,
+        "elapsed_ms": 188.666,
+        "engine_ms": 1.906,
+        "table_loaded": true,
+        "detail": "",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      },
+      "excel": {
+        "status": "ok",
+        "value": 93166.66666666667,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "nl:train:10621:2",
+      "target": "Z100",
+      "formula": "=SUMIFS(F2:F12,A2:A12,\"Pennsylvania\")",
+      "group": "easy",
+      "hf": {
+        "status": "ok",
+        "value": 8.366,
+        "error_type": null,
+        "elapsed_ms": 193.548,
+        "engine_ms": 3.386,
+        "table_loaded": true,
+        "detail": "",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      },
+      "excel": {
+        "status": "ok",
+        "value": 8.366,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "nl:train:10156:3",
+      "target": "Z100",
+      "formula": "=SUM(FILTER(D2:D6, (F2:F6>16)*(C2:C6>5)))",
+      "group": "easy",
+      "hf": {
+        "status": "unsupported",
+        "value": null,
+        "error_type": "#N/A",
+        "elapsed_ms": 185.917,
+        "engine_ms": 3.133,
+        "table_loaded": true,
+        "detail": "Empty FILTER: Excel emits #CALC!, engine emits #N/A",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      },
+      "excel": {
+        "status": "excel_error",
+        "value": null,
+        "error_type": "#CALC!"
+      },
+      "agrees": false
+    },
+    {
+      "id": "nl:train:9338:0",
+      "target": "Z100",
+      "formula": "=SUM(FILTER(E2:E7, (A2:A7>2)*(D2:D7=\"2:37\")))",
+      "group": "easy",
+      "hf": {
+        "status": "excel_error",
+        "value": null,
+        "error_type": "#VALUE!",
+        "elapsed_ms": 190.946,
+        "engine_ms": 2.897,
+        "table_loaded": true,
+        "detail": "Value cannot be coerced to number.",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      },
+      "excel": {
+        "status": "ok",
+        "value": 0.0,
+        "error_type": null
+      },
+      "agrees": false
+    },
+    {
+      "id": "nl:train:13081:1",
+      "target": "Z100",
+      "formula": "=SUMIFS(F2:F7,E2:E7,\"mcg\")",
+      "group": "easy",
+      "hf": {
+        "status": "ok",
+        "value": 0,
+        "error_type": null,
+        "elapsed_ms": 187.826,
+        "engine_ms": 2.748,
+        "table_loaded": true,
+        "detail": "",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      },
+      "excel": {
+        "status": "ok",
+        "value": 0.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "nl:train:8636:0",
+      "target": "Z100",
+      "formula": "=AVERAGE(FILTER(C2:C20, (A2:A20=\"lorenzo bandini\")*(E2:E20<3)))",
+      "group": "easy",
+      "hf": {
+        "status": "unsupported",
+        "value": null,
+        "error_type": "#N/A",
+        "elapsed_ms": 185.255,
+        "engine_ms": 4.123,
+        "table_loaded": true,
+        "detail": "Empty FILTER: Excel emits #CALC!, engine emits #N/A",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      },
+      "excel": {
+        "status": "excel_error",
+        "value": null,
+        "error_type": "#CALC!"
+      },
+      "agrees": false
+    },
+    {
+      "id": "nl:train:15138:6",
+      "target": "Z100",
+      "formula": "=UNIQUE(HSTACK(C2:C7,A2:A7))",
+      "group": "easy",
+      "hf": {
+        "status": "ok",
+        "value": [
+          [
+            "Manama , Bahrain",
+            1
+          ],
+          [
+            "Doha , Qatar",
+            2
+          ],
+          [
+            "Manama , Bahrain",
+            3
+          ],
+          [
+            "Manama , Bahrain",
+            4
+          ],
+          [
+            "Dubai , UAE",
+            5
+          ],
+          [
+            "Abu Dhabi , UAE",
+            6
+          ]
+        ],
+        "error_type": null,
+        "elapsed_ms": 189.473,
+        "engine_ms": 4.113,
+        "table_loaded": true,
+        "detail": "",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      },
+      "excel": {
+        "status": "ok",
+        "value": [
+          [
+            "Manama , Bahrain",
+            1.0
+          ],
+          [
+            "Doha , Qatar",
+            2.0
+          ],
+          [
+            "Manama , Bahrain",
+            3.0
+          ],
+          [
+            "Manama , Bahrain",
+            4.0
+          ],
+          [
+            "Dubai , UAE",
+            5.0
+          ],
+          [
+            "Abu Dhabi , UAE",
+            6.0
+          ]
+        ],
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "nl:train:2367:2",
+      "target": "Z100",
+      "formula": "=FILTER(F2:F18,A2:A18=17)",
+      "group": "easy",
+      "hf": {
+        "status": "ok",
+        "value": "69,636",
+        "error_type": null,
+        "elapsed_ms": 189.037,
+        "engine_ms": 2.934,
+        "table_loaded": true,
+        "detail": "",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      },
+      "excel": {
+        "status": "ok",
+        "value": "69,636",
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "nl:train:216:2",
+      "target": "Z100",
+      "formula": "=SUM(FILTER(A2:A11, (G2:G11=572)*(F2:F11>346)))",
+      "group": "easy",
+      "hf": {
+        "status": "unsupported",
+        "value": null,
+        "error_type": "#N/A",
+        "elapsed_ms": 187.258,
+        "engine_ms": 2.558,
+        "table_loaded": true,
+        "detail": "Empty FILTER: Excel emits #CALC!, engine emits #N/A",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      },
+      "excel": {
+        "status": "excel_error",
+        "value": null,
+        "error_type": "#CALC!"
+      },
+      "agrees": false
+    },
+    {
+      "id": "nl:train:2378:0",
+      "target": "Z100",
+      "formula": "=ROWS(UNIQUE(FILTER(A2:A10, E2:E10>54)))",
+      "group": "medium",
+      "hf": {
+        "status": "ok",
+        "value": 1,
+        "error_type": null,
+        "elapsed_ms": 177.418,
+        "engine_ms": 2.076,
+        "table_loaded": true,
+        "detail": "",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      },
+      "excel": {
+        "status": "ok",
+        "value": 1.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "nl:train:3730:3",
+      "target": "Z100",
+      "formula": "=FILTER(D2:D7,B2:B7=\"February 1944\")",
+      "group": "easy",
+      "hf": {
+        "status": "ok",
+        "value": "Electronic",
+        "error_type": null,
+        "elapsed_ms": 169.752,
+        "engine_ms": 2.513,
+        "table_loaded": true,
+        "detail": "",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      },
+      "excel": {
+        "status": "ok",
+        "value": "Electronic",
+        "error_type": null
+      },
+      "agrees": true
+    }
+  ]
+}

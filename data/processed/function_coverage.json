@@ -1,0 +1,2661 @@
+{
+  "AVERAGE": {
+    "forep_reference_count": 32,
+    "nl_reference_count": 1457,
+    "tested_ids": [
+      "control:average"
+    ],
+    "hf": {
+      "agreed_with_excel": {
+        "n": 1,
+        "d": 1,
+        "rate": 1.0
+      },
+      "statuses": {
+        "ok": 1
+      }
+    },
+    "excel": {
+      "agreed_with_excel": {
+        "n": 1,
+        "d": 1,
+        "rate": 1.0
+      },
+      "statuses": {
+        "ok": 1
+      }
+    },
+    "libreoffice": {
+      "agreed_with_excel": {
+        "n": 1,
+        "d": 1,
+        "rate": 1.0
+      },
+      "statuses": {
+        "ok": 1
+      }
+    },
+    "formulas": {
+      "agreed_with_excel": {
+        "n": 1,
+        "d": 1,
+        "rate": 1.0
+      },
+      "statuses": {
+        "ok": 1
+      }
+    }
+  },
+  "AVERAGEIF": {
+    "forep_reference_count": 1,
+    "nl_reference_count": 0,
+    "tested_ids": [],
+    "hf": {
+      "agreed_with_excel": {
+        "n": 0,
+        "d": 0,
+        "rate": null
+      },
+      "statuses": {}
+    },
+    "excel": {
+      "agreed_with_excel": {
+        "n": 0,
+        "d": 0,
+        "rate": null
+      },
+      "statuses": {}
+    },
+    "libreoffice": {
+      "agreed_with_excel": {
+        "n": 0,
+        "d": 0,
+        "rate": null
+      },
+      "statuses": {}
+    },
+    "formulas": {
+      "agreed_with_excel": {
+        "n": 0,
+        "d": 0,
+        "rate": null
+      },
+      "statuses": {}
+    }
+  },
+  "AVERAGEIFS": {
+    "forep_reference_count": 0,
+    "nl_reference_count": 358,
+    "tested_ids": [],
+    "hf": {
+      "agreed_with_excel": {
+        "n": 0,
+        "d": 0,
+        "rate": null
+      },
+      "statuses": {}
+    },
+    "excel": {
+      "agreed_with_excel": {
+        "n": 0,
+        "d": 0,
+        "rate": null
+      },
+      "statuses": {}
+    },
+    "libreoffice": {
+      "agreed_with_excel": {
+        "n": 0,
+        "d": 0,
+        "rate": null
+      },
+      "statuses": {}
+    },
+    "formulas": {
+      "agreed_with_excel": {
+        "n": 0,
+        "d": 0,
+        "rate": null
+      },
+      "statuses": {}
+    }
+  },
+  "AVERAGEX": {
+    "forep_reference_count": 0,
+    "nl_reference_count": 174,
+    "tested_ids": [],
+    "hf": {
+      "agreed_with_excel": {
+        "n": 0,
+        "d": 0,
+        "rate": null
+      },
+      "statuses": {}
+    },
+    "excel": {
+      "agreed_with_excel": {
+        "n": 0,
+        "d": 0,
+        "rate": null
+      },
+      "statuses": {}
+    },
+    "libreoffice": {
+      "agreed_with_excel": {
+        "n": 0,
+        "d": 0,
+        "rate": null
+      },
+      "statuses": {}
+    },
+    "formulas": {
+      "agreed_with_excel": {
+        "n": 0,
+        "d": 0,
+        "rate": null
+      },
+      "statuses": {}
+    }
+  },
+  "CHOOSE": {
+    "forep_reference_count": 0,
+    "nl_reference_count": 259,
+    "tested_ids": [],
+    "hf": {
+      "agreed_with_excel": {
+        "n": 0,
+        "d": 0,
+        "rate": null
+      },
+      "statuses": {}
+    },
+    "excel": {
+      "agreed_with_excel": {
+        "n": 0,
+        "d": 0,
+        "rate": null
+      },
+      "statuses": {}
+    },
+    "libreoffice": {
+      "agreed_with_excel": {
+        "n": 0,
+        "d": 0,
+        "rate": null
+      },
+      "statuses": {}
+    },
+    "formulas": {
+      "agreed_with_excel": {
+        "n": 0,
+        "d": 0,
+        "rate": null
+      },
+      "statuses": {}
+    }
+  },
+  "CHOOSECOLS": {
+    "forep_reference_count": 0,
+    "nl_reference_count": 39332,
+    "tested_ids": [
+      "control:choosecols",
+      "nl:train:7379:0",
+      "nl:train:12205:1",
+      "nl:train:5314:4",
+      "nl:train:1768:3",
+      "nl:train:1859:3",
+      "nl:train:10807:0",
+      "nl:train:5433:2",
+      "nl:train:13302:12",
+      "nl:train:9106:0",
+      "nl:train:11283:3",
+      "nl:train:15372:2",
+      "nl:train:6957:12",
+      "nl:train:4824:0",
+      "nl:train:5570:0",
+      "nl:train:12205:0",
+      "nl:train:13814:2",
+      "nl:train:5690:0",
+      "nl:train:5814:1",
+      "nl:train:15033:1",
+      "nl:train:10747:3",
+      "nl:train:2701:0",
+      "nl:train:9450:2",
+      "nl:train:6305:1",
+      "nl:train:601:3",
+      "nl:train:5679:3",
+      "nl:train:863:1",
+      "nl:train:2931:1",
+      "nl:train:548:1",
+      "nl:train:5383:3",
+      "nl:train:9673:3",
+      "nl:train:14510:2",
+      "nl:train:8749:0",
+      "nl:train:14576:1",
+      "nl:train:8967:0",
+      "nl:train:7623:4",
+      "nl:train:13775:1",
+      "nl:train:11392:3"
+    ],
+    "hf": {
+      "agreed_with_excel": {
+        "n": 0,
+        "d": 38,
+        "rate": 0.0
+      },
+      "statuses": {
+        "unsupported": 38
+      }
+    },
+    "excel": {
+      "agreed_with_excel": {
+        "n": 38,
+        "d": 38,
+        "rate": 1.0
+      },
+      "statuses": {
+        "ok": 20,
+        "excel_error": 18
+      }
+    },
+    "libreoffice": {
+      "agreed_with_excel": {
+        "n": 27,
+        "d": 38,
+        "rate": 0.7105263157894737
+      },
+      "statuses": {
+        "ok": 20,
+        "excel_error": 18
+      }
+    },
+    "formulas": {
+      "agreed_with_excel": {
+        "n": 20,
+        "d": 38,
+        "rate": 0.5263157894736842
+      },
+      "statuses": {
+        "ok": 20,
+        "engine_error": 18
+      }
+    }
+  },
+  "COUNTIF": {
+    "forep_reference_count": 2,
+    "nl_reference_count": 0,
+    "tested_ids": [
+      "forep:577:gold"
+    ],
+    "hf": {
+      "agreed_with_excel": {
+        "n": 1,
+        "d": 1,
+        "rate": 1.0
+      },
+      "statuses": {
+        "ok": 1
+      }
+    },
+    "excel": {
+      "agreed_with_excel": {
+        "n": 1,
+        "d": 1,
+        "rate": 1.0
+      },
+      "statuses": {
+        "ok": 1
+      }
+    },
+    "libreoffice": {
+      "agreed_with_excel": {
+        "n": 1,
+        "d": 1,
+        "rate": 1.0
+      },
+      "statuses": {
+        "ok": 1
+      }
+    },
+    "formulas": {
+      "agreed_with_excel": {
+        "n": 1,
+        "d": 1,
+        "rate": 1.0
+      },
+      "statuses": {
+        "ok": 1
+      }
+    }
+  },
+  "COUNTX": {
+    "forep_reference_count": 0,
+    "nl_reference_count": 71,
+    "tested_ids": [],
+    "hf": {
+      "agreed_with_excel": {
+        "n": 0,
+        "d": 0,
+        "rate": null
+      },
+      "statuses": {}
+    },
+    "excel": {
+      "agreed_with_excel": {
+        "n": 0,
+        "d": 0,
+        "rate": null
+      },
+      "statuses": {}
+    },
+    "libreoffice": {
+      "agreed_with_excel": {
+        "n": 0,
+        "d": 0,
+        "rate": null
+      },
+      "statuses": {}
+    },
+    "formulas": {
+      "agreed_with_excel": {
+        "n": 0,
+        "d": 0,
+        "rate": null
+      },
+      "statuses": {}
+    }
+  },
+  "DATE": {
+    "forep_reference_count": 0,
+    "nl_reference_count": 15,
+    "tested_ids": [
+      "control:date"
+    ],
+    "hf": {
+      "agreed_with_excel": {
+        "n": 1,
+        "d": 1,
+        "rate": 1.0
+      },
+      "statuses": {
+        "ok": 1
+      }
+    },
+    "excel": {
+      "agreed_with_excel": {
+        "n": 1,
+        "d": 1,
+        "rate": 1.0
+      },
+      "statuses": {
+        "ok": 1
+      }
+    },
+    "libreoffice": {
+      "agreed_with_excel": {
+        "n": 1,
+        "d": 1,
+        "rate": 1.0
+      },
+      "statuses": {
+        "ok": 1
+      }
+    },
+    "formulas": {
+      "agreed_with_excel": {
+        "n": 1,
+        "d": 1,
+        "rate": 1.0
+      },
+      "statuses": {
+        "ok": 1
+      }
+    }
+  },
+  "DCOUNTX": {
+    "forep_reference_count": 0,
+    "nl_reference_count": 328,
+    "tested_ids": [],
+    "hf": {
+      "agreed_with_excel": {
+        "n": 0,
+        "d": 0,
+        "rate": null
+      },
+      "statuses": {}
+    },
+    "excel": {
+      "agreed_with_excel": {
+        "n": 0,
+        "d": 0,
+        "rate": null
+      },
+      "statuses": {}
+    },
+    "libreoffice": {
+      "agreed_with_excel": {
+        "n": 0,
+        "d": 0,
+        "rate": null
+      },
+      "statuses": {}
+    },
+    "formulas": {
+      "agreed_with_excel": {
+        "n": 0,
+        "d": 0,
+        "rate": null
+      },
+      "statuses": {}
+    }
+  },
+  "FACT": {
+    "forep_reference_count": 1,
+    "nl_reference_count": 0,
+    "tested_ids": [],
+    "hf": {
+      "agreed_with_excel": {
+        "n": 0,
+        "d": 0,
+        "rate": null
+      },
+      "statuses": {}
+    },
+    "excel": {
+      "agreed_with_excel": {
+        "n": 0,
+        "d": 0,
+        "rate": null
+      },
+      "statuses": {}
+    },
+    "libreoffice": {
+      "agreed_with_excel": {
+        "n": 0,
+        "d": 0,
+        "rate": null
+      },
+      "statuses": {}
+    },
+    "formulas": {
+      "agreed_with_excel": {
+        "n": 0,
+        "d": 0,
+        "rate": null
+      },
+      "statuses": {}
+    }
+  },
+  "FILTER": {
+    "forep_reference_count": 0,
+    "nl_reference_count": 57491,
+    "tested_ids": [
+      "control:filter-reduce",
+      "control:filter-spill",
+      "control:empty-filter",
+      "nl:train:4789:1",
+      "nl:train:106:4",
+      "nl:train:1172:1",
+      "nl:train:3855:3",
+      "nl:train:12516:2",
+      "nl:train:13135:3",
+      "nl:train:11826:0",
+      "nl:train:11444:0",
+      "nl:train:6816:0",
+      "nl:train:34:1",
+      "nl:train:15057:2",
+      "nl:train:3944:0",
+      "nl:train:12219:0",
+      "nl:train:732:0",
+      "nl:train:14554:1",
+      "nl:train:7379:0",
+      "nl:train:12205:1",
+      "nl:train:5314:4",
+      "nl:train:1768:3",
+      "nl:train:1859:3",
+      "nl:train:10807:0",
+      "nl:train:5433:2",
+      "nl:train:13302:12",
+      "nl:train:9106:0",
+      "nl:train:11283:3",
+      "nl:train:15372:2",
+      "nl:train:6957:12",
+      "nl:train:4824:0",
+      "nl:train:5570:0",
+      "nl:train:12205:0",
+      "nl:train:13814:2",
+      "nl:train:5690:0",
+      "nl:train:5814:1",
+      "nl:train:15033:1",
+      "nl:train:10747:3",
+      "nl:train:2701:0",
+      "nl:train:9450:2",
+      "nl:train:6305:1",
+      "nl:train:601:3",
+      "nl:train:5679:3",
+      "nl:train:863:1",
+      "nl:train:2931:1",
+      "nl:train:548:1",
+      "nl:train:5383:3",
+      "nl:train:9673:3",
+      "nl:train:14510:2",
+      "nl:train:8749:0",
+      "nl:train:14576:1",
+      "nl:train:7596:5",
+      "nl:train:8967:0",
+      "nl:train:7623:4",
+      "nl:train:13775:1",
+      "nl:train:11392:3"
+    ],
+    "hf": {
+      "agreed_with_excel": {
+        "n": 15,
+        "d": 56,
+        "rate": 0.26785714285714285
+      },
+      "statuses": {
+        "ok": 15,
+        "unsupported": 41
+      }
+    },
+    "excel": {
+      "agreed_with_excel": {
+        "n": 56,
+        "d": 56,
+        "rate": 1.0
+      },
+      "statuses": {
+        "ok": 34,
+        "excel_error": 22
+      }
+    },
+    "libreoffice": {
+      "agreed_with_excel": {
+        "n": 41,
+        "d": 56,
+        "rate": 0.7321428571428571
+      },
+      "statuses": {
+        "ok": 34,
+        "excel_error": 22
+      }
+    },
+    "formulas": {
+      "agreed_with_excel": {
+        "n": 33,
+        "d": 56,
+        "rate": 0.5892857142857143
+      },
+      "statuses": {
+        "ok": 33,
+        "excel_error": 5,
+        "engine_error": 18
+      }
+    }
+  },
+  "HSTACK": {
+    "forep_reference_count": 0,
+    "nl_reference_count": 936,
+    "tested_ids": [
+      "control:hstack",
+      "nl:train:7646:12"
+    ],
+    "hf": {
+      "agreed_with_excel": {
+        "n": 2,
+        "d": 2,
+        "rate": 1.0
+      },
+      "statuses": {
+        "ok": 2
+      }
+    },
+    "excel": {
+      "agreed_with_excel": {
+        "n": 2,
+        "d": 2,
+        "rate": 1.0
+      },
+      "statuses": {
+        "ok": 2
+      }
+    },
+    "libreoffice": {
+      "agreed_with_excel": {
+        "n": 2,
+        "d": 2,
+        "rate": 1.0
+      },
+      "statuses": {
+        "ok": 2
+      }
+    },
+    "formulas": {
+      "agreed_with_excel": {
+        "n": 1,
+        "d": 2,
+        "rate": 0.5
+      },
+      "statuses": {
+        "ok": 1,
+        "excel_error": 1
+      }
+    }
+  },
+  "IF": {
+    "forep_reference_count": 241,
+    "nl_reference_count": 0,
+    "tested_ids": [
+      "control:if",
+      "forep:547:gold",
+      "forep:123:gold",
+      "forep:464:gold",
+      "forep:43:gold",
+      "forep:54:gold",
+      "forep:615:gold",
+      "forep:540:gold",
+      "forep:469:gold",
+      "forep:114:gold",
+      "forep:598:gold"
+    ],
+    "hf": {
+      "agreed_with_excel": {
+        "n": 11,
+        "d": 11,
+        "rate": 1.0
+      },
+      "statuses": {
+        "ok": 11
+      }
+    },
+    "excel": {
+      "agreed_with_excel": {
+        "n": 11,
+        "d": 11,
+        "rate": 1.0
+      },
+      "statuses": {
+        "ok": 11
+      }
+    },
+    "libreoffice": {
+      "agreed_with_excel": {
+        "n": 11,
+        "d": 11,
+        "rate": 1.0
+      },
+      "statuses": {
+        "ok": 11
+      }
+    },
+    "formulas": {
+      "agreed_with_excel": {
+        "n": 11,
+        "d": 11,
+        "rate": 1.0
+      },
+      "statuses": {
+        "ok": 11
+      }
+    }
+  },
+  "IFERROR": {
+    "forep_reference_count": 66,
+    "nl_reference_count": 2,
+    "tested_ids": [
+      "control:iferror",
+      "forep:352:gold",
+      "forep:293:gold",
+      "forep:295:gold",
+      "forep:514:gold",
+      "forep:366:gold"
+    ],
+    "hf": {
+      "agreed_with_excel": {
+        "n": 6,
+        "d": 6,
+        "rate": 1.0
+      },
+      "statuses": {
+        "ok": 6
+      }
+    },
+    "excel": {
+      "agreed_with_excel": {
+        "n": 6,
+        "d": 6,
+        "rate": 1.0
+      },
+      "statuses": {
+        "ok": 6
+      }
+    },
+    "libreoffice": {
+      "agreed_with_excel": {
+        "n": 6,
+        "d": 6,
+        "rate": 1.0
+      },
+      "statuses": {
+        "ok": 6
+      }
+    },
+    "formulas": {
+      "agreed_with_excel": {
+        "n": 6,
+        "d": 6,
+        "rate": 1.0
+      },
+      "statuses": {
+        "ok": 6
+      }
+    }
+  },
+  "IFNA": {
+    "forep_reference_count": 3,
+    "nl_reference_count": 0,
+    "tested_ids": [
+      "forep:563:gold"
+    ],
+    "hf": {
+      "agreed_with_excel": {
+        "n": 1,
+        "d": 1,
+        "rate": 1.0
+      },
+      "statuses": {
+        "ok": 1
+      }
+    },
+    "excel": {
+      "agreed_with_excel": {
+        "n": 1,
+        "d": 1,
+        "rate": 1.0
+      },
+      "statuses": {
+        "ok": 1
+      }
+    },
+    "libreoffice": {
+      "agreed_with_excel": {
+        "n": 1,
+        "d": 1,
+        "rate": 1.0
+      },
+      "statuses": {
+        "ok": 1
+      }
+    },
+    "formulas": {
+      "agreed_with_excel": {
+        "n": 1,
+        "d": 1,
+        "rate": 1.0
+      },
+      "statuses": {
+        "ok": 1
+      }
+    }
+  },
+  "INDEX": {
+    "forep_reference_count": 7,
+    "nl_reference_count": 80,
+    "tested_ids": [
+      "control:index-match",
+      "forep:17:bad",
+      "forep:17:gold",
+      "forep:366:bad",
+      "forep:366:gold"
+    ],
+    "hf": {
+      "agreed_with_excel": {
+        "n": 5,
+        "d": 5,
+        "rate": 1.0
+      },
+      "statuses": {
+        "ok": 3,
+        "excel_error": 2
+      }
+    },
+    "excel": {
+      "agreed_with_excel": {
+        "n": 5,
+        "d": 5,
+        "rate": 1.0
+      },
+      "statuses": {
+        "ok": 3,
+        "excel_error": 2
+      }
+    },
+    "libreoffice": {
+      "agreed_with_excel": {
+        "n": 5,
+        "d": 5,
+        "rate": 1.0
+      },
+      "statuses": {
+        "ok": 3,
+        "excel_error": 2
+      }
+    },
+    "formulas": {
+      "agreed_with_excel": {
+        "n": 5,
+        "d": 5,
+        "rate": 1.0
+      },
+      "statuses": {
+        "ok": 3,
+        "excel_error": 2
+      }
+    }
+  },
+  "ISBLANK": {
+    "forep_reference_count": 0,
+    "nl_reference_count": 22,
+    "tested_ids": [],
+    "hf": {
+      "agreed_with_excel": {
+        "n": 0,
+        "d": 0,
+        "rate": null
+      },
+      "statuses": {}
+    },
+    "excel": {
+      "agreed_with_excel": {
+        "n": 0,
+        "d": 0,
+        "rate": null
+      },
+      "statuses": {}
+    },
+    "libreoffice": {
+      "agreed_with_excel": {
+        "n": 0,
+        "d": 0,
+        "rate": null
+      },
+      "statuses": {}
+    },
+    "formulas": {
+      "agreed_with_excel": {
+        "n": 0,
+        "d": 0,
+        "rate": null
+      },
+      "statuses": {}
+    }
+  },
+  "ISNA": {
+    "forep_reference_count": 0,
+    "nl_reference_count": 262,
+    "tested_ids": [],
+    "hf": {
+      "agreed_with_excel": {
+        "n": 0,
+        "d": 0,
+        "rate": null
+      },
+      "statuses": {}
+    },
+    "excel": {
+      "agreed_with_excel": {
+        "n": 0,
+        "d": 0,
+        "rate": null
+      },
+      "statuses": {}
+    },
+    "libreoffice": {
+      "agreed_with_excel": {
+        "n": 0,
+        "d": 0,
+        "rate": null
+      },
+      "statuses": {}
+    },
+    "formulas": {
+      "agreed_with_excel": {
+        "n": 0,
+        "d": 0,
+        "rate": null
+      },
+      "statuses": {}
+    }
+  },
+  "ISNUMBER": {
+    "forep_reference_count": 9,
+    "nl_reference_count": 0,
+    "tested_ids": [
+      "control:logic"
+    ],
+    "hf": {
+      "agreed_with_excel": {
+        "n": 1,
+        "d": 1,
+        "rate": 1.0
+      },
+      "statuses": {
+        "ok": 1
+      }
+    },
+    "excel": {
+      "agreed_with_excel": {
+        "n": 1,
+        "d": 1,
+        "rate": 1.0
+      },
+      "statuses": {
+        "ok": 1
+      }
+    },
+    "libreoffice": {
+      "agreed_with_excel": {
+        "n": 1,
+        "d": 1,
+        "rate": 1.0
+      },
+      "statuses": {
+        "ok": 1
+      }
+    },
+    "formulas": {
+      "agreed_with_excel": {
+        "n": 1,
+        "d": 1,
+        "rate": 1.0
+      },
+      "statuses": {
+        "ok": 1
+      }
+    }
+  },
+  "LEFT": {
+    "forep_reference_count": 1,
+    "nl_reference_count": 15,
+    "tested_ids": [],
+    "hf": {
+      "agreed_with_excel": {
+        "n": 0,
+        "d": 0,
+        "rate": null
+      },
+      "statuses": {}
+    },
+    "excel": {
+      "agreed_with_excel": {
+        "n": 0,
+        "d": 0,
+        "rate": null
+      },
+      "statuses": {}
+    },
+    "libreoffice": {
+      "agreed_with_excel": {
+        "n": 0,
+        "d": 0,
+        "rate": null
+      },
+      "statuses": {}
+    },
+    "formulas": {
+      "agreed_with_excel": {
+        "n": 0,
+        "d": 0,
+        "rate": null
+      },
+      "statuses": {}
+    }
+  },
+  "LEN": {
+    "forep_reference_count": 1,
+    "nl_reference_count": 15,
+    "tested_ids": [],
+    "hf": {
+      "agreed_with_excel": {
+        "n": 0,
+        "d": 0,
+        "rate": null
+      },
+      "statuses": {}
+    },
+    "excel": {
+      "agreed_with_excel": {
+        "n": 0,
+        "d": 0,
+        "rate": null
+      },
+      "statuses": {}
+    },
+    "libreoffice": {
+      "agreed_with_excel": {
+        "n": 0,
+        "d": 0,
+        "rate": null
+      },
+      "statuses": {}
+    },
+    "formulas": {
+      "agreed_with_excel": {
+        "n": 0,
+        "d": 0,
+        "rate": null
+      },
+      "statuses": {}
+    }
+  },
+  "LET": {
+    "forep_reference_count": 0,
+    "nl_reference_count": 6705,
+    "tested_ids": [
+      "control:let",
+      "nl:train:7379:0",
+      "nl:train:12205:1",
+      "nl:train:5314:4",
+      "nl:train:1768:3",
+      "nl:train:1859:3",
+      "nl:train:10807:0",
+      "nl:train:5433:2",
+      "nl:train:13302:12",
+      "nl:train:9106:0",
+      "nl:train:11283:3",
+      "nl:train:15372:2",
+      "nl:train:6957:12",
+      "nl:train:4824:0",
+      "nl:train:5570:0",
+      "nl:train:12205:0",
+      "nl:train:13814:2",
+      "nl:train:5690:0",
+      "nl:train:5814:1"
+    ],
+    "hf": {
+      "agreed_with_excel": {
+        "n": 0,
+        "d": 19,
+        "rate": 0.0
+      },
+      "statuses": {
+        "unsupported": 19
+      }
+    },
+    "excel": {
+      "agreed_with_excel": {
+        "n": 19,
+        "d": 19,
+        "rate": 1.0
+      },
+      "statuses": {
+        "ok": 1,
+        "excel_error": 18
+      }
+    },
+    "libreoffice": {
+      "agreed_with_excel": {
+        "n": 7,
+        "d": 19,
+        "rate": 0.3684210526315789
+      },
+      "statuses": {
+        "unsupported": 1,
+        "excel_error": 18
+      }
+    },
+    "formulas": {
+      "agreed_with_excel": {
+        "n": 1,
+        "d": 19,
+        "rate": 0.05263157894736842
+      },
+      "statuses": {
+        "ok": 1,
+        "engine_error": 18
+      }
+    }
+  },
+  "MATCH": {
+    "forep_reference_count": 8,
+    "nl_reference_count": 0,
+    "tested_ids": [
+      "control:index-match",
+      "forep:17:bad",
+      "forep:17:gold",
+      "forep:366:bad",
+      "forep:366:gold"
+    ],
+    "hf": {
+      "agreed_with_excel": {
+        "n": 5,
+        "d": 5,
+        "rate": 1.0
+      },
+      "statuses": {
+        "ok": 3,
+        "excel_error": 2
+      }
+    },
+    "excel": {
+      "agreed_with_excel": {
+        "n": 5,
+        "d": 5,
+        "rate": 1.0
+      },
+      "statuses": {
+        "ok": 3,
+        "excel_error": 2
+      }
+    },
+    "libreoffice": {
+      "agreed_with_excel": {
+        "n": 5,
+        "d": 5,
+        "rate": 1.0
+      },
+      "statuses": {
+        "ok": 3,
+        "excel_error": 2
+      }
+    },
+    "formulas": {
+      "agreed_with_excel": {
+        "n": 5,
+        "d": 5,
+        "rate": 1.0
+      },
+      "statuses": {
+        "ok": 3,
+        "excel_error": 2
+      }
+    }
+  },
+  "MAX": {
+    "forep_reference_count": 3,
+    "nl_reference_count": 1920,
+    "tested_ids": [
+      "nl:train:14554:1"
+    ],
+    "hf": {
+      "agreed_with_excel": {
+        "n": 1,
+        "d": 1,
+        "rate": 1.0
+      },
+      "statuses": {
+        "ok": 1
+      }
+    },
+    "excel": {
+      "agreed_with_excel": {
+        "n": 1,
+        "d": 1,
+        "rate": 1.0
+      },
+      "statuses": {
+        "ok": 1
+      }
+    },
+    "libreoffice": {
+      "agreed_with_excel": {
+        "n": 1,
+        "d": 1,
+        "rate": 1.0
+      },
+      "statuses": {
+        "ok": 1
+      }
+    },
+    "formulas": {
+      "agreed_with_excel": {
+        "n": 1,
+        "d": 1,
+        "rate": 1.0
+      },
+      "statuses": {
+        "ok": 1
+      }
+    }
+  },
+  "MAXIFS": {
+    "forep_reference_count": 0,
+    "nl_reference_count": 669,
+    "tested_ids": [
+      "nl:train:4453:3"
+    ],
+    "hf": {
+      "agreed_with_excel": {
+        "n": 1,
+        "d": 1,
+        "rate": 1.0
+      },
+      "statuses": {
+        "ok": 1
+      }
+    },
+    "excel": {
+      "agreed_with_excel": {
+        "n": 1,
+        "d": 1,
+        "rate": 1.0
+      },
+      "statuses": {
+        "ok": 1
+      }
+    },
+    "libreoffice": {
+      "agreed_with_excel": {
+        "n": 1,
+        "d": 1,
+        "rate": 1.0
+      },
+      "statuses": {
+        "ok": 1
+      }
+    },
+    "formulas": {
+      "agreed_with_excel": {
+        "n": 1,
+        "d": 1,
+        "rate": 1.0
+      },
+      "statuses": {
+        "ok": 1
+      }
+    }
+  },
+  "MAXX": {
+    "forep_reference_count": 0,
+    "nl_reference_count": 154,
+    "tested_ids": [
+      "nl:train:4034:30"
+    ],
+    "hf": {
+      "agreed_with_excel": {
+        "n": 0,
+        "d": 1,
+        "rate": 0.0
+      },
+      "statuses": {
+        "unsupported": 1
+      }
+    },
+    "excel": {
+      "agreed_with_excel": {
+        "n": 1,
+        "d": 1,
+        "rate": 1.0
+      },
+      "statuses": {
+        "excel_error": 1
+      }
+    },
+    "libreoffice": {
+      "agreed_with_excel": {
+        "n": 1,
+        "d": 1,
+        "rate": 1.0
+      },
+      "statuses": {
+        "excel_error": 1
+      }
+    },
+    "formulas": {
+      "agreed_with_excel": {
+        "n": 0,
+        "d": 1,
+        "rate": 0.0
+      },
+      "statuses": {
+        "engine_error": 1
+      }
+    }
+  },
+  "MEDIAN": {
+    "forep_reference_count": 0,
+    "nl_reference_count": 4,
+    "tested_ids": [],
+    "hf": {
+      "agreed_with_excel": {
+        "n": 0,
+        "d": 0,
+        "rate": null
+      },
+      "statuses": {}
+    },
+    "excel": {
+      "agreed_with_excel": {
+        "n": 0,
+        "d": 0,
+        "rate": null
+      },
+      "statuses": {}
+    },
+    "libreoffice": {
+      "agreed_with_excel": {
+        "n": 0,
+        "d": 0,
+        "rate": null
+      },
+      "statuses": {}
+    },
+    "formulas": {
+      "agreed_with_excel": {
+        "n": 0,
+        "d": 0,
+        "rate": null
+      },
+      "statuses": {}
+    }
+  },
+  "MEDIANX": {
+    "forep_reference_count": 0,
+    "nl_reference_count": 132,
+    "tested_ids": [],
+    "hf": {
+      "agreed_with_excel": {
+        "n": 0,
+        "d": 0,
+        "rate": null
+      },
+      "statuses": {}
+    },
+    "excel": {
+      "agreed_with_excel": {
+        "n": 0,
+        "d": 0,
+        "rate": null
+      },
+      "statuses": {}
+    },
+    "libreoffice": {
+      "agreed_with_excel": {
+        "n": 0,
+        "d": 0,
+        "rate": null
+      },
+      "statuses": {}
+    },
+    "formulas": {
+      "agreed_with_excel": {
+        "n": 0,
+        "d": 0,
+        "rate": null
+      },
+      "statuses": {}
+    }
+  },
+  "MIN": {
+    "forep_reference_count": 4,
+    "nl_reference_count": 1941,
+    "tested_ids": [
+      "nl:train:4789:1"
+    ],
+    "hf": {
+      "agreed_with_excel": {
+        "n": 0,
+        "d": 1,
+        "rate": 0.0
+      },
+      "statuses": {
+        "unsupported": 1
+      }
+    },
+    "excel": {
+      "agreed_with_excel": {
+        "n": 1,
+        "d": 1,
+        "rate": 1.0
+      },
+      "statuses": {
+        "excel_error": 1
+      }
+    },
+    "libreoffice": {
+      "agreed_with_excel": {
+        "n": 0,
+        "d": 1,
+        "rate": 0.0
+      },
+      "statuses": {
+        "excel_error": 1
+      }
+    },
+    "formulas": {
+      "agreed_with_excel": {
+        "n": 0,
+        "d": 1,
+        "rate": 0.0
+      },
+      "statuses": {
+        "excel_error": 1
+      }
+    }
+  },
+  "MINIFS": {
+    "forep_reference_count": 0,
+    "nl_reference_count": 680,
+    "tested_ids": [],
+    "hf": {
+      "agreed_with_excel": {
+        "n": 0,
+        "d": 0,
+        "rate": null
+      },
+      "statuses": {}
+    },
+    "excel": {
+      "agreed_with_excel": {
+        "n": 0,
+        "d": 0,
+        "rate": null
+      },
+      "statuses": {}
+    },
+    "libreoffice": {
+      "agreed_with_excel": {
+        "n": 0,
+        "d": 0,
+        "rate": null
+      },
+      "statuses": {}
+    },
+    "formulas": {
+      "agreed_with_excel": {
+        "n": 0,
+        "d": 0,
+        "rate": null
+      },
+      "statuses": {}
+    }
+  },
+  "MINX": {
+    "forep_reference_count": 0,
+    "nl_reference_count": 138,
+    "tested_ids": [],
+    "hf": {
+      "agreed_with_excel": {
+        "n": 0,
+        "d": 0,
+        "rate": null
+      },
+      "statuses": {}
+    },
+    "excel": {
+      "agreed_with_excel": {
+        "n": 0,
+        "d": 0,
+        "rate": null
+      },
+      "statuses": {}
+    },
+    "libreoffice": {
+      "agreed_with_excel": {
+        "n": 0,
+        "d": 0,
+        "rate": null
+      },
+      "statuses": {}
+    },
+    "formulas": {
+      "agreed_with_excel": {
+        "n": 0,
+        "d": 0,
+        "rate": null
+      },
+      "statuses": {}
+    }
+  },
+  "NA": {
+    "forep_reference_count": 2,
+    "nl_reference_count": 0,
+    "tested_ids": [],
+    "hf": {
+      "agreed_with_excel": {
+        "n": 0,
+        "d": 0,
+        "rate": null
+      },
+      "statuses": {}
+    },
+    "excel": {
+      "agreed_with_excel": {
+        "n": 0,
+        "d": 0,
+        "rate": null
+      },
+      "statuses": {}
+    },
+    "libreoffice": {
+      "agreed_with_excel": {
+        "n": 0,
+        "d": 0,
+        "rate": null
+      },
+      "statuses": {}
+    },
+    "formulas": {
+      "agreed_with_excel": {
+        "n": 0,
+        "d": 0,
+        "rate": null
+      },
+      "statuses": {}
+    }
+  },
+  "NOT": {
+    "forep_reference_count": 0,
+    "nl_reference_count": 262,
+    "tested_ids": [],
+    "hf": {
+      "agreed_with_excel": {
+        "n": 0,
+        "d": 0,
+        "rate": null
+      },
+      "statuses": {}
+    },
+    "excel": {
+      "agreed_with_excel": {
+        "n": 0,
+        "d": 0,
+        "rate": null
+      },
+      "statuses": {}
+    },
+    "libreoffice": {
+      "agreed_with_excel": {
+        "n": 0,
+        "d": 0,
+        "rate": null
+      },
+      "statuses": {}
+    },
+    "formulas": {
+      "agreed_with_excel": {
+        "n": 0,
+        "d": 0,
+        "rate": null
+      },
+      "statuses": {}
+    }
+  },
+  "PI": {
+    "forep_reference_count": 1,
+    "nl_reference_count": 0,
+    "tested_ids": [],
+    "hf": {
+      "agreed_with_excel": {
+        "n": 0,
+        "d": 0,
+        "rate": null
+      },
+      "statuses": {}
+    },
+    "excel": {
+      "agreed_with_excel": {
+        "n": 0,
+        "d": 0,
+        "rate": null
+      },
+      "statuses": {}
+    },
+    "libreoffice": {
+      "agreed_with_excel": {
+        "n": 0,
+        "d": 0,
+        "rate": null
+      },
+      "statuses": {}
+    },
+    "formulas": {
+      "agreed_with_excel": {
+        "n": 0,
+        "d": 0,
+        "rate": null
+      },
+      "statuses": {}
+    }
+  },
+  "PRICE": {
+    "forep_reference_count": 1,
+    "nl_reference_count": 0,
+    "tested_ids": [
+      "forep:310:gold"
+    ],
+    "hf": {
+      "agreed_with_excel": {
+        "n": 0,
+        "d": 1,
+        "rate": 0.0
+      },
+      "statuses": {
+        "unsupported": 1
+      }
+    },
+    "excel": {
+      "agreed_with_excel": {
+        "n": 0,
+        "d": 1,
+        "rate": 0.0
+      },
+      "statuses": {
+        "formula_rejected": 1
+      }
+    },
+    "libreoffice": {
+      "agreed_with_excel": {
+        "n": 0,
+        "d": 1,
+        "rate": 0.0
+      },
+      "statuses": {
+        "excel_error": 1
+      }
+    },
+    "formulas": {
+      "agreed_with_excel": {
+        "n": 0,
+        "d": 1,
+        "rate": 0.0
+      },
+      "statuses": {
+        "excel_error": 1
+      }
+    }
+  },
+  "PRODUCT": {
+    "forep_reference_count": 6,
+    "nl_reference_count": 0,
+    "tested_ids": [],
+    "hf": {
+      "agreed_with_excel": {
+        "n": 0,
+        "d": 0,
+        "rate": null
+      },
+      "statuses": {}
+    },
+    "excel": {
+      "agreed_with_excel": {
+        "n": 0,
+        "d": 0,
+        "rate": null
+      },
+      "statuses": {}
+    },
+    "libreoffice": {
+      "agreed_with_excel": {
+        "n": 0,
+        "d": 0,
+        "rate": null
+      },
+      "statuses": {}
+    },
+    "formulas": {
+      "agreed_with_excel": {
+        "n": 0,
+        "d": 0,
+        "rate": null
+      },
+      "statuses": {}
+    }
+  },
+  "ROWS": {
+    "forep_reference_count": 0,
+    "nl_reference_count": 2973,
+    "tested_ids": [
+      "nl:train:7646:12",
+      "nl:train:7596:5"
+    ],
+    "hf": {
+      "agreed_with_excel": {
+        "n": 2,
+        "d": 2,
+        "rate": 1.0
+      },
+      "statuses": {
+        "ok": 2
+      }
+    },
+    "excel": {
+      "agreed_with_excel": {
+        "n": 2,
+        "d": 2,
+        "rate": 1.0
+      },
+      "statuses": {
+        "ok": 2
+      }
+    },
+    "libreoffice": {
+      "agreed_with_excel": {
+        "n": 2,
+        "d": 2,
+        "rate": 1.0
+      },
+      "statuses": {
+        "ok": 2
+      }
+    },
+    "formulas": {
+      "agreed_with_excel": {
+        "n": 0,
+        "d": 2,
+        "rate": 0.0
+      },
+      "statuses": {
+        "excel_error": 2
+      }
+    }
+  },
+  "SEARCH": {
+    "forep_reference_count": 0,
+    "nl_reference_count": 2,
+    "tested_ids": [],
+    "hf": {
+      "agreed_with_excel": {
+        "n": 0,
+        "d": 0,
+        "rate": null
+      },
+      "statuses": {}
+    },
+    "excel": {
+      "agreed_with_excel": {
+        "n": 0,
+        "d": 0,
+        "rate": null
+      },
+      "statuses": {}
+    },
+    "libreoffice": {
+      "agreed_with_excel": {
+        "n": 0,
+        "d": 0,
+        "rate": null
+      },
+      "statuses": {}
+    },
+    "formulas": {
+      "agreed_with_excel": {
+        "n": 0,
+        "d": 0,
+        "rate": null
+      },
+      "statuses": {}
+    }
+  },
+  "SEQUENCE": {
+    "forep_reference_count": 0,
+    "nl_reference_count": 96,
+    "tested_ids": [],
+    "hf": {
+      "agreed_with_excel": {
+        "n": 0,
+        "d": 0,
+        "rate": null
+      },
+      "statuses": {}
+    },
+    "excel": {
+      "agreed_with_excel": {
+        "n": 0,
+        "d": 0,
+        "rate": null
+      },
+      "statuses": {}
+    },
+    "libreoffice": {
+      "agreed_with_excel": {
+        "n": 0,
+        "d": 0,
+        "rate": null
+      },
+      "statuses": {}
+    },
+    "formulas": {
+      "agreed_with_excel": {
+        "n": 0,
+        "d": 0,
+        "rate": null
+      },
+      "statuses": {}
+    }
+  },
+  "SORT": {
+    "forep_reference_count": 0,
+    "nl_reference_count": 1291,
+    "tested_ids": [
+      "nl:train:4034:30"
+    ],
+    "hf": {
+      "agreed_with_excel": {
+        "n": 0,
+        "d": 1,
+        "rate": 0.0
+      },
+      "statuses": {
+        "unsupported": 1
+      }
+    },
+    "excel": {
+      "agreed_with_excel": {
+        "n": 1,
+        "d": 1,
+        "rate": 1.0
+      },
+      "statuses": {
+        "excel_error": 1
+      }
+    },
+    "libreoffice": {
+      "agreed_with_excel": {
+        "n": 1,
+        "d": 1,
+        "rate": 1.0
+      },
+      "statuses": {
+        "excel_error": 1
+      }
+    },
+    "formulas": {
+      "agreed_with_excel": {
+        "n": 0,
+        "d": 1,
+        "rate": 0.0
+      },
+      "statuses": {
+        "engine_error": 1
+      }
+    }
+  },
+  "SORTBY": {
+    "forep_reference_count": 0,
+    "nl_reference_count": 264,
+    "tested_ids": [],
+    "hf": {
+      "agreed_with_excel": {
+        "n": 0,
+        "d": 0,
+        "rate": null
+      },
+      "statuses": {}
+    },
+    "excel": {
+      "agreed_with_excel": {
+        "n": 0,
+        "d": 0,
+        "rate": null
+      },
+      "statuses": {}
+    },
+    "libreoffice": {
+      "agreed_with_excel": {
+        "n": 0,
+        "d": 0,
+        "rate": null
+      },
+      "statuses": {}
+    },
+    "formulas": {
+      "agreed_with_excel": {
+        "n": 0,
+        "d": 0,
+        "rate": null
+      },
+      "statuses": {}
+    }
+  },
+  "SQRT": {
+    "forep_reference_count": 1,
+    "nl_reference_count": 0,
+    "tested_ids": [],
+    "hf": {
+      "agreed_with_excel": {
+        "n": 0,
+        "d": 0,
+        "rate": null
+      },
+      "statuses": {}
+    },
+    "excel": {
+      "agreed_with_excel": {
+        "n": 0,
+        "d": 0,
+        "rate": null
+      },
+      "statuses": {}
+    },
+    "libreoffice": {
+      "agreed_with_excel": {
+        "n": 0,
+        "d": 0,
+        "rate": null
+      },
+      "statuses": {}
+    },
+    "formulas": {
+      "agreed_with_excel": {
+        "n": 0,
+        "d": 0,
+        "rate": null
+      },
+      "statuses": {}
+    }
+  },
+  "SUM": {
+    "forep_reference_count": 203,
+    "nl_reference_count": 6513,
+    "tested_ids": [
+      "control:sum",
+      "control:filter-reduce",
+      "forep:209:gold",
+      "forep:247:bad",
+      "forep:247:gold",
+      "forep:352:bad",
+      "forep:352:gold",
+      "forep:305:gold",
+      "forep:4:bad",
+      "forep:4:gold",
+      "forep:299:gold",
+      "forep:54:bad",
+      "forep:54:gold",
+      "forep:150:gold",
+      "forep:283:bad",
+      "forep:283:gold",
+      "forep:146:gold",
+      "forep:216:gold",
+      "forep:588:bad",
+      "forep:588:gold",
+      "forep:598:bad",
+      "forep:598:gold",
+      "forep:380:gold",
+      "forep:430:bad",
+      "forep:430:gold",
+      "nl:train:1172:1",
+      "nl:train:13135:3",
+      "nl:train:15057:2",
+      "nl:train:3944:0",
+      "nl:train:12219:0",
+      "nl:train:7646:12"
+    ],
+    "hf": {
+      "agreed_with_excel": {
+        "n": 29,
+        "d": 31,
+        "rate": 0.9354838709677419
+      },
+      "statuses": {
+        "ok": 21,
+        "excel_error": 8,
+        "unsupported": 2
+      }
+    },
+    "excel": {
+      "agreed_with_excel": {
+        "n": 31,
+        "d": 31,
+        "rate": 1.0
+      },
+      "statuses": {
+        "ok": 21,
+        "excel_error": 10
+      }
+    },
+    "libreoffice": {
+      "agreed_with_excel": {
+        "n": 28,
+        "d": 31,
+        "rate": 0.9032258064516129
+      },
+      "statuses": {
+        "ok": 21,
+        "excel_error": 10
+      }
+    },
+    "formulas": {
+      "agreed_with_excel": {
+        "n": 28,
+        "d": 31,
+        "rate": 0.9032258064516129
+      },
+      "statuses": {
+        "ok": 20,
+        "excel_error": 11
+      }
+    }
+  },
+  "SUMIF": {
+    "forep_reference_count": 12,
+    "nl_reference_count": 0,
+    "tested_ids": [
+      "control:sumif",
+      "forep:577:bad",
+      "forep:577:gold",
+      "forep:310:bad",
+      "forep:310:gold"
+    ],
+    "hf": {
+      "agreed_with_excel": {
+        "n": 4,
+        "d": 5,
+        "rate": 0.8
+      },
+      "statuses": {
+        "ok": 2,
+        "excel_error": 2,
+        "unsupported": 1
+      }
+    },
+    "excel": {
+      "agreed_with_excel": {
+        "n": 4,
+        "d": 5,
+        "rate": 0.8
+      },
+      "statuses": {
+        "ok": 2,
+        "excel_error": 2,
+        "formula_rejected": 1
+      }
+    },
+    "libreoffice": {
+      "agreed_with_excel": {
+        "n": 4,
+        "d": 5,
+        "rate": 0.8
+      },
+      "statuses": {
+        "ok": 2,
+        "excel_error": 3
+      }
+    },
+    "formulas": {
+      "agreed_with_excel": {
+        "n": 3,
+        "d": 5,
+        "rate": 0.6
+      },
+      "statuses": {
+        "ok": 2,
+        "excel_error": 3
+      }
+    }
+  },
+  "SUMIFS": {
+    "forep_reference_count": 0,
+    "nl_reference_count": 3413,
+    "tested_ids": [
+      "nl:train:15203:3",
+      "nl:train:2104:1",
+      "nl:train:1588:0"
+    ],
+    "hf": {
+      "agreed_with_excel": {
+        "n": 3,
+        "d": 3,
+        "rate": 1.0
+      },
+      "statuses": {
+        "ok": 3
+      }
+    },
+    "excel": {
+      "agreed_with_excel": {
+        "n": 3,
+        "d": 3,
+        "rate": 1.0
+      },
+      "statuses": {
+        "ok": 3
+      }
+    },
+    "libreoffice": {
+      "agreed_with_excel": {
+        "n": 3,
+        "d": 3,
+        "rate": 1.0
+      },
+      "statuses": {
+        "ok": 3
+      }
+    },
+    "formulas": {
+      "agreed_with_excel": {
+        "n": 3,
+        "d": 3,
+        "rate": 1.0
+      },
+      "statuses": {
+        "ok": 3
+      }
+    }
+  },
+  "SUMMARIZE": {
+    "forep_reference_count": 0,
+    "nl_reference_count": 7732,
+    "tested_ids": [
+      "nl:train:7961:19",
+      "nl:train:7379:0",
+      "nl:train:12205:1",
+      "nl:train:5314:4",
+      "nl:train:1768:3",
+      "nl:train:1859:3",
+      "nl:train:10807:0",
+      "nl:train:5433:2",
+      "nl:train:13302:12",
+      "nl:train:4034:30",
+      "nl:train:9106:0",
+      "nl:train:11283:3",
+      "nl:train:15372:2",
+      "nl:train:6957:12",
+      "nl:train:4824:0",
+      "nl:train:5570:0",
+      "nl:train:12205:0",
+      "nl:train:13814:2",
+      "nl:train:5690:0",
+      "nl:train:5814:1"
+    ],
+    "hf": {
+      "agreed_with_excel": {
+        "n": 0,
+        "d": 20,
+        "rate": 0.0
+      },
+      "statuses": {
+        "unsupported": 20
+      }
+    },
+    "excel": {
+      "agreed_with_excel": {
+        "n": 20,
+        "d": 20,
+        "rate": 1.0
+      },
+      "statuses": {
+        "excel_error": 20
+      }
+    },
+    "libreoffice": {
+      "agreed_with_excel": {
+        "n": 9,
+        "d": 20,
+        "rate": 0.45
+      },
+      "statuses": {
+        "excel_error": 20
+      }
+    },
+    "formulas": {
+      "agreed_with_excel": {
+        "n": 1,
+        "d": 20,
+        "rate": 0.05
+      },
+      "statuses": {
+        "excel_error": 1,
+        "engine_error": 19
+      }
+    }
+  },
+  "SUMPRODUCT": {
+    "forep_reference_count": 17,
+    "nl_reference_count": 0,
+    "tested_ids": [
+      "control:sumproduct"
+    ],
+    "hf": {
+      "agreed_with_excel": {
+        "n": 1,
+        "d": 1,
+        "rate": 1.0
+      },
+      "statuses": {
+        "ok": 1
+      }
+    },
+    "excel": {
+      "agreed_with_excel": {
+        "n": 1,
+        "d": 1,
+        "rate": 1.0
+      },
+      "statuses": {
+        "ok": 1
+      }
+    },
+    "libreoffice": {
+      "agreed_with_excel": {
+        "n": 1,
+        "d": 1,
+        "rate": 1.0
+      },
+      "statuses": {
+        "ok": 1
+      }
+    },
+    "formulas": {
+      "agreed_with_excel": {
+        "n": 1,
+        "d": 1,
+        "rate": 1.0
+      },
+      "statuses": {
+        "ok": 1
+      }
+    }
+  },
+  "SUMX": {
+    "forep_reference_count": 0,
+    "nl_reference_count": 6841,
+    "tested_ids": [
+      "control:custom",
+      "nl:train:7961:19",
+      "nl:train:7379:0",
+      "nl:train:12205:1",
+      "nl:train:5314:4",
+      "nl:train:1768:3",
+      "nl:train:1859:3",
+      "nl:train:10807:0",
+      "nl:train:5433:2",
+      "nl:train:13302:12",
+      "nl:train:9106:0",
+      "nl:train:11283:3",
+      "nl:train:15372:2",
+      "nl:train:6957:12",
+      "nl:train:4824:0",
+      "nl:train:5570:0",
+      "nl:train:12205:0",
+      "nl:train:13814:2",
+      "nl:train:5690:0",
+      "nl:train:5814:1"
+    ],
+    "hf": {
+      "agreed_with_excel": {
+        "n": 0,
+        "d": 20,
+        "rate": 0.0
+      },
+      "statuses": {
+        "unsupported": 20
+      }
+    },
+    "excel": {
+      "agreed_with_excel": {
+        "n": 20,
+        "d": 20,
+        "rate": 1.0
+      },
+      "statuses": {
+        "excel_error": 20
+      }
+    },
+    "libreoffice": {
+      "agreed_with_excel": {
+        "n": 9,
+        "d": 20,
+        "rate": 0.45
+      },
+      "statuses": {
+        "excel_error": 20
+      }
+    },
+    "formulas": {
+      "agreed_with_excel": {
+        "n": 2,
+        "d": 20,
+        "rate": 0.1
+      },
+      "statuses": {
+        "excel_error": 2,
+        "engine_error": 18
+      }
+    }
+  },
+  "TAKE": {
+    "forep_reference_count": 0,
+    "nl_reference_count": 954,
+    "tested_ids": [
+      "control:take",
+      "nl:train:4034:30"
+    ],
+    "hf": {
+      "agreed_with_excel": {
+        "n": 0,
+        "d": 2,
+        "rate": 0.0
+      },
+      "statuses": {
+        "unsupported": 2
+      }
+    },
+    "excel": {
+      "agreed_with_excel": {
+        "n": 2,
+        "d": 2,
+        "rate": 1.0
+      },
+      "statuses": {
+        "ok": 1,
+        "excel_error": 1
+      }
+    },
+    "libreoffice": {
+      "agreed_with_excel": {
+        "n": 2,
+        "d": 2,
+        "rate": 1.0
+      },
+      "statuses": {
+        "ok": 1,
+        "excel_error": 1
+      }
+    },
+    "formulas": {
+      "agreed_with_excel": {
+        "n": 1,
+        "d": 2,
+        "rate": 0.5
+      },
+      "statuses": {
+        "ok": 1,
+        "engine_error": 1
+      }
+    }
+  },
+  "UNIQUE": {
+    "forep_reference_count": 0,
+    "nl_reference_count": 36141,
+    "tested_ids": [
+      "control:unique",
+      "nl:train:7646:12",
+      "nl:train:15033:1",
+      "nl:train:10747:3",
+      "nl:train:2701:0",
+      "nl:train:9450:2",
+      "nl:train:6305:1",
+      "nl:train:601:3",
+      "nl:train:5679:3",
+      "nl:train:863:1",
+      "nl:train:2931:1",
+      "nl:train:548:1",
+      "nl:train:5383:3",
+      "nl:train:9673:3",
+      "nl:train:14510:2",
+      "nl:train:8749:0",
+      "nl:train:14576:1",
+      "nl:train:7596:5",
+      "nl:train:8967:0",
+      "nl:train:7623:4",
+      "nl:train:13775:1",
+      "nl:train:11392:3"
+    ],
+    "hf": {
+      "agreed_with_excel": {
+        "n": 3,
+        "d": 22,
+        "rate": 0.13636363636363635
+      },
+      "statuses": {
+        "ok": 3,
+        "unsupported": 19
+      }
+    },
+    "excel": {
+      "agreed_with_excel": {
+        "n": 22,
+        "d": 22,
+        "rate": 1.0
+      },
+      "statuses": {
+        "ok": 22
+      }
+    },
+    "libreoffice": {
+      "agreed_with_excel": {
+        "n": 22,
+        "d": 22,
+        "rate": 1.0
+      },
+      "statuses": {
+        "ok": 22
+      }
+    },
+    "formulas": {
+      "agreed_with_excel": {
+        "n": 20,
+        "d": 22,
+        "rate": 0.9090909090909091
+      },
+      "statuses": {
+        "ok": 20,
+        "excel_error": 2
+      }
+    }
+  },
+  "VALUE": {
+    "forep_reference_count": 20,
+    "nl_reference_count": 0,
+    "tested_ids": [
+      "control:numeric-text",
+      "forep:352:gold",
+      "forep:492:gold",
+      "forep:179:gold",
+      "forep:126:gold"
+    ],
+    "hf": {
+      "agreed_with_excel": {
+        "n": 5,
+        "d": 5,
+        "rate": 1.0
+      },
+      "statuses": {
+        "ok": 2,
+        "excel_error": 3
+      }
+    },
+    "excel": {
+      "agreed_with_excel": {
+        "n": 5,
+        "d": 5,
+        "rate": 1.0
+      },
+      "statuses": {
+        "ok": 2,
+        "excel_error": 3
+      }
+    },
+    "libreoffice": {
+      "agreed_with_excel": {
+        "n": 5,
+        "d": 5,
+        "rate": 1.0
+      },
+      "statuses": {
+        "ok": 2,
+        "excel_error": 3
+      }
+    },
+    "formulas": {
+      "agreed_with_excel": {
+        "n": 5,
+        "d": 5,
+        "rate": 1.0
+      },
+      "statuses": {
+        "ok": 2,
+        "excel_error": 3
+      }
+    }
+  },
+  "VLOOKUP": {
+    "forep_reference_count": 142,
+    "nl_reference_count": 0,
+    "tested_ids": [
+      "control:exact-lookup",
+      "control:lookup-miss",
+      "control:lookup-column",
+      "forep:563:bad",
+      "forep:563:gold",
+      "forep:293:bad",
+      "forep:293:gold",
+      "forep:77:bad",
+      "forep:77:gold",
+      "forep:372:bad",
+      "forep:372:gold",
+      "forep:295:bad",
+      "forep:295:gold",
+      "forep:24:bad",
+      "forep:24:gold",
+      "forep:190:bad",
+      "forep:190:gold",
+      "forep:90:bad",
+      "forep:90:gold",
+      "forep:364:bad",
+      "forep:364:gold",
+      "forep:370:bad",
+      "forep:370:gold",
+      "forep:509:bad",
+      "forep:509:gold",
+      "forep:248:bad",
+      "forep:248:gold",
+      "forep:514:bad",
+      "forep:514:gold",
+      "forep:371:bad",
+      "forep:371:gold",
+      "forep:298:bad",
+      "forep:298:gold"
+    ],
+    "hf": {
+      "agreed_with_excel": {
+        "n": 33,
+        "d": 33,
+        "rate": 1.0
+      },
+      "statuses": {
+        "ok": 16,
+        "excel_error": 17
+      }
+    },
+    "excel": {
+      "agreed_with_excel": {
+        "n": 33,
+        "d": 33,
+        "rate": 1.0
+      },
+      "statuses": {
+        "ok": 16,
+        "excel_error": 17
+      }
+    },
+    "libreoffice": {
+      "agreed_with_excel": {
+        "n": 25,
+        "d": 33,
+        "rate": 0.7575757575757576
+      },
+      "statuses": {
+        "ok": 16,
+        "excel_error": 17
+      }
+    },
+    "formulas": {
+      "agreed_with_excel": {
+        "n": 29,
+        "d": 33,
+        "rate": 0.8787878787878788
+      },
+      "statuses": {
+        "ok": 14,
+        "excel_error": 15,
+        "resource_limit": 4
+      }
+    }
+  },
+  "XLOOKUP": {
+    "forep_reference_count": 0,
+    "nl_reference_count": 262,
+    "tested_ids": [
+      "control:xlookup"
+    ],
+    "hf": {
+      "agreed_with_excel": {
+        "n": 1,
+        "d": 1,
+        "rate": 1.0
+      },
+      "statuses": {
+        "ok": 1
+      }
+    },
+    "excel": {
+      "agreed_with_excel": {
+        "n": 1,
+        "d": 1,
+        "rate": 1.0
+      },
+      "statuses": {
+        "ok": 1
+      }
+    },
+    "libreoffice": {
+      "agreed_with_excel": {
+        "n": 1,
+        "d": 1,
+        "rate": 1.0
+      },
+      "statuses": {
+        "ok": 1
+      }
+    },
+    "formulas": {
+      "agreed_with_excel": {
+        "n": 1,
+        "d": 1,
+        "rate": 1.0
+      },
+      "statuses": {
+        "ok": 1
+      }
+    }
+  },
+  "YEAR": {
+    "forep_reference_count": 0,
+    "nl_reference_count": 111,
+    "tested_ids": [],
+    "hf": {
+      "agreed_with_excel": {
+        "n": 0,
+        "d": 0,
+        "rate": null
+      },
+      "statuses": {}
+    },
+    "excel": {
+      "agreed_with_excel": {
+        "n": 0,
+        "d": 0,
+        "rate": null
+      },
+      "statuses": {}
+    },
+    "libreoffice": {
+      "agreed_with_excel": {
+        "n": 0,
+        "d": 0,
+        "rate": null
+      },
+      "statuses": {}
+    },
+    "formulas": {
+      "agreed_with_excel": {
+        "n": 0,
+        "d": 0,
+        "rate": null
+      },
+      "statuses": {}
+    }
+  }
+}

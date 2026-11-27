@@ -1,0 +1,3496 @@
+{
+  "version": "HyperFormula 3.5.0",
+  "seconds": 34.67526590000489,
+  "rows": [
+    {
+      "id": "control:product",
+      "target": "Z100",
+      "formula": "=B2*C2",
+      "expected": 6,
+      "group": "control",
+      "result": {
+        "status": "ok",
+        "value": 6,
+        "error_type": null,
+        "elapsed_ms": 199.005,
+        "engine_ms": 1.477,
+        "table_loaded": true,
+        "detail": "",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      },
+      "matches_control": true
+    },
+    {
+      "id": "control:sum",
+      "target": "Z100",
+      "formula": "=SUM(B2:B4)",
+      "expected": 11,
+      "group": "control",
+      "result": {
+        "status": "ok",
+        "value": 11,
+        "error_type": null,
+        "elapsed_ms": 185.821,
+        "engine_ms": 1.83,
+        "table_loaded": true,
+        "detail": "",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      },
+      "matches_control": true
+    },
+    {
+      "id": "control:if",
+      "target": "Z100",
+      "formula": "=IF(C3=0,0,B3/C3)",
+      "expected": 0,
+      "group": "control",
+      "result": {
+        "status": "ok",
+        "value": 0,
+        "error_type": null,
+        "elapsed_ms": 179.332,
+        "engine_ms": 2.009,
+        "table_loaded": true,
+        "detail": "",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      },
+      "matches_control": true
+    },
+    {
+      "id": "control:iferror",
+      "target": "Z100",
+      "formula": "=IFERROR(B3/C3,\"\")",
+      "expected": "",
+      "group": "control",
+      "result": {
+        "status": "ok",
+        "value": "",
+        "error_type": null,
+        "elapsed_ms": 180.194,
+        "engine_ms": 1.334,
+        "table_loaded": true,
+        "detail": "",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      },
+      "matches_control": true
+    },
+    {
+      "id": "control:exact-lookup",
+      "target": "Z100",
+      "formula": "=VLOOKUP(\"Pear\",A2:C4,2,FALSE)",
+      "expected": 4,
+      "group": "control",
+      "result": {
+        "status": "ok",
+        "value": 4,
+        "error_type": null,
+        "elapsed_ms": 180.4,
+        "engine_ms": 1.868,
+        "table_loaded": true,
+        "detail": "",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      },
+      "matches_control": true
+    },
+    {
+      "id": "control:lookup-miss",
+      "target": "Z100",
+      "formula": "=VLOOKUP(\"Kiwi\",A2:C4,2,FALSE)",
+      "expected": {
+        "error": "#N/A"
+      },
+      "group": "control",
+      "result": {
+        "status": "excel_error",
+        "value": null,
+        "error_type": "#N/A",
+        "elapsed_ms": 181.959,
+        "engine_ms": 2.12,
+        "table_loaded": true,
+        "detail": "Value not found.",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      },
+      "matches_control": true
+    },
+    {
+      "id": "control:lookup-column",
+      "target": "Z100",
+      "formula": "=VLOOKUP(\"Pear\",A2:C4,5,FALSE)",
+      "expected": {
+        "error": "#REF!"
+      },
+      "group": "control",
+      "result": {
+        "status": "excel_error",
+        "value": null,
+        "error_type": "#REF!",
+        "elapsed_ms": 180.933,
+        "engine_ms": 1.963,
+        "table_loaded": true,
+        "detail": "Index too large.",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      },
+      "matches_control": true
+    },
+    {
+      "id": "control:name",
+      "target": "Z100",
+      "formula": "=SUMM(B2:B4)",
+      "expected": {
+        "error": "#NAME?"
+      },
+      "group": "control",
+      "result": {
+        "status": "excel_error",
+        "value": null,
+        "error_type": "#NAME?",
+        "elapsed_ms": 185.611,
+        "engine_ms": 1.399,
+        "table_loaded": true,
+        "detail": "Function name SUMM not recognized.",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      },
+      "matches_control": true
+    },
+    {
+      "id": "control:div0",
+      "target": "Z100",
+      "formula": "=B3/C3",
+      "expected": {
+        "error": "#DIV/0!"
+      },
+      "group": "control",
+      "result": {
+        "status": "excel_error",
+        "value": null,
+        "error_type": "#DIV/0!",
+        "elapsed_ms": 170.814,
+        "engine_ms": 1.03,
+        "table_loaded": true,
+        "detail": "",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      },
+      "matches_control": true
+    },
+    {
+      "id": "control:coercion",
+      "target": "Z100",
+      "formula": "=B2+\"abc\"",
+      "expected": {
+        "error": "#VALUE!"
+      },
+      "group": "control",
+      "result": {
+        "status": "excel_error",
+        "value": null,
+        "error_type": "#VALUE!",
+        "elapsed_ms": 170.842,
+        "engine_ms": 1.319,
+        "table_loaded": true,
+        "detail": "Value cannot be coerced to number.",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      },
+      "matches_control": true
+    },
+    {
+      "id": "control:numeric-text",
+      "target": "Z100",
+      "formula": "=VALUE(\"3\")+B2",
+      "expected": 5,
+      "group": "control",
+      "result": {
+        "status": "ok",
+        "value": 5,
+        "error_type": null,
+        "elapsed_ms": 171.43,
+        "engine_ms": 1.589,
+        "table_loaded": true,
+        "detail": "",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      },
+      "matches_control": true
+    },
+    {
+      "id": "control:sumif",
+      "target": "Z100",
+      "formula": "=SUMIF(A2:A4,\"Apple\",B2:B4)",
+      "expected": 7,
+      "group": "control",
+      "result": {
+        "status": "ok",
+        "value": 7,
+        "error_type": null,
+        "elapsed_ms": 174.008,
+        "engine_ms": 2.241,
+        "table_loaded": true,
+        "detail": "",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      },
+      "matches_control": true
+    },
+    {
+      "id": "control:sumproduct",
+      "target": "Z100",
+      "formula": "=SUMPRODUCT(B2:B4,C2:C4)",
+      "expected": 16,
+      "group": "control",
+      "result": {
+        "status": "ok",
+        "value": 16,
+        "error_type": null,
+        "elapsed_ms": 191.542,
+        "engine_ms": 1.636,
+        "table_loaded": true,
+        "detail": "",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      },
+      "matches_control": true
+    },
+    {
+      "id": "control:index-match",
+      "target": "Z100",
+      "formula": "=INDEX(B2:B4,MATCH(\"Pear\",A2:A4,0))",
+      "expected": 4,
+      "group": "control",
+      "result": {
+        "status": "ok",
+        "value": 4,
+        "error_type": null,
+        "elapsed_ms": 204.125,
+        "engine_ms": 1.893,
+        "table_loaded": true,
+        "detail": "",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      },
+      "matches_control": true
+    },
+    {
+      "id": "control:average",
+      "target": "Z100",
+      "formula": "=AVERAGE(C2:C4)",
+      "expected": 1.6666666666666667,
+      "group": "control",
+      "result": {
+        "status": "ok",
+        "value": 1.6666666667,
+        "error_type": null,
+        "elapsed_ms": 197.981,
+        "engine_ms": 1.408,
+        "table_loaded": true,
+        "detail": "",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      },
+      "matches_control": true
+    },
+    {
+      "id": "control:filter-reduce",
+      "target": "Z100",
+      "formula": "=SUM(FILTER(B2:B4,A2:A4=\"Apple\"))",
+      "expected": 7,
+      "group": "control",
+      "result": {
+        "status": "ok",
+        "value": 7,
+        "error_type": null,
+        "elapsed_ms": 215.929,
+        "engine_ms": 2.077,
+        "table_loaded": true,
+        "detail": "",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      },
+      "matches_control": true
+    },
+    {
+      "id": "control:filter-spill",
+      "target": "Z100",
+      "formula": "=FILTER(B2:B4,A2:A4=\"Apple\")",
+      "expected": [
+        [
+          2
+        ],
+        [
+          5
+        ]
+      ],
+      "group": "control",
+      "result": {
+        "status": "ok",
+        "value": [
+          [
+            2
+          ],
+          [
+            5
+          ]
+        ],
+        "error_type": null,
+        "elapsed_ms": 192.616,
+        "engine_ms": 2.575,
+        "table_loaded": true,
+        "detail": "",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      },
+      "matches_control": true
+    },
+    {
+      "id": "control:unique",
+      "target": "Z100",
+      "formula": "=UNIQUE(A2:A4)",
+      "expected": [
+        [
+          "Apple"
+        ],
+        [
+          "Pear"
+        ]
+      ],
+      "group": "control",
+      "result": {
+        "status": "ok",
+        "value": [
+          [
+            "Apple"
+          ],
+          [
+            "Pear"
+          ]
+        ],
+        "error_type": null,
+        "elapsed_ms": 189.65,
+        "engine_ms": 2.195,
+        "table_loaded": true,
+        "detail": "",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      },
+      "matches_control": true
+    },
+    {
+      "id": "control:choosecols",
+      "target": "Z100",
+      "formula": "=CHOOSECOLS(B2:C4,2)",
+      "expected": [
+        [
+          3
+        ],
+        [
+          0
+        ],
+        [
+          2
+        ]
+      ],
+      "group": "control",
+      "result": {
+        "status": "unsupported",
+        "value": null,
+        "error_type": null,
+        "elapsed_ms": 197.475,
+        "engine_ms": null,
+        "table_loaded": true,
+        "detail": "Function outside the shared Excel worksheet / engine dialect",
+        "unsupported": [
+          "CHOOSECOLS"
+        ],
+        "engine": "HyperFormula 3.5.0"
+      },
+      "matches_control": false
+    },
+    {
+      "id": "control:let",
+      "target": "Z100",
+      "formula": "=LET(q,B2*C2,q+1)",
+      "expected": 7,
+      "group": "control",
+      "result": {
+        "status": "unsupported",
+        "value": null,
+        "error_type": null,
+        "elapsed_ms": 185.025,
+        "engine_ms": null,
+        "table_loaded": true,
+        "detail": "Function outside the shared Excel worksheet / engine dialect",
+        "unsupported": [
+          "LET"
+        ],
+        "engine": "HyperFormula 3.5.0"
+      },
+      "matches_control": false
+    },
+    {
+      "id": "control:hstack",
+      "target": "Z100",
+      "formula": "=HSTACK(B2,C2)",
+      "expected": [
+        [
+          2,
+          3
+        ]
+      ],
+      "group": "control",
+      "result": {
+        "status": "ok",
+        "value": [
+          [
+            2,
+            3
+          ]
+        ],
+        "error_type": null,
+        "elapsed_ms": 188.692,
+        "engine_ms": 1.714,
+        "table_loaded": true,
+        "detail": "",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      },
+      "matches_control": true
+    },
+    {
+      "id": "control:take",
+      "target": "Z100",
+      "formula": "=TAKE(B2:B4,2)",
+      "expected": [
+        [
+          2
+        ],
+        [
+          4
+        ]
+      ],
+      "group": "control",
+      "result": {
+        "status": "unsupported",
+        "value": null,
+        "error_type": null,
+        "elapsed_ms": 192.686,
+        "engine_ms": null,
+        "table_loaded": true,
+        "detail": "Function outside the shared Excel worksheet / engine dialect",
+        "unsupported": [
+          "TAKE"
+        ],
+        "engine": "HyperFormula 3.5.0"
+      },
+      "matches_control": false
+    },
+    {
+      "id": "control:xlookup",
+      "target": "Z100",
+      "formula": "=XLOOKUP(\"Pear\",A2:A4,B2:B4)",
+      "expected": 4,
+      "group": "control",
+      "result": {
+        "status": "ok",
+        "value": 4,
+        "error_type": null,
+        "elapsed_ms": 197.545,
+        "engine_ms": 2.187,
+        "table_loaded": true,
+        "detail": "",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      },
+      "matches_control": true
+    },
+    {
+      "id": "control:logic",
+      "target": "Z100",
+      "formula": "=ISNUMBER(B2)",
+      "expected": true,
+      "group": "control",
+      "result": {
+        "status": "ok",
+        "value": true,
+        "error_type": null,
+        "elapsed_ms": 195.287,
+        "engine_ms": 0.916,
+        "table_loaded": true,
+        "detail": "",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      },
+      "matches_control": true
+    },
+    {
+      "id": "control:literal-error",
+      "target": "Z100",
+      "formula": "=\"#N/A\"",
+      "expected": "#N/A",
+      "group": "control",
+      "result": {
+        "status": "ok",
+        "value": "#N/A",
+        "error_type": null,
+        "elapsed_ms": 197.158,
+        "engine_ms": 0.393,
+        "table_loaded": true,
+        "detail": "",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      },
+      "matches_control": true
+    },
+    {
+      "id": "control:empty-reference",
+      "target": "Z100",
+      "formula": "=H1",
+      "expected": 0,
+      "group": "control",
+      "result": {
+        "status": "ok",
+        "value": 0,
+        "error_type": null,
+        "elapsed_ms": 211.679,
+        "engine_ms": 0.674,
+        "table_loaded": true,
+        "detail": "",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      },
+      "matches_control": true
+    },
+    {
+      "id": "control:date",
+      "target": "Z100",
+      "formula": "=DATE(2024,1,1)",
+      "expected": 45292,
+      "group": "control",
+      "result": {
+        "status": "ok",
+        "value": 45292,
+        "error_type": null,
+        "elapsed_ms": 187.832,
+        "engine_ms": 0.974,
+        "table_loaded": true,
+        "detail": "",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      },
+      "matches_control": true
+    },
+    {
+      "id": "control:custom",
+      "target": "Z100",
+      "formula": "=SUMX(B2:B4)",
+      "expected": {
+        "error": "#NAME?"
+      },
+      "group": "control",
+      "result": {
+        "status": "unsupported",
+        "value": null,
+        "error_type": null,
+        "elapsed_ms": 196.939,
+        "engine_ms": null,
+        "table_loaded": true,
+        "detail": "Function outside the shared Excel worksheet / engine dialect",
+        "unsupported": [
+          "SUMX"
+        ],
+        "engine": "HyperFormula 3.5.0"
+      },
+      "matches_control": false
+    },
+    {
+      "id": "control:empty-filter",
+      "target": "Z100",
+      "formula": "=FILTER(B2:B4,A2:A4=\"Kiwi\")",
+      "expected": {
+        "error": "#CALC!"
+      },
+      "group": "control",
+      "result": {
+        "status": "unsupported",
+        "value": null,
+        "error_type": "#N/A",
+        "elapsed_ms": 193.782,
+        "engine_ms": 2.236,
+        "table_loaded": true,
+        "detail": "Empty FILTER: Excel emits #CALC!, engine emits #N/A",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      },
+      "matches_control": false
+    },
+    {
+      "id": "forep:547:bad",
+      "target": "Z100",
+      "formula": "=D7/B7",
+      "group": "forep_bad",
+      "result": {
+        "status": "ok",
+        "value": 0,
+        "error_type": null,
+        "elapsed_ms": 193.437,
+        "engine_ms": 0.261,
+        "table_loaded": true,
+        "detail": "",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      }
+    },
+    {
+      "id": "forep:547:gold",
+      "target": "Z100",
+      "formula": "=IF(B7<>0, D7/B7, \"\")",
+      "group": "forep_gold",
+      "result": {
+        "status": "ok",
+        "value": 0,
+        "error_type": null,
+        "elapsed_ms": 196.629,
+        "engine_ms": 0.648,
+        "table_loaded": true,
+        "detail": "",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      }
+    },
+    {
+      "id": "forep:563:bad",
+      "target": "Z100",
+      "formula": "=VLOOKUP(1003, A2:D3, 2, FALSE)",
+      "group": "forep_bad",
+      "result": {
+        "status": "excel_error",
+        "value": null,
+        "error_type": "#N/A",
+        "elapsed_ms": 192.038,
+        "engine_ms": 2.576,
+        "table_loaded": true,
+        "detail": "Value not found.",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      }
+    },
+    {
+      "id": "forep:563:gold",
+      "target": "Z100",
+      "formula": "=IFNA(VLOOKUP(1003, A2:D3, 2, FALSE),\"Not Found\")",
+      "group": "forep_gold",
+      "result": {
+        "status": "ok",
+        "value": "Not Found",
+        "error_type": null,
+        "elapsed_ms": 190.249,
+        "engine_ms": 2.412,
+        "table_loaded": true,
+        "detail": "",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      }
+    },
+    {
+      "id": "forep:209:bad",
+      "target": "Z100",
+      "formula": "=SUMM(B2:D2)",
+      "group": "forep_bad",
+      "result": {
+        "status": "excel_error",
+        "value": null,
+        "error_type": "#NAME?",
+        "elapsed_ms": 189.541,
+        "engine_ms": 1.889,
+        "table_loaded": true,
+        "detail": "Function name SUMM not recognized.",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      }
+    },
+    {
+      "id": "forep:209:gold",
+      "target": "Z100",
+      "formula": "=SUM(B2:D2)",
+      "group": "forep_gold",
+      "result": {
+        "status": "ok",
+        "value": 1800,
+        "error_type": null,
+        "elapsed_ms": 188.766,
+        "engine_ms": 1.451,
+        "table_loaded": true,
+        "detail": "",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      }
+    },
+    {
+      "id": "forep:247:bad",
+      "target": "Z100",
+      "formula": "=SUM(B2, C2, #REF!)",
+      "group": "forep_bad",
+      "result": {
+        "status": "excel_error",
+        "value": null,
+        "error_type": "#REF!",
+        "elapsed_ms": 194.597,
+        "engine_ms": 1.194,
+        "table_loaded": true,
+        "detail": "",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      }
+    },
+    {
+      "id": "forep:247:gold",
+      "target": "Z100",
+      "formula": "=SUM(B2, C2)",
+      "group": "forep_gold",
+      "result": {
+        "status": "ok",
+        "value": 31.2,
+        "error_type": null,
+        "elapsed_ms": 199.536,
+        "engine_ms": 1.045,
+        "table_loaded": true,
+        "detail": "",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      }
+    },
+    {
+      "id": "forep:352:bad",
+      "target": "Z100",
+      "formula": "=SUM(B2*C2, B3*C3)",
+      "group": "forep_bad",
+      "result": {
+        "status": "excel_error",
+        "value": null,
+        "error_type": "#VALUE!",
+        "elapsed_ms": 197.961,
+        "engine_ms": 1.447,
+        "table_loaded": true,
+        "detail": "Value cannot be coerced to number.",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      }
+    },
+    {
+      "id": "forep:352:gold",
+      "target": "Z100",
+      "formula": "=SUM(B2*C2, IFERROR(VALUE(B3)*C3, 0))",
+      "group": "forep_gold",
+      "result": {
+        "status": "ok",
+        "value": 15,
+        "error_type": null,
+        "elapsed_ms": 193.725,
+        "engine_ms": 2.149,
+        "table_loaded": true,
+        "detail": "",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      }
+    },
+    {
+      "id": "forep:123:bad",
+      "target": "Z100",
+      "formula": "=C4/B4",
+      "group": "forep_bad",
+      "result": {
+        "status": "excel_error",
+        "value": null,
+        "error_type": "#DIV/0!",
+        "elapsed_ms": 192.59,
+        "engine_ms": 1.042,
+        "table_loaded": true,
+        "detail": "",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      }
+    },
+    {
+      "id": "forep:123:gold",
+      "target": "Z100",
+      "formula": "=IF(B4=0, \"\", C4/B4)",
+      "group": "forep_gold",
+      "result": {
+        "status": "ok",
+        "value": "",
+        "error_type": null,
+        "elapsed_ms": 198.151,
+        "engine_ms": 1.449,
+        "table_loaded": true,
+        "detail": "",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      }
+    },
+    {
+      "id": "forep:293:bad",
+      "target": "Z100",
+      "formula": "=VLOOKUP(\"Product D\", A2:C4, 2, FALSE)",
+      "group": "forep_bad",
+      "result": {
+        "status": "excel_error",
+        "value": null,
+        "error_type": "#N/A",
+        "elapsed_ms": 196.235,
+        "engine_ms": 2.193,
+        "table_loaded": true,
+        "detail": "Value not found.",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      }
+    },
+    {
+      "id": "forep:293:gold",
+      "target": "Z100",
+      "formula": "=IFERROR(VLOOKUP(\"Product D\", A2:C4, 2, FALSE), \"\")",
+      "group": "forep_gold",
+      "result": {
+        "status": "ok",
+        "value": "",
+        "error_type": null,
+        "elapsed_ms": 189.008,
+        "engine_ms": 2.008,
+        "table_loaded": true,
+        "detail": "",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      }
+    },
+    {
+      "id": "forep:577:bad",
+      "target": "Z100",
+      "formula": "=SUMIF(B2:B4, \">=90\", B2:B4) + UNKOWN_FUNC(A2:A4)",
+      "group": "forep_bad",
+      "result": {
+        "status": "excel_error",
+        "value": null,
+        "error_type": "#NAME?",
+        "elapsed_ms": 189.854,
+        "engine_ms": 3.188,
+        "table_loaded": true,
+        "detail": "Function name UNKOWN_FUNC not recognized.",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      }
+    },
+    {
+      "id": "forep:577:gold",
+      "target": "Z100",
+      "formula": "=SUMIF(B2:B4, \">=90\", B2:B4) + COUNTIF(A2:A4, \"*\")",
+      "group": "forep_gold",
+      "result": {
+        "status": "ok",
+        "value": 188,
+        "error_type": null,
+        "elapsed_ms": 193.478,
+        "engine_ms": 4.066,
+        "table_loaded": true,
+        "detail": "",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      }
+    },
+    {
+      "id": "forep:452:bad",
+      "target": "Z100",
+      "formula": "=B2-#REF!+C2",
+      "group": "forep_bad",
+      "result": {
+        "status": "excel_error",
+        "value": null,
+        "error_type": "#REF!",
+        "elapsed_ms": 193.8,
+        "engine_ms": 1.318,
+        "table_loaded": true,
+        "detail": "",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      }
+    },
+    {
+      "id": "forep:452:gold",
+      "target": "Z100",
+      "formula": "=B2-D2+C2",
+      "group": "forep_gold",
+      "result": {
+        "status": "ok",
+        "value": 1100,
+        "error_type": null,
+        "elapsed_ms": 191.933,
+        "engine_ms": 1.181,
+        "table_loaded": true,
+        "detail": "",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      }
+    },
+    {
+      "id": "forep:71:bad",
+      "target": "Z100",
+      "formula": "=A1+B1+C1+D1",
+      "group": "forep_bad",
+      "result": {
+        "status": "excel_error",
+        "value": null,
+        "error_type": "#VALUE!",
+        "elapsed_ms": 189.242,
+        "engine_ms": 1.234,
+        "table_loaded": true,
+        "detail": "Value cannot be coerced to number.",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      }
+    },
+    {
+      "id": "forep:71:gold",
+      "target": "Z100",
+      "formula": "=A1+B1+D1",
+      "group": "forep_gold",
+      "result": {
+        "status": "ok",
+        "value": 70,
+        "error_type": null,
+        "elapsed_ms": 189.671,
+        "engine_ms": 1.142,
+        "table_loaded": true,
+        "detail": "",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      }
+    },
+    {
+      "id": "forep:464:bad",
+      "target": "Z100",
+      "formula": "=A2/C2",
+      "group": "forep_bad",
+      "result": {
+        "status": "excel_error",
+        "value": null,
+        "error_type": "#DIV/0!",
+        "elapsed_ms": 187.677,
+        "engine_ms": 1.112,
+        "table_loaded": true,
+        "detail": "",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      }
+    },
+    {
+      "id": "forep:464:gold",
+      "target": "Z100",
+      "formula": "=IF(C2=0, \"\", A2/C2)",
+      "group": "forep_gold",
+      "result": {
+        "status": "ok",
+        "value": "",
+        "error_type": null,
+        "elapsed_ms": 192.496,
+        "engine_ms": 1.479,
+        "table_loaded": true,
+        "detail": "",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      }
+    },
+    {
+      "id": "forep:77:bad",
+      "target": "Z100",
+      "formula": "=VLOOKUP(104, A2:C4, 2, FALSE)",
+      "group": "forep_bad",
+      "result": {
+        "status": "excel_error",
+        "value": null,
+        "error_type": "#N/A",
+        "elapsed_ms": 201.036,
+        "engine_ms": 2.038,
+        "table_loaded": true,
+        "detail": "Value not found.",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      }
+    },
+    {
+      "id": "forep:77:gold",
+      "target": "Z100",
+      "formula": "=VLOOKUP(102, A2:C4, 2, FALSE)",
+      "group": "forep_gold",
+      "result": {
+        "status": "ok",
+        "value": "Tablet",
+        "error_type": null,
+        "elapsed_ms": 191.238,
+        "engine_ms": 1.955,
+        "table_loaded": true,
+        "detail": "",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      }
+    },
+    {
+      "id": "forep:305:bad",
+      "target": "Z100",
+      "formula": "=SUMM(B2, B3)",
+      "group": "forep_bad",
+      "result": {
+        "status": "excel_error",
+        "value": null,
+        "error_type": "#NAME?",
+        "elapsed_ms": 192.13,
+        "engine_ms": 1.064,
+        "table_loaded": true,
+        "detail": "Function name SUMM not recognized.",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      }
+    },
+    {
+      "id": "forep:305:gold",
+      "target": "Z100",
+      "formula": "=SUM(B2, B3)",
+      "group": "forep_gold",
+      "result": {
+        "status": "ok",
+        "value": 3.5,
+        "error_type": null,
+        "elapsed_ms": 201.405,
+        "engine_ms": 1.111,
+        "table_loaded": true,
+        "detail": "",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      }
+    },
+    {
+      "id": "forep:372:bad",
+      "target": "Z100",
+      "formula": "=VLOOKUP(\"John\",A2:E4,6,FALSE)",
+      "group": "forep_bad",
+      "result": {
+        "status": "excel_error",
+        "value": null,
+        "error_type": "#REF!",
+        "elapsed_ms": 199.584,
+        "engine_ms": 1.934,
+        "table_loaded": true,
+        "detail": "Index too large.",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      }
+    },
+    {
+      "id": "forep:372:gold",
+      "target": "Z100",
+      "formula": "=VLOOKUP(\"John\",A2:E4,5,FALSE)",
+      "group": "forep_gold",
+      "result": {
+        "status": "ok",
+        "value": 5000,
+        "error_type": null,
+        "elapsed_ms": 200.125,
+        "engine_ms": 2.209,
+        "table_loaded": true,
+        "detail": "",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      }
+    },
+    {
+      "id": "forep:4:bad",
+      "target": "Z100",
+      "formula": "=SUM(B2*C2, B3*C3, B4*C4, \"text\")",
+      "group": "forep_bad",
+      "result": {
+        "status": "excel_error",
+        "value": null,
+        "error_type": "#VALUE!",
+        "elapsed_ms": 199.208,
+        "engine_ms": 1.916,
+        "table_loaded": true,
+        "detail": "Value cannot be coerced to number.",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      }
+    },
+    {
+      "id": "forep:4:gold",
+      "target": "Z100",
+      "formula": "=SUM(B2*C2, B3*C3, B4*C4)",
+      "group": "forep_gold",
+      "result": {
+        "status": "ok",
+        "value": 179,
+        "error_type": null,
+        "elapsed_ms": 198.631,
+        "engine_ms": 1.72,
+        "table_loaded": true,
+        "detail": "",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      }
+    },
+    {
+      "id": "forep:43:bad",
+      "target": "Z100",
+      "formula": "=B2*C2/B2",
+      "group": "forep_bad",
+      "result": {
+        "status": "excel_error",
+        "value": null,
+        "error_type": "#DIV/0!",
+        "elapsed_ms": 197.015,
+        "engine_ms": 1.181,
+        "table_loaded": true,
+        "detail": "",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      }
+    },
+    {
+      "id": "forep:43:gold",
+      "target": "Z100",
+      "formula": "=IF(B2=0,0,B2*C2/B2)",
+      "group": "forep_gold",
+      "result": {
+        "status": "ok",
+        "value": 0,
+        "error_type": null,
+        "elapsed_ms": 205.625,
+        "engine_ms": 1.463,
+        "table_loaded": true,
+        "detail": "",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      }
+    },
+    {
+      "id": "forep:295:bad",
+      "target": "Z100",
+      "formula": "=VLOOKUP(\"Oranges\", A2:C3, 2, FALSE)",
+      "group": "forep_bad",
+      "result": {
+        "status": "excel_error",
+        "value": null,
+        "error_type": "#N/A",
+        "elapsed_ms": 214.224,
+        "engine_ms": 2.578,
+        "table_loaded": true,
+        "detail": "Value not found.",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      }
+    },
+    {
+      "id": "forep:295:gold",
+      "target": "Z100",
+      "formula": "=IFERROR(VLOOKUP(\"Oranges\", A2:C3, 2, FALSE), \"\")",
+      "group": "forep_gold",
+      "result": {
+        "status": "ok",
+        "value": "",
+        "error_type": null,
+        "elapsed_ms": 193.835,
+        "engine_ms": 2.009,
+        "table_loaded": true,
+        "detail": "",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      }
+    },
+    {
+      "id": "forep:299:bad",
+      "target": "Z100",
+      "formula": "=SMM(B2:B4)",
+      "group": "forep_bad",
+      "result": {
+        "status": "excel_error",
+        "value": null,
+        "error_type": "#NAME?",
+        "elapsed_ms": 174.963,
+        "engine_ms": 0.446,
+        "table_loaded": true,
+        "detail": "Function name SMM not recognized.",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      }
+    },
+    {
+      "id": "forep:299:gold",
+      "target": "Z100",
+      "formula": "=SUM(B2:B4)",
+      "group": "forep_gold",
+      "result": {
+        "status": "ok",
+        "value": 1,
+        "error_type": null,
+        "elapsed_ms": 198.208,
+        "engine_ms": 0.322,
+        "table_loaded": true,
+        "detail": "",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      }
+    },
+    {
+      "id": "forep:24:bad",
+      "target": "Z100",
+      "formula": "=VLOOKUP(\"John Doe\", A1:D5, 5, FALSE)",
+      "group": "forep_bad",
+      "result": {
+        "status": "excel_error",
+        "value": null,
+        "error_type": "#REF!",
+        "elapsed_ms": 183.435,
+        "engine_ms": 1.979,
+        "table_loaded": true,
+        "detail": "Index too large.",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      }
+    },
+    {
+      "id": "forep:24:gold",
+      "target": "Z100",
+      "formula": "=VLOOKUP(\"John Doe\", A1:D5, 4, FALSE)",
+      "group": "forep_gold",
+      "result": {
+        "status": "ok",
+        "value": "Sales",
+        "error_type": null,
+        "elapsed_ms": 208.72,
+        "engine_ms": 2.006,
+        "table_loaded": true,
+        "detail": "",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      }
+    },
+    {
+      "id": "forep:492:bad",
+      "target": "Z100",
+      "formula": "=Sheet1!C1 + Sheet1!B1",
+      "group": "forep_bad",
+      "result": {
+        "status": "excel_error",
+        "value": null,
+        "error_type": "#VALUE!",
+        "elapsed_ms": 180.554,
+        "engine_ms": 1.176,
+        "table_loaded": true,
+        "detail": "Value cannot be coerced to number.",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      }
+    },
+    {
+      "id": "forep:492:gold",
+      "target": "Z100",
+      "formula": "=Sheet1!C1 + VALUE(Sheet1!B1)",
+      "group": "forep_gold",
+      "result": {
+        "status": "excel_error",
+        "value": null,
+        "error_type": "#VALUE!",
+        "elapsed_ms": 190.086,
+        "engine_ms": 1.576,
+        "table_loaded": true,
+        "detail": "Value cannot be coerced to number.",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      }
+    },
+    {
+      "id": "forep:54:bad",
+      "target": "Z100",
+      "formula": "=SUM(A1:A3)/A2",
+      "group": "forep_bad",
+      "result": {
+        "status": "excel_error",
+        "value": null,
+        "error_type": "#DIV/0!",
+        "elapsed_ms": 188.686,
+        "engine_ms": 1.82,
+        "table_loaded": true,
+        "detail": "",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      }
+    },
+    {
+      "id": "forep:54:gold",
+      "target": "Z100",
+      "formula": "=IF(A2=0, 0, SUM(A1:A3)/A2)",
+      "group": "forep_gold",
+      "result": {
+        "status": "ok",
+        "value": 0,
+        "error_type": null,
+        "elapsed_ms": 192.702,
+        "engine_ms": 2.38,
+        "table_loaded": true,
+        "detail": "",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      }
+    },
+    {
+      "id": "forep:190:bad",
+      "target": "Z100",
+      "formula": "=VLOOKUP(\"Desktop\", A2:C4, 2, FALSE)",
+      "group": "forep_bad",
+      "result": {
+        "status": "excel_error",
+        "value": null,
+        "error_type": "#N/A",
+        "elapsed_ms": 190.287,
+        "engine_ms": 2.266,
+        "table_loaded": true,
+        "detail": "Value not found.",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      }
+    },
+    {
+      "id": "forep:190:gold",
+      "target": "Z100",
+      "formula": "=VLOOKUP(\"Laptop\", A2:C4, 2, FALSE)",
+      "group": "forep_gold",
+      "result": {
+        "status": "ok",
+        "value": 1000,
+        "error_type": null,
+        "elapsed_ms": 198.979,
+        "engine_ms": 1.984,
+        "table_loaded": true,
+        "detail": "",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      }
+    },
+    {
+      "id": "forep:150:bad",
+      "target": "Z100",
+      "formula": "=SUMM(B2*C2, B3*C3)",
+      "group": "forep_bad",
+      "result": {
+        "status": "excel_error",
+        "value": null,
+        "error_type": "#NAME?",
+        "elapsed_ms": 196.461,
+        "engine_ms": 1.119,
+        "table_loaded": true,
+        "detail": "Function name SUMM not recognized.",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      }
+    },
+    {
+      "id": "forep:150:gold",
+      "target": "Z100",
+      "formula": "=SUM(B2*C2, B3*C3)",
+      "group": "forep_gold",
+      "result": {
+        "status": "ok",
+        "value": 9.5,
+        "error_type": null,
+        "elapsed_ms": 176.676,
+        "engine_ms": 1.341,
+        "table_loaded": true,
+        "detail": "",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      }
+    },
+    {
+      "id": "forep:90:bad",
+      "target": "Z100",
+      "formula": "=VLOOKUP(3,A2:C4,4,FALSE)",
+      "group": "forep_bad",
+      "result": {
+        "status": "excel_error",
+        "value": null,
+        "error_type": "#REF!",
+        "elapsed_ms": 190.319,
+        "engine_ms": 2.231,
+        "table_loaded": true,
+        "detail": "Index too large.",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      }
+    },
+    {
+      "id": "forep:90:gold",
+      "target": "Z100",
+      "formula": "=VLOOKUP(3,A2:C4,3,FALSE)",
+      "group": "forep_gold",
+      "result": {
+        "status": "ok",
+        "value": 30,
+        "error_type": null,
+        "elapsed_ms": 173.216,
+        "engine_ms": 2.25,
+        "table_loaded": true,
+        "detail": "",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      }
+    },
+    {
+      "id": "forep:179:bad",
+      "target": "Z100",
+      "formula": "=B2*C2",
+      "group": "forep_bad",
+      "result": {
+        "status": "excel_error",
+        "value": null,
+        "error_type": "#VALUE!",
+        "elapsed_ms": 192.294,
+        "engine_ms": 1.467,
+        "table_loaded": true,
+        "detail": "Value cannot be coerced to number.",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      }
+    },
+    {
+      "id": "forep:179:gold",
+      "target": "Z100",
+      "formula": "=B2*VALUE(C2)",
+      "group": "forep_gold",
+      "result": {
+        "status": "excel_error",
+        "value": null,
+        "error_type": "#VALUE!",
+        "elapsed_ms": 191.733,
+        "engine_ms": 1.469,
+        "table_loaded": true,
+        "detail": "Value cannot be coerced to number.",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      }
+    },
+    {
+      "id": "forep:615:bad",
+      "target": "Z100",
+      "formula": "=C2/D3",
+      "group": "forep_bad",
+      "result": {
+        "status": "excel_error",
+        "value": null,
+        "error_type": "#DIV/0!",
+        "elapsed_ms": 187.93,
+        "engine_ms": 1.11,
+        "table_loaded": true,
+        "detail": "",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      }
+    },
+    {
+      "id": "forep:615:gold",
+      "target": "Z100",
+      "formula": "=IF(D3=0, \"\", C2/D3)",
+      "group": "forep_gold",
+      "result": {
+        "status": "ok",
+        "value": "",
+        "error_type": null,
+        "elapsed_ms": 216.722,
+        "engine_ms": 2.092,
+        "table_loaded": true,
+        "detail": "",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      }
+    },
+    {
+      "id": "forep:364:bad",
+      "target": "Z100",
+      "formula": "=VLOOKUP(\"Grapes\", A2:C4, 2, FALSE)",
+      "group": "forep_bad",
+      "result": {
+        "status": "excel_error",
+        "value": null,
+        "error_type": "#N/A",
+        "elapsed_ms": 181.181,
+        "engine_ms": 2.413,
+        "table_loaded": true,
+        "detail": "Value not found.",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      }
+    },
+    {
+      "id": "forep:364:gold",
+      "target": "Z100",
+      "formula": "=VLOOKUP(\"Apple\", A2:C4, 2, FALSE)",
+      "group": "forep_gold",
+      "result": {
+        "status": "ok",
+        "value": 1.2,
+        "error_type": null,
+        "elapsed_ms": 173.603,
+        "engine_ms": 1.955,
+        "table_loaded": true,
+        "detail": "",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      }
+    },
+    {
+      "id": "forep:310:bad",
+      "target": "Z100",
+      "formula": "=SUMIF(A2:A4, \"Banana\", Prce(A2:A4))",
+      "group": "forep_bad",
+      "result": {
+        "status": "excel_error",
+        "value": null,
+        "error_type": "#NAME?",
+        "elapsed_ms": 176.598,
+        "engine_ms": 2.134,
+        "table_loaded": true,
+        "detail": "Function name PRCE not recognized.",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      }
+    },
+    {
+      "id": "forep:310:gold",
+      "target": "Z100",
+      "formula": "=SUMIF(A2:A4, \"Banana\", Price(A2:A4))",
+      "group": "forep_gold",
+      "result": {
+        "status": "unsupported",
+        "value": null,
+        "error_type": null,
+        "elapsed_ms": 189.643,
+        "engine_ms": null,
+        "table_loaded": true,
+        "detail": "Function outside the shared Excel worksheet / engine dialect",
+        "unsupported": [
+          "PRICE"
+        ],
+        "engine": "HyperFormula 3.5.0"
+      }
+    },
+    {
+      "id": "forep:246:bad",
+      "target": "Z100",
+      "formula": "=Sheet1!B2+Sheet1!C2+Sheet1!#REF!",
+      "group": "forep_bad",
+      "result": {
+        "status": "parse_error",
+        "value": null,
+        "error_type": "#ERROR!",
+        "elapsed_ms": 172.545,
+        "engine_ms": 0.516,
+        "table_loaded": true,
+        "detail": "Parsing error. unexpected character: ->!<- at offset: 27, skipped 1 characters.",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      }
+    },
+    {
+      "id": "forep:246:gold",
+      "target": "Z100",
+      "formula": "=Sheet1!B2+Sheet1!C2+Sheet1!D2",
+      "group": "forep_gold",
+      "result": {
+        "status": "ok",
+        "value": 11,
+        "error_type": null,
+        "elapsed_ms": 171.491,
+        "engine_ms": 1.358,
+        "table_loaded": true,
+        "detail": "",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      }
+    },
+    {
+      "id": "forep:283:bad",
+      "target": "Z100",
+      "formula": "=SUM(B2*D5)",
+      "group": "forep_bad",
+      "result": {
+        "status": "excel_error",
+        "value": null,
+        "error_type": "#VALUE!",
+        "elapsed_ms": 174.749,
+        "engine_ms": 1.352,
+        "table_loaded": true,
+        "detail": "Value cannot be coerced to number.",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      }
+    },
+    {
+      "id": "forep:283:gold",
+      "target": "Z100",
+      "formula": "=SUM(B2*C2)",
+      "group": "forep_gold",
+      "result": {
+        "status": "ok",
+        "value": 1500,
+        "error_type": null,
+        "elapsed_ms": 174.774,
+        "engine_ms": 1.236,
+        "table_loaded": true,
+        "detail": "",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      }
+    },
+    {
+      "id": "forep:540:bad",
+      "target": "Z100",
+      "formula": "=B4/C4",
+      "group": "forep_bad",
+      "result": {
+        "status": "excel_error",
+        "value": null,
+        "error_type": "#DIV/0!",
+        "elapsed_ms": 174.387,
+        "engine_ms": 0.568,
+        "table_loaded": true,
+        "detail": "",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      }
+    },
+    {
+      "id": "forep:540:gold",
+      "target": "Z100",
+      "formula": "=IF(C4=0, \"\", B4/C4)",
+      "group": "forep_gold",
+      "result": {
+        "status": "ok",
+        "value": "",
+        "error_type": null,
+        "elapsed_ms": 175.333,
+        "engine_ms": 0.772,
+        "table_loaded": true,
+        "detail": "",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      }
+    },
+    {
+      "id": "forep:17:bad",
+      "target": "Z100",
+      "formula": "=INDEX(B2:B4, MATCH(\"D\", A2:A4, 0))",
+      "group": "forep_bad",
+      "result": {
+        "status": "excel_error",
+        "value": null,
+        "error_type": "#N/A",
+        "elapsed_ms": 174.728,
+        "engine_ms": 2.423,
+        "table_loaded": true,
+        "detail": "Value not found.",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      }
+    },
+    {
+      "id": "forep:17:gold",
+      "target": "Z100",
+      "formula": "=INDEX(B2:B4, MATCH(\"C\", A2:A4, 0))",
+      "group": "forep_gold",
+      "result": {
+        "status": "ok",
+        "value": 25,
+        "error_type": null,
+        "elapsed_ms": 172.765,
+        "engine_ms": 2.07,
+        "table_loaded": true,
+        "detail": "",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      }
+    },
+    {
+      "id": "forep:146:bad",
+      "target": "Z100",
+      "formula": "=SUMM(B2*C2, B3*C3, B4*C4)",
+      "group": "forep_bad",
+      "result": {
+        "status": "excel_error",
+        "value": null,
+        "error_type": "#NAME?",
+        "elapsed_ms": 171.068,
+        "engine_ms": 1.452,
+        "table_loaded": true,
+        "detail": "Function name SUMM not recognized.",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      }
+    },
+    {
+      "id": "forep:146:gold",
+      "target": "Z100",
+      "formula": "=SUM(B2*C2, B3*C3, B4*C4)",
+      "group": "forep_gold",
+      "result": {
+        "status": "ok",
+        "value": 34,
+        "error_type": null,
+        "elapsed_ms": 173.911,
+        "engine_ms": 1.409,
+        "table_loaded": true,
+        "detail": "",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      }
+    },
+    {
+      "id": "forep:370:bad",
+      "target": "Z100",
+      "formula": "=VLOOKUP(\"Charlie\", Sheet1!A:A, 2, FALSE)",
+      "group": "forep_bad",
+      "result": {
+        "status": "excel_error",
+        "value": null,
+        "error_type": "#REF!",
+        "elapsed_ms": 175.467,
+        "engine_ms": 2.09,
+        "table_loaded": true,
+        "detail": "Index too large.",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      }
+    },
+    {
+      "id": "forep:370:gold",
+      "target": "Z100",
+      "formula": "=VLOOKUP(\"Charlie\", Sheet1!A:B, 2, FALSE)",
+      "group": "forep_gold",
+      "result": {
+        "status": "ok",
+        "value": 35,
+        "error_type": null,
+        "elapsed_ms": 173.654,
+        "engine_ms": 2.192,
+        "table_loaded": true,
+        "detail": "",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      }
+    },
+    {
+      "id": "forep:126:bad",
+      "target": "Z100",
+      "formula": "=B2+B3",
+      "group": "forep_bad",
+      "result": {
+        "status": "excel_error",
+        "value": null,
+        "error_type": "#VALUE!",
+        "elapsed_ms": 175.355,
+        "engine_ms": 1.108,
+        "table_loaded": true,
+        "detail": "Value cannot be coerced to number.",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      }
+    },
+    {
+      "id": "forep:126:gold",
+      "target": "Z100",
+      "formula": "=B2+VALUE(B3)",
+      "group": "forep_gold",
+      "result": {
+        "status": "excel_error",
+        "value": null,
+        "error_type": "#VALUE!",
+        "elapsed_ms": 174.095,
+        "engine_ms": 1.394,
+        "table_loaded": true,
+        "detail": "Value cannot be coerced to number.",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      }
+    },
+    {
+      "id": "forep:469:bad",
+      "target": "Z100",
+      "formula": "=A2/B2 + A3/B1",
+      "group": "forep_bad",
+      "result": {
+        "status": "excel_error",
+        "value": null,
+        "error_type": "#DIV/0!",
+        "elapsed_ms": 174.464,
+        "engine_ms": 1.578,
+        "table_loaded": true,
+        "detail": "",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      }
+    },
+    {
+      "id": "forep:469:gold",
+      "target": "Z100",
+      "formula": "=IF(B2=0,0,A2/B2) + A3/B1",
+      "group": "forep_gold",
+      "result": {
+        "status": "ok",
+        "value": 3,
+        "error_type": null,
+        "elapsed_ms": 178.188,
+        "engine_ms": 3.582,
+        "table_loaded": true,
+        "detail": "",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      }
+    },
+    {
+      "id": "forep:509:bad",
+      "target": "Z100",
+      "formula": "=VLOOKUP(105, A2:C4, 2, FALSE)",
+      "group": "forep_bad",
+      "result": {
+        "status": "excel_error",
+        "value": null,
+        "error_type": "#N/A",
+        "elapsed_ms": 172.727,
+        "engine_ms": 1.949,
+        "table_loaded": true,
+        "detail": "Value not found.",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      }
+    },
+    {
+      "id": "forep:509:gold",
+      "target": "Z100",
+      "formula": "=VLOOKUP(101, A2:C4, 2, FALSE)",
+      "group": "forep_gold",
+      "result": {
+        "status": "ok",
+        "value": "Apple",
+        "error_type": null,
+        "elapsed_ms": 176.769,
+        "engine_ms": 2.297,
+        "table_loaded": true,
+        "detail": "",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      }
+    },
+    {
+      "id": "forep:216:bad",
+      "target": "Z100",
+      "formula": "=SUMM(B2:C2)",
+      "group": "forep_bad",
+      "result": {
+        "status": "excel_error",
+        "value": null,
+        "error_type": "#NAME?",
+        "elapsed_ms": 177.861,
+        "engine_ms": 1.318,
+        "table_loaded": true,
+        "detail": "Function name SUMM not recognized.",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      }
+    },
+    {
+      "id": "forep:216:gold",
+      "target": "Z100",
+      "formula": "=SUM(B2:C2)",
+      "group": "forep_gold",
+      "result": {
+        "status": "ok",
+        "value": 50030,
+        "error_type": null,
+        "elapsed_ms": 173.682,
+        "engine_ms": 1.752,
+        "table_loaded": true,
+        "detail": "",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      }
+    },
+    {
+      "id": "forep:248:bad",
+      "target": "Z100",
+      "formula": "=VLOOKUP(\"Alice\",A2:B3,5,FALSE)",
+      "group": "forep_bad",
+      "result": {
+        "status": "excel_error",
+        "value": null,
+        "error_type": "#REF!",
+        "elapsed_ms": 176.177,
+        "engine_ms": 1.858,
+        "table_loaded": true,
+        "detail": "Index too large.",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      }
+    },
+    {
+      "id": "forep:248:gold",
+      "target": "Z100",
+      "formula": "=VLOOKUP(\"Alice\",A2:C3,3,FALSE)",
+      "group": "forep_gold",
+      "result": {
+        "status": "ok",
+        "value": 1000,
+        "error_type": null,
+        "elapsed_ms": 171.3,
+        "engine_ms": 1.917,
+        "table_loaded": true,
+        "detail": "",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      }
+    },
+    {
+      "id": "forep:233:bad",
+      "target": "Z100",
+      "formula": "=A1+A3",
+      "group": "forep_bad",
+      "result": {
+        "status": "excel_error",
+        "value": null,
+        "error_type": "#VALUE!",
+        "elapsed_ms": 174.648,
+        "engine_ms": 1.11,
+        "table_loaded": true,
+        "detail": "Value cannot be coerced to number.",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      }
+    },
+    {
+      "id": "forep:233:gold",
+      "target": "Z100",
+      "formula": "=A1+B1",
+      "group": "forep_gold",
+      "result": {
+        "status": "ok",
+        "value": 13,
+        "error_type": null,
+        "elapsed_ms": 173.439,
+        "engine_ms": 0.985,
+        "table_loaded": true,
+        "detail": "",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      }
+    },
+    {
+      "id": "forep:114:bad",
+      "target": "Z100",
+      "formula": "=(A2+C2)/B2",
+      "group": "forep_bad",
+      "result": {
+        "status": "excel_error",
+        "value": null,
+        "error_type": "#DIV/0!",
+        "elapsed_ms": 171.512,
+        "engine_ms": 1.313,
+        "table_loaded": true,
+        "detail": "",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      }
+    },
+    {
+      "id": "forep:114:gold",
+      "target": "Z100",
+      "formula": "=(A2+C2)/IF(B2=0, 1, B2)",
+      "group": "forep_gold",
+      "result": {
+        "status": "ok",
+        "value": 30,
+        "error_type": null,
+        "elapsed_ms": 168.639,
+        "engine_ms": 1.941,
+        "table_loaded": true,
+        "detail": "",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      }
+    },
+    {
+      "id": "forep:514:bad",
+      "target": "Z100",
+      "formula": "=VLOOKUP(\"Grapes\", A2:C4, 2, FALSE)",
+      "group": "forep_bad",
+      "result": {
+        "status": "excel_error",
+        "value": null,
+        "error_type": "#N/A",
+        "elapsed_ms": 172.419,
+        "engine_ms": 2.204,
+        "table_loaded": true,
+        "detail": "Value not found.",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      }
+    },
+    {
+      "id": "forep:514:gold",
+      "target": "Z100",
+      "formula": "=IFERROR(VLOOKUP(\"Grapes\", A2:C4, 2, FALSE), \"\")",
+      "group": "forep_gold",
+      "result": {
+        "status": "ok",
+        "value": "",
+        "error_type": null,
+        "elapsed_ms": 171.887,
+        "engine_ms": 2.035,
+        "table_loaded": true,
+        "detail": "",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      }
+    },
+    {
+      "id": "forep:588:bad",
+      "target": "Z100",
+      "formula": "=SUM(B2:B3) + MULTIPLY(C2, C3)",
+      "group": "forep_bad",
+      "result": {
+        "status": "excel_error",
+        "value": null,
+        "error_type": "#NAME?",
+        "elapsed_ms": 173.403,
+        "engine_ms": 2.131,
+        "table_loaded": true,
+        "detail": "Function name MULTIPLY not recognized.",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      }
+    },
+    {
+      "id": "forep:588:gold",
+      "target": "Z100",
+      "formula": "=SUM(B2:B3) + C2 * C3",
+      "group": "forep_gold",
+      "result": {
+        "status": "ok",
+        "value": 37.5,
+        "error_type": null,
+        "elapsed_ms": 181.12,
+        "engine_ms": 2.178,
+        "table_loaded": true,
+        "detail": "",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      }
+    },
+    {
+      "id": "forep:371:bad",
+      "target": "Z100",
+      "formula": "=VLOOKUP(\"John\", A1:C4, 5, FALSE)",
+      "group": "forep_bad",
+      "result": {
+        "status": "excel_error",
+        "value": null,
+        "error_type": "#REF!",
+        "elapsed_ms": 177.709,
+        "engine_ms": 1.845,
+        "table_loaded": true,
+        "detail": "Index too large.",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      }
+    },
+    {
+      "id": "forep:371:gold",
+      "target": "Z100",
+      "formula": "=VLOOKUP(\"John\", A1:C4, 3, FALSE)",
+      "group": "forep_gold",
+      "result": {
+        "status": "ok",
+        "value": 50000,
+        "error_type": null,
+        "elapsed_ms": 173.395,
+        "engine_ms": 1.958,
+        "table_loaded": true,
+        "detail": "",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      }
+    },
+    {
+      "id": "forep:356:bad",
+      "target": "Z100",
+      "formula": "=Sheet1!C2=Sheet1!A2+Sheet1!B1",
+      "group": "forep_bad",
+      "result": {
+        "status": "excel_error",
+        "value": null,
+        "error_type": "#VALUE!",
+        "elapsed_ms": 174.722,
+        "engine_ms": 1.278,
+        "table_loaded": true,
+        "detail": "Value cannot be coerced to number.",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      }
+    },
+    {
+      "id": "forep:356:gold",
+      "target": "Z100",
+      "formula": "=Sheet1!C2=Sheet1!A2+Sheet1!B2",
+      "group": "forep_gold",
+      "result": {
+        "status": "ok",
+        "value": false,
+        "error_type": null,
+        "elapsed_ms": 175.973,
+        "engine_ms": 1.299,
+        "table_loaded": true,
+        "detail": "",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      }
+    },
+    {
+      "id": "forep:598:bad",
+      "target": "Z100",
+      "formula": "=SUM(B3/C2, D3/E2)",
+      "group": "forep_bad",
+      "result": {
+        "status": "excel_error",
+        "value": null,
+        "error_type": "#DIV/0!",
+        "elapsed_ms": 174.192,
+        "engine_ms": 1.447,
+        "table_loaded": true,
+        "detail": "",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      }
+    },
+    {
+      "id": "forep:598:gold",
+      "target": "Z100",
+      "formula": "=SUM(B3/C2, D3/(IF(E2=0,1,E2)))",
+      "group": "forep_gold",
+      "result": {
+        "status": "ok",
+        "value": 305,
+        "error_type": null,
+        "elapsed_ms": 176.788,
+        "engine_ms": 2.163,
+        "table_loaded": true,
+        "detail": "",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      }
+    },
+    {
+      "id": "forep:366:bad",
+      "target": "Z100",
+      "formula": "=INDEX(B2:B4, MATCH(\"Grapes\", A2:A4, 0))",
+      "group": "forep_bad",
+      "result": {
+        "status": "excel_error",
+        "value": null,
+        "error_type": "#N/A",
+        "elapsed_ms": 179.663,
+        "engine_ms": 2.087,
+        "table_loaded": true,
+        "detail": "Value not found.",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      }
+    },
+    {
+      "id": "forep:366:gold",
+      "target": "Z100",
+      "formula": "=IFERROR(INDEX(B2:B4, MATCH(\"Grapes\", A2:A4, 0)), \"\")",
+      "group": "forep_gold",
+      "result": {
+        "status": "ok",
+        "value": "",
+        "error_type": null,
+        "elapsed_ms": 175.042,
+        "engine_ms": 2.713,
+        "table_loaded": true,
+        "detail": "",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      }
+    },
+    {
+      "id": "forep:380:bad",
+      "target": "Z100",
+      "formula": "=SUMM(B2:C3)",
+      "group": "forep_bad",
+      "result": {
+        "status": "excel_error",
+        "value": null,
+        "error_type": "#NAME?",
+        "elapsed_ms": 172.518,
+        "engine_ms": 1.315,
+        "table_loaded": true,
+        "detail": "Function name SUMM not recognized.",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      }
+    },
+    {
+      "id": "forep:380:gold",
+      "target": "Z100",
+      "formula": "=SUM(B2:C3)",
+      "group": "forep_gold",
+      "result": {
+        "status": "ok",
+        "value": 27,
+        "error_type": null,
+        "elapsed_ms": 170.234,
+        "engine_ms": 1.378,
+        "table_loaded": true,
+        "detail": "",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      }
+    },
+    {
+      "id": "forep:298:bad",
+      "target": "Z100",
+      "formula": "=VLOOKUP(\"Anna\", A:A, 4, FALSE)",
+      "group": "forep_bad",
+      "result": {
+        "status": "excel_error",
+        "value": null,
+        "error_type": "#REF!",
+        "elapsed_ms": 171.041,
+        "engine_ms": 2.136,
+        "table_loaded": true,
+        "detail": "Index too large.",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      }
+    },
+    {
+      "id": "forep:298:gold",
+      "target": "Z100",
+      "formula": "=VLOOKUP(\"Anna\", A:C, 3, FALSE)",
+      "group": "forep_gold",
+      "result": {
+        "status": "ok",
+        "value": "UK",
+        "error_type": null,
+        "elapsed_ms": 176.147,
+        "engine_ms": 2.206,
+        "table_loaded": true,
+        "detail": "",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      }
+    },
+    {
+      "id": "forep:430:bad",
+      "target": "Z100",
+      "formula": "=SUM(B2*C2, B3*C3, \"abc\")",
+      "group": "forep_bad",
+      "result": {
+        "status": "excel_error",
+        "value": null,
+        "error_type": "#VALUE!",
+        "elapsed_ms": 175.244,
+        "engine_ms": 1.779,
+        "table_loaded": true,
+        "detail": "Value cannot be coerced to number.",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      }
+    },
+    {
+      "id": "forep:430:gold",
+      "target": "Z100",
+      "formula": "=SUM(B2*C2, B3*C3)",
+      "group": "forep_gold",
+      "result": {
+        "status": "ok",
+        "value": 440,
+        "error_type": null,
+        "elapsed_ms": 175.151,
+        "engine_ms": 1.306,
+        "table_loaded": true,
+        "detail": "",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      }
+    },
+    {
+      "id": "nl:train:4789:1",
+      "target": "Z100",
+      "formula": "=MIN(FILTER(B2:B6, (E2:E6>5)*(G2:G6>38)))",
+      "group": "nl_easy",
+      "result": {
+        "status": "unsupported",
+        "value": null,
+        "error_type": "#N/A",
+        "elapsed_ms": 174.019,
+        "engine_ms": 2.621,
+        "table_loaded": true,
+        "detail": "Empty FILTER: Excel emits #CALC!, engine emits #N/A",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      }
+    },
+    {
+      "id": "nl:train:106:4",
+      "target": "Z100",
+      "formula": "=FILTER(C2:C6,A2:A6=\"australia\")",
+      "group": "nl_easy",
+      "result": {
+        "status": "ok",
+        "value": "Arista",
+        "error_type": null,
+        "elapsed_ms": 175.256,
+        "engine_ms": 2.501,
+        "table_loaded": true,
+        "detail": "",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      }
+    },
+    {
+      "id": "nl:train:1172:1",
+      "target": "Z100",
+      "formula": "=SUM(FILTER(D2:D13, B2:B13=180))",
+      "group": "nl_easy",
+      "result": {
+        "status": "ok",
+        "value": 6,
+        "error_type": null,
+        "elapsed_ms": 175.06,
+        "engine_ms": 3.323,
+        "table_loaded": true,
+        "detail": "",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      }
+    },
+    {
+      "id": "nl:train:3855:3",
+      "target": "Z100",
+      "formula": "=FILTER(C2:C7,E2:E7=\"western oval\")",
+      "group": "nl_easy",
+      "result": {
+        "status": "ok",
+        "value": "Melbourne",
+        "error_type": null,
+        "elapsed_ms": 172.947,
+        "engine_ms": 3.797,
+        "table_loaded": true,
+        "detail": "",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      }
+    },
+    {
+      "id": "nl:train:12516:2",
+      "target": "Z100",
+      "formula": "=FILTER(A2:A18,(C2:C18=\"united states\")*(B2:B18=\"raymond floyd\"))",
+      "group": "nl_easy",
+      "result": {
+        "status": "ok",
+        "value": "T10",
+        "error_type": null,
+        "elapsed_ms": 174.445,
+        "engine_ms": 4.699,
+        "table_loaded": true,
+        "detail": "",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      }
+    },
+    {
+      "id": "nl:train:13135:3",
+      "target": "Z100",
+      "formula": "=SUM(FILTER(F2:F13, (D2:D13=14)*(C2:C13>0)))",
+      "group": "nl_easy",
+      "result": {
+        "status": "unsupported",
+        "value": null,
+        "error_type": "#N/A",
+        "elapsed_ms": 176.922,
+        "engine_ms": 2.732,
+        "table_loaded": true,
+        "detail": "Empty FILTER: Excel emits #CALC!, engine emits #N/A",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      }
+    },
+    {
+      "id": "nl:train:4453:3",
+      "target": "Z100",
+      "formula": "=MAXIFS(A2:A15,D2:D15,\"L 96–103 (OT)\")",
+      "group": "nl_easy",
+      "result": {
+        "status": "ok",
+        "value": 64,
+        "error_type": null,
+        "elapsed_ms": 178.543,
+        "engine_ms": 2.867,
+        "table_loaded": true,
+        "detail": "",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      }
+    },
+    {
+      "id": "nl:train:11826:0",
+      "target": "Z100",
+      "formula": "=FILTER(D2:D6,(C2:C6=\"center\")*(B2:B6=\"joakim andersson\"))",
+      "group": "nl_easy",
+      "result": {
+        "status": "ok",
+        "value": "Sweden",
+        "error_type": null,
+        "elapsed_ms": 175.043,
+        "engine_ms": 3.092,
+        "table_loaded": true,
+        "detail": "",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      }
+    },
+    {
+      "id": "nl:train:11444:0",
+      "target": "Z100",
+      "formula": "=FILTER(B2:B19,(C2:C19=\"Indy F3 Challenge\")*(E2:E19=\"John Martin\"))",
+      "group": "nl_easy",
+      "result": {
+        "status": "ok",
+        "value": 1,
+        "error_type": null,
+        "elapsed_ms": 174.972,
+        "engine_ms": 4.504,
+        "table_loaded": true,
+        "detail": "",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      }
+    },
+    {
+      "id": "nl:train:15203:3",
+      "target": "Z100",
+      "formula": "=SUMIFS(F2:F7,C2:C7,\"carlton\")",
+      "group": "nl_easy",
+      "result": {
+        "status": "ok",
+        "value": 0,
+        "error_type": null,
+        "elapsed_ms": 171.015,
+        "engine_ms": 2.527,
+        "table_loaded": true,
+        "detail": "",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      }
+    },
+    {
+      "id": "nl:train:6816:0",
+      "target": "Z100",
+      "formula": "=FILTER(C2:C12,B2:B12=\"90.3 fm\")",
+      "group": "nl_easy",
+      "result": {
+        "status": "ok",
+        "value": "Bay Minette, Alabama",
+        "error_type": null,
+        "elapsed_ms": 186.484,
+        "engine_ms": 3.906,
+        "table_loaded": true,
+        "detail": "",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      }
+    },
+    {
+      "id": "nl:train:2104:1",
+      "target": "Z100",
+      "formula": "=SUMIFS(A2:A18,C2:C18,\"san diego chargers\")",
+      "group": "nl_easy",
+      "result": {
+        "status": "ok",
+        "value": 4,
+        "error_type": null,
+        "elapsed_ms": 174.543,
+        "engine_ms": 3.336,
+        "table_loaded": true,
+        "detail": "",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      }
+    },
+    {
+      "id": "nl:train:34:1",
+      "target": "Z100",
+      "formula": "=FILTER(E2:E13,(B2:B13<1991)*(A2:A13=\"runner-up\"))",
+      "group": "nl_easy",
+      "result": {
+        "status": "ok",
+        "value": "Martín Jaite",
+        "error_type": null,
+        "elapsed_ms": 176.481,
+        "engine_ms": 4.762,
+        "table_loaded": true,
+        "detail": "",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      }
+    },
+    {
+      "id": "nl:train:15057:2",
+      "target": "Z100",
+      "formula": "=SUM(FILTER(I2:I17, (G2:G17<49)*(A2:A17<8)))",
+      "group": "nl_easy",
+      "result": {
+        "status": "unsupported",
+        "value": null,
+        "error_type": "#N/A",
+        "elapsed_ms": 174.536,
+        "engine_ms": 3.659,
+        "table_loaded": true,
+        "detail": "Empty FILTER: Excel emits #CALC!, engine emits #N/A",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      }
+    },
+    {
+      "id": "nl:train:1588:0",
+      "target": "Z100",
+      "formula": "=SUMIFS(E2:E11,B2:B11,\"潜山县 / 潛山縣\")",
+      "group": "nl_easy",
+      "result": {
+        "status": "ok",
+        "value": 246300,
+        "error_type": null,
+        "elapsed_ms": 174.216,
+        "engine_ms": 2.474,
+        "table_loaded": true,
+        "detail": "",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      }
+    },
+    {
+      "id": "nl:train:3944:0",
+      "target": "Z100",
+      "formula": "=SUM(FILTER(E2:E9, A2:A9=1))",
+      "group": "nl_easy",
+      "result": {
+        "status": "ok",
+        "value": 515,
+        "error_type": null,
+        "elapsed_ms": 173.957,
+        "engine_ms": 2.649,
+        "table_loaded": true,
+        "detail": "",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      }
+    },
+    {
+      "id": "nl:train:12219:0",
+      "target": "Z100",
+      "formula": "=SUM(FILTER(B2:B8, A2:A8>83))",
+      "group": "nl_easy",
+      "result": {
+        "status": "ok",
+        "value": 14,
+        "error_type": null,
+        "elapsed_ms": 174.54,
+        "engine_ms": 2.363,
+        "table_loaded": true,
+        "detail": "",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      }
+    },
+    {
+      "id": "nl:train:7961:19",
+      "target": "Z100",
+      "formula": "=SUMMARIZE(C2:C12,SUMX(A2:A12))",
+      "group": "nl_easy",
+      "result": {
+        "status": "unsupported",
+        "value": null,
+        "error_type": null,
+        "elapsed_ms": 170.644,
+        "engine_ms": null,
+        "table_loaded": true,
+        "detail": "Function outside the shared Excel worksheet / engine dialect",
+        "unsupported": [
+          "SUMMARIZE",
+          "SUMX"
+        ],
+        "engine": "HyperFormula 3.5.0"
+      }
+    },
+    {
+      "id": "nl:train:732:0",
+      "target": "Z100",
+      "formula": "=FILTER(F2:F12,B2:B12=\"Cuenca\")",
+      "group": "nl_easy",
+      "result": {
+        "status": "ok",
+        "value": 2004,
+        "error_type": null,
+        "elapsed_ms": 174.118,
+        "engine_ms": 4.483,
+        "table_loaded": true,
+        "detail": "",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      }
+    },
+    {
+      "id": "nl:train:14554:1",
+      "target": "Z100",
+      "formula": "=MAX(FILTER(B2:B15, (C2:C15>2003)*(J2:J15<27)))",
+      "group": "nl_easy",
+      "result": {
+        "status": "ok",
+        "value": 1978,
+        "error_type": null,
+        "elapsed_ms": 174.906,
+        "engine_ms": 2.677,
+        "table_loaded": true,
+        "detail": "",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      }
+    },
+    {
+      "id": "nl:train:7379:0",
+      "target": "Z100",
+      "formula": "=LET(query1,SUMMARIZE(G2:G6,SUMX(E2:E6)),FILTER(query1,CHOOSECOLS(query1,2)=127.5))",
+      "group": "nl_hard",
+      "result": {
+        "status": "unsupported",
+        "value": null,
+        "error_type": null,
+        "elapsed_ms": 171.235,
+        "engine_ms": null,
+        "table_loaded": true,
+        "detail": "Function outside the shared Excel worksheet / engine dialect",
+        "unsupported": [
+          "CHOOSECOLS",
+          "LET",
+          "SUMMARIZE",
+          "SUMX"
+        ],
+        "engine": "HyperFormula 3.5.0"
+      }
+    },
+    {
+      "id": "nl:train:12205:1",
+      "target": "Z100",
+      "formula": "=LET(query1,LET(query1,FILTER(A2:G7,A2:A7=\"carlton\"),SUMMARIZE(CHOOSECOLS(query1,3),SUMX(CHOOSECOLS(query1,6)))),FILTER(query1,CHOOSECOLS(query1,2)>23365))",
+      "group": "nl_hard",
+      "result": {
+        "status": "unsupported",
+        "value": null,
+        "error_type": null,
+        "elapsed_ms": 169.261,
+        "engine_ms": null,
+        "table_loaded": true,
+        "detail": "Function outside the shared Excel worksheet / engine dialect",
+        "unsupported": [
+          "CHOOSECOLS",
+          "LET",
+          "SUMMARIZE",
+          "SUMX"
+        ],
+        "engine": "HyperFormula 3.5.0"
+      }
+    },
+    {
+      "id": "nl:train:5314:4",
+      "target": "Z100",
+      "formula": "=LET(query1,SUMMARIZE(E2:E13,SUMX(A2:A13)),FILTER(query1,CHOOSECOLS(query1,2)=1))",
+      "group": "nl_hard",
+      "result": {
+        "status": "unsupported",
+        "value": null,
+        "error_type": null,
+        "elapsed_ms": 168.674,
+        "engine_ms": null,
+        "table_loaded": true,
+        "detail": "Function outside the shared Excel worksheet / engine dialect",
+        "unsupported": [
+          "CHOOSECOLS",
+          "LET",
+          "SUMMARIZE",
+          "SUMX"
+        ],
+        "engine": "HyperFormula 3.5.0"
+      }
+    },
+    {
+      "id": "nl:train:1768:3",
+      "target": "Z100",
+      "formula": "=LET(query1,SUMMARIZE(F2:F20,SUMX(A2:A20)),FILTER(query1,CHOOSECOLS(query1,2)=113))",
+      "group": "nl_hard",
+      "result": {
+        "status": "unsupported",
+        "value": null,
+        "error_type": null,
+        "elapsed_ms": 172.632,
+        "engine_ms": null,
+        "table_loaded": true,
+        "detail": "Function outside the shared Excel worksheet / engine dialect",
+        "unsupported": [
+          "CHOOSECOLS",
+          "LET",
+          "SUMMARIZE",
+          "SUMX"
+        ],
+        "engine": "HyperFormula 3.5.0"
+      }
+    },
+    {
+      "id": "nl:train:1859:3",
+      "target": "Z100",
+      "formula": "=LET(query1,SUMMARIZE(E2:E9,SUMX(B2:B9),SUMX(A2:A9)),FILTER(query1,(CHOOSECOLS(query1,2)<4)*(CHOOSECOLS(query1,3)>4)))",
+      "group": "nl_hard",
+      "result": {
+        "status": "unsupported",
+        "value": null,
+        "error_type": null,
+        "elapsed_ms": 168.456,
+        "engine_ms": null,
+        "table_loaded": true,
+        "detail": "Function outside the shared Excel worksheet / engine dialect",
+        "unsupported": [
+          "CHOOSECOLS",
+          "LET",
+          "SUMMARIZE",
+          "SUMX"
+        ],
+        "engine": "HyperFormula 3.5.0"
+      }
+    },
+    {
+      "id": "nl:train:10807:0",
+      "target": "Z100",
+      "formula": "=LET(query1,SUMMARIZE(B2:B13,SUMX(F2:F13)),FILTER(query1,CHOOSECOLS(query1,2)>342))",
+      "group": "nl_hard",
+      "result": {
+        "status": "unsupported",
+        "value": null,
+        "error_type": null,
+        "elapsed_ms": 170.607,
+        "engine_ms": null,
+        "table_loaded": true,
+        "detail": "Function outside the shared Excel worksheet / engine dialect",
+        "unsupported": [
+          "CHOOSECOLS",
+          "LET",
+          "SUMMARIZE",
+          "SUMX"
+        ],
+        "engine": "HyperFormula 3.5.0"
+      }
+    },
+    {
+      "id": "nl:train:5433:2",
+      "target": "Z100",
+      "formula": "=LET(query1,LET(query1,FILTER(A2:H15,D2:D15=\"Charles Haid\"),SUMMARIZE(CHOOSECOLS(query1,5),SUMX(CHOOSECOLS(query1,1)))),FILTER(query1,CHOOSECOLS(query1,2)=54))",
+      "group": "nl_hard",
+      "result": {
+        "status": "unsupported",
+        "value": null,
+        "error_type": null,
+        "elapsed_ms": 182.807,
+        "engine_ms": null,
+        "table_loaded": true,
+        "detail": "Function outside the shared Excel worksheet / engine dialect",
+        "unsupported": [
+          "CHOOSECOLS",
+          "LET",
+          "SUMMARIZE",
+          "SUMX"
+        ],
+        "engine": "HyperFormula 3.5.0"
+      }
+    },
+    {
+      "id": "nl:train:13302:12",
+      "target": "Z100",
+      "formula": "=LET(query1,SUMMARIZE(B2:B16,SUMX(A2:A16)),FILTER(query1,CHOOSECOLS(query1,3)>=2))",
+      "group": "nl_hard",
+      "result": {
+        "status": "unsupported",
+        "value": null,
+        "error_type": null,
+        "elapsed_ms": 187.747,
+        "engine_ms": null,
+        "table_loaded": true,
+        "detail": "Function outside the shared Excel worksheet / engine dialect",
+        "unsupported": [
+          "CHOOSECOLS",
+          "LET",
+          "SUMMARIZE",
+          "SUMX"
+        ],
+        "engine": "HyperFormula 3.5.0"
+      }
+    },
+    {
+      "id": "nl:train:4034:30",
+      "target": "Z100",
+      "formula": "=TAKE(SORT(SUMMARIZE(A2:A13,MAXX(F2:F13)), 2, -1), 2)",
+      "group": "nl_hard",
+      "result": {
+        "status": "unsupported",
+        "value": null,
+        "error_type": null,
+        "elapsed_ms": 177.507,
+        "engine_ms": null,
+        "table_loaded": true,
+        "detail": "Function outside the shared Excel worksheet / engine dialect",
+        "unsupported": [
+          "MAXX",
+          "SUMMARIZE",
+          "TAKE"
+        ],
+        "engine": "HyperFormula 3.5.0"
+      }
+    },
+    {
+      "id": "nl:train:9106:0",
+      "target": "Z100",
+      "formula": "=LET(query1,SUMMARIZE(B2:B11,SUMX(D2:D11),SUMX(E2:E11)),FILTER(query1,(CHOOSECOLS(query1,2)<2)*(CHOOSECOLS(query1,3)>200000)))",
+      "group": "nl_hard",
+      "result": {
+        "status": "unsupported",
+        "value": null,
+        "error_type": null,
+        "elapsed_ms": 177.908,
+        "engine_ms": null,
+        "table_loaded": true,
+        "detail": "Function outside the shared Excel worksheet / engine dialect",
+        "unsupported": [
+          "CHOOSECOLS",
+          "LET",
+          "SUMMARIZE",
+          "SUMX"
+        ],
+        "engine": "HyperFormula 3.5.0"
+      }
+    },
+    {
+      "id": "nl:train:11283:3",
+      "target": "Z100",
+      "formula": "=LET(query1,SUMMARIZE(B2:B6,SUMX(D2:D6)),FILTER(query1,CHOOSECOLS(query1,2)=13598))",
+      "group": "nl_hard",
+      "result": {
+        "status": "unsupported",
+        "value": null,
+        "error_type": null,
+        "elapsed_ms": 174.459,
+        "engine_ms": null,
+        "table_loaded": true,
+        "detail": "Function outside the shared Excel worksheet / engine dialect",
+        "unsupported": [
+          "CHOOSECOLS",
+          "LET",
+          "SUMMARIZE",
+          "SUMX"
+        ],
+        "engine": "HyperFormula 3.5.0"
+      }
+    },
+    {
+      "id": "nl:train:15372:2",
+      "target": "Z100",
+      "formula": "=LET(query1,SUMMARIZE(C2:C9,SUMX(F2:F9)),FILTER(query1,CHOOSECOLS(query1,2)=1300))",
+      "group": "nl_hard",
+      "result": {
+        "status": "unsupported",
+        "value": null,
+        "error_type": null,
+        "elapsed_ms": 183.977,
+        "engine_ms": null,
+        "table_loaded": true,
+        "detail": "Function outside the shared Excel worksheet / engine dialect",
+        "unsupported": [
+          "CHOOSECOLS",
+          "LET",
+          "SUMMARIZE",
+          "SUMX"
+        ],
+        "engine": "HyperFormula 3.5.0"
+      }
+    },
+    {
+      "id": "nl:train:6957:12",
+      "target": "Z100",
+      "formula": "=LET(query1,LET(query1,FILTER(A2:F5,A2:A5>3),SUMMARIZE(CHOOSECOLS(query1,6),SUMX(CHOOSECOLS(query1,5)))),FILTER(query1,CHOOSECOLS(query1,2)>500))",
+      "group": "nl_hard",
+      "result": {
+        "status": "unsupported",
+        "value": null,
+        "error_type": null,
+        "elapsed_ms": 173.692,
+        "engine_ms": null,
+        "table_loaded": true,
+        "detail": "Function outside the shared Excel worksheet / engine dialect",
+        "unsupported": [
+          "CHOOSECOLS",
+          "LET",
+          "SUMMARIZE",
+          "SUMX"
+        ],
+        "engine": "HyperFormula 3.5.0"
+      }
+    },
+    {
+      "id": "nl:train:4824:0",
+      "target": "Z100",
+      "formula": "=LET(query1,LET(query1,FILTER(A2:F13,F2:F13=2007),SUMMARIZE(CHOOSECOLS(query1,5),SUMX(CHOOSECOLS(query1,3)))),FILTER(query1,CHOOSECOLS(query1,2)>1797))",
+      "group": "nl_hard",
+      "result": {
+        "status": "unsupported",
+        "value": null,
+        "error_type": null,
+        "elapsed_ms": 172.401,
+        "engine_ms": null,
+        "table_loaded": true,
+        "detail": "Function outside the shared Excel worksheet / engine dialect",
+        "unsupported": [
+          "CHOOSECOLS",
+          "LET",
+          "SUMMARIZE",
+          "SUMX"
+        ],
+        "engine": "HyperFormula 3.5.0"
+      }
+    },
+    {
+      "id": "nl:train:5570:0",
+      "target": "Z100",
+      "formula": "=LET(query1,LET(query1,FILTER(A2:E6,A2:A6=\"tri-city storm\"),SUMMARIZE(CHOOSECOLS(query1,5),SUMX(CHOOSECOLS(query1,4)))),FILTER(query1,CHOOSECOLS(query1,2)>1))",
+      "group": "nl_hard",
+      "result": {
+        "status": "unsupported",
+        "value": null,
+        "error_type": null,
+        "elapsed_ms": 168.271,
+        "engine_ms": null,
+        "table_loaded": true,
+        "detail": "Function outside the shared Excel worksheet / engine dialect",
+        "unsupported": [
+          "CHOOSECOLS",
+          "LET",
+          "SUMMARIZE",
+          "SUMX"
+        ],
+        "engine": "HyperFormula 3.5.0"
+      }
+    },
+    {
+      "id": "nl:train:12205:0",
+      "target": "Z100",
+      "formula": "=LET(query1,LET(query1,FILTER(A2:G7,E2:E7=\"vfl park\"),SUMMARIZE(CHOOSECOLS(query1,3),SUMX(CHOOSECOLS(query1,6)))),FILTER(query1,CHOOSECOLS(query1,2)>10530))",
+      "group": "nl_hard",
+      "result": {
+        "status": "unsupported",
+        "value": null,
+        "error_type": null,
+        "elapsed_ms": 168.577,
+        "engine_ms": null,
+        "table_loaded": true,
+        "detail": "Function outside the shared Excel worksheet / engine dialect",
+        "unsupported": [
+          "CHOOSECOLS",
+          "LET",
+          "SUMMARIZE",
+          "SUMX"
+        ],
+        "engine": "HyperFormula 3.5.0"
+      }
+    },
+    {
+      "id": "nl:train:13814:2",
+      "target": "Z100",
+      "formula": "=LET(query1,SUMMARIZE(C2:C7,SUMX(A2:A7)),FILTER(query1,CHOOSECOLS(query1,2)>3))",
+      "group": "nl_hard",
+      "result": {
+        "status": "unsupported",
+        "value": null,
+        "error_type": null,
+        "elapsed_ms": 170.043,
+        "engine_ms": null,
+        "table_loaded": true,
+        "detail": "Function outside the shared Excel worksheet / engine dialect",
+        "unsupported": [
+          "CHOOSECOLS",
+          "LET",
+          "SUMMARIZE",
+          "SUMX"
+        ],
+        "engine": "HyperFormula 3.5.0"
+      }
+    },
+    {
+      "id": "nl:train:5690:0",
+      "target": "Z100",
+      "formula": "=LET(query1,SUMMARIZE(A2:A12,SUMX(D2:D12),SUMX(G2:G12)),FILTER(query1,(CHOOSECOLS(query1,2)>18)*(CHOOSECOLS(query1,3)=36)))",
+      "group": "nl_hard",
+      "result": {
+        "status": "unsupported",
+        "value": null,
+        "error_type": null,
+        "elapsed_ms": 171.086,
+        "engine_ms": null,
+        "table_loaded": true,
+        "detail": "Function outside the shared Excel worksheet / engine dialect",
+        "unsupported": [
+          "CHOOSECOLS",
+          "LET",
+          "SUMMARIZE",
+          "SUMX"
+        ],
+        "engine": "HyperFormula 3.5.0"
+      }
+    },
+    {
+      "id": "nl:train:5814:1",
+      "target": "Z100",
+      "formula": "=LET(query1,LET(query1,FILTER(A2:E7,B2:B7=\"fiji\"),SUMMARIZE(CHOOSECOLS(query1,1),SUMX(CHOOSECOLS(query1,5)))),FILTER(query1,CHOOSECOLS(query1,2)=12))",
+      "group": "nl_hard",
+      "result": {
+        "status": "unsupported",
+        "value": null,
+        "error_type": null,
+        "elapsed_ms": 167.652,
+        "engine_ms": null,
+        "table_loaded": true,
+        "detail": "Function outside the shared Excel worksheet / engine dialect",
+        "unsupported": [
+          "CHOOSECOLS",
+          "LET",
+          "SUMMARIZE",
+          "SUMX"
+        ],
+        "engine": "HyperFormula 3.5.0"
+      }
+    },
+    {
+      "id": "nl:train:7646:12",
+      "target": "Z100",
+      "formula": "=HSTACK(SUM(B2:B16), ROWS(UNIQUE(C2:C16)))",
+      "group": "nl_hard",
+      "result": {
+        "status": "ok",
+        "value": [
+          [
+            159,
+            15
+          ]
+        ],
+        "error_type": null,
+        "elapsed_ms": 171.698,
+        "engine_ms": 5.261,
+        "table_loaded": true,
+        "detail": "",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      }
+    },
+    {
+      "id": "nl:train:15033:1",
+      "target": "Z100",
+      "formula": "=UNIQUE(CHOOSECOLS(FILTER(A2:E12,B2:B12=\"philip parkin\"),5))",
+      "group": "nl_medium",
+      "result": {
+        "status": "unsupported",
+        "value": null,
+        "error_type": null,
+        "elapsed_ms": 175.781,
+        "engine_ms": null,
+        "table_loaded": true,
+        "detail": "Function outside the shared Excel worksheet / engine dialect",
+        "unsupported": [
+          "CHOOSECOLS"
+        ],
+        "engine": "HyperFormula 3.5.0"
+      }
+    },
+    {
+      "id": "nl:train:10747:3",
+      "target": "Z100",
+      "formula": "=UNIQUE(CHOOSECOLS(FILTER(A2:F6,(D2:D6=\"(none)\")*(F2:F6=\"belle j. rosen\")),5))",
+      "group": "nl_medium",
+      "result": {
+        "status": "unsupported",
+        "value": null,
+        "error_type": null,
+        "elapsed_ms": 181.517,
+        "engine_ms": null,
+        "table_loaded": true,
+        "detail": "Function outside the shared Excel worksheet / engine dialect",
+        "unsupported": [
+          "CHOOSECOLS"
+        ],
+        "engine": "HyperFormula 3.5.0"
+      }
+    },
+    {
+      "id": "nl:train:2701:0",
+      "target": "Z100",
+      "formula": "=UNIQUE(CHOOSECOLS(FILTER(A2:E14,E2:E14=\"rd 26, 2001\"),2))",
+      "group": "nl_medium",
+      "result": {
+        "status": "unsupported",
+        "value": null,
+        "error_type": null,
+        "elapsed_ms": 190.942,
+        "engine_ms": null,
+        "table_loaded": true,
+        "detail": "Function outside the shared Excel worksheet / engine dialect",
+        "unsupported": [
+          "CHOOSECOLS"
+        ],
+        "engine": "HyperFormula 3.5.0"
+      }
+    },
+    {
+      "id": "nl:train:9450:2",
+      "target": "Z100",
+      "formula": "=UNIQUE(CHOOSECOLS(FILTER(A2:E11,(C2:C11=\"2–0\")*(B2:B11=\"wolverhampton wanderers\")),4))",
+      "group": "nl_medium",
+      "result": {
+        "status": "unsupported",
+        "value": null,
+        "error_type": null,
+        "elapsed_ms": 185.088,
+        "engine_ms": null,
+        "table_loaded": true,
+        "detail": "Function outside the shared Excel worksheet / engine dialect",
+        "unsupported": [
+          "CHOOSECOLS"
+        ],
+        "engine": "HyperFormula 3.5.0"
+      }
+    },
+    {
+      "id": "nl:train:6305:1",
+      "target": "Z100",
+      "formula": "=UNIQUE(CHOOSECOLS(FILTER(A2:E13,(D2:D13=\"playstation 3\")*(A2:A13<2009)),2))",
+      "group": "nl_medium",
+      "result": {
+        "status": "unsupported",
+        "value": null,
+        "error_type": null,
+        "elapsed_ms": 214.666,
+        "engine_ms": null,
+        "table_loaded": true,
+        "detail": "Function outside the shared Excel worksheet / engine dialect",
+        "unsupported": [
+          "CHOOSECOLS"
+        ],
+        "engine": "HyperFormula 3.5.0"
+      }
+    },
+    {
+      "id": "nl:train:601:3",
+      "target": "Z100",
+      "formula": "=UNIQUE(CHOOSECOLS(FILTER(A2:G12,A2:A12=\"albert daeger\"),6))",
+      "group": "nl_medium",
+      "result": {
+        "status": "unsupported",
+        "value": null,
+        "error_type": null,
+        "elapsed_ms": 198.666,
+        "engine_ms": null,
+        "table_loaded": true,
+        "detail": "Function outside the shared Excel worksheet / engine dialect",
+        "unsupported": [
+          "CHOOSECOLS"
+        ],
+        "engine": "HyperFormula 3.5.0"
+      }
+    },
+    {
+      "id": "nl:train:5679:3",
+      "target": "Z100",
+      "formula": "=UNIQUE(CHOOSECOLS(FILTER(A2:E14,C2:C14=\"at edmonton oilers\"),4))",
+      "group": "nl_medium",
+      "result": {
+        "status": "unsupported",
+        "value": null,
+        "error_type": null,
+        "elapsed_ms": 193.901,
+        "engine_ms": null,
+        "table_loaded": true,
+        "detail": "Function outside the shared Excel worksheet / engine dialect",
+        "unsupported": [
+          "CHOOSECOLS"
+        ],
+        "engine": "HyperFormula 3.5.0"
+      }
+    },
+    {
+      "id": "nl:train:863:1",
+      "target": "Z100",
+      "formula": "=UNIQUE(CHOOSECOLS(FILTER(A2:G7,C2:C7=\"geelong\"),5))",
+      "group": "nl_medium",
+      "result": {
+        "status": "unsupported",
+        "value": null,
+        "error_type": null,
+        "elapsed_ms": 212.422,
+        "engine_ms": null,
+        "table_loaded": true,
+        "detail": "Function outside the shared Excel worksheet / engine dialect",
+        "unsupported": [
+          "CHOOSECOLS"
+        ],
+        "engine": "HyperFormula 3.5.0"
+      }
+    },
+    {
+      "id": "nl:train:2931:1",
+      "target": "Z100",
+      "formula": "=UNIQUE(CHOOSECOLS(FILTER(A2:F12,B2:B12=\"Milton H. West\"),5))",
+      "group": "nl_medium",
+      "result": {
+        "status": "unsupported",
+        "value": null,
+        "error_type": null,
+        "elapsed_ms": 189.829,
+        "engine_ms": null,
+        "table_loaded": true,
+        "detail": "Function outside the shared Excel worksheet / engine dialect",
+        "unsupported": [
+          "CHOOSECOLS"
+        ],
+        "engine": "HyperFormula 3.5.0"
+      }
+    },
+    {
+      "id": "nl:train:548:1",
+      "target": "Z100",
+      "formula": "=UNIQUE(CHOOSECOLS(FILTER(A2:E10,D2:D10=\"l7-33\"),3))",
+      "group": "nl_medium",
+      "result": {
+        "status": "unsupported",
+        "value": null,
+        "error_type": null,
+        "elapsed_ms": 182.732,
+        "engine_ms": null,
+        "table_loaded": true,
+        "detail": "Function outside the shared Excel worksheet / engine dialect",
+        "unsupported": [
+          "CHOOSECOLS"
+        ],
+        "engine": "HyperFormula 3.5.0"
+      }
+    },
+    {
+      "id": "nl:train:5383:3",
+      "target": "Z100",
+      "formula": "=UNIQUE(CHOOSECOLS(FILTER(A2:E17,(A2:A17=\"t10\")*(B2:B17=\"jay haas\")),3))",
+      "group": "nl_medium",
+      "result": {
+        "status": "unsupported",
+        "value": null,
+        "error_type": null,
+        "elapsed_ms": 180.046,
+        "engine_ms": null,
+        "table_loaded": true,
+        "detail": "Function outside the shared Excel worksheet / engine dialect",
+        "unsupported": [
+          "CHOOSECOLS"
+        ],
+        "engine": "HyperFormula 3.5.0"
+      }
+    },
+    {
+      "id": "nl:train:9673:3",
+      "target": "Z100",
+      "formula": "=UNIQUE(CHOOSECOLS(FILTER(A2:E6,C2:C6=\"0:1\"),2))",
+      "group": "nl_medium",
+      "result": {
+        "status": "unsupported",
+        "value": null,
+        "error_type": null,
+        "elapsed_ms": 178.583,
+        "engine_ms": null,
+        "table_loaded": true,
+        "detail": "Function outside the shared Excel worksheet / engine dialect",
+        "unsupported": [
+          "CHOOSECOLS"
+        ],
+        "engine": "HyperFormula 3.5.0"
+      }
+    },
+    {
+      "id": "nl:train:14510:2",
+      "target": "Z100",
+      "formula": "=UNIQUE(CHOOSECOLS(FILTER(A2:G7,C2:C7=\"richmond\"),2))",
+      "group": "nl_medium",
+      "result": {
+        "status": "unsupported",
+        "value": null,
+        "error_type": null,
+        "elapsed_ms": 190.743,
+        "engine_ms": null,
+        "table_loaded": true,
+        "detail": "Function outside the shared Excel worksheet / engine dialect",
+        "unsupported": [
+          "CHOOSECOLS"
+        ],
+        "engine": "HyperFormula 3.5.0"
+      }
+    },
+    {
+      "id": "nl:train:8749:0",
+      "target": "Z100",
+      "formula": "=UNIQUE(CHOOSECOLS(FILTER(A2:F7,D2:D7=\"2nd, southeast\"),3))",
+      "group": "nl_medium",
+      "result": {
+        "status": "unsupported",
+        "value": null,
+        "error_type": null,
+        "elapsed_ms": 175.867,
+        "engine_ms": null,
+        "table_loaded": true,
+        "detail": "Function outside the shared Excel worksheet / engine dialect",
+        "unsupported": [
+          "CHOOSECOLS"
+        ],
+        "engine": "HyperFormula 3.5.0"
+      }
+    },
+    {
+      "id": "nl:train:14576:1",
+      "target": "Z100",
+      "formula": "=UNIQUE(CHOOSECOLS(FILTER(A2:E7,B2:B7=\"min patel\"),1))",
+      "group": "nl_medium",
+      "result": {
+        "status": "unsupported",
+        "value": null,
+        "error_type": null,
+        "elapsed_ms": 191.521,
+        "engine_ms": null,
+        "table_loaded": true,
+        "detail": "Function outside the shared Excel worksheet / engine dialect",
+        "unsupported": [
+          "CHOOSECOLS"
+        ],
+        "engine": "HyperFormula 3.5.0"
+      }
+    },
+    {
+      "id": "nl:train:7596:5",
+      "target": "Z100",
+      "formula": "=ROWS(UNIQUE(FILTER(E2:E13, B2:B13=\"Saturday, May 9, 2009\")))",
+      "group": "nl_medium",
+      "result": {
+        "status": "ok",
+        "value": 1,
+        "error_type": null,
+        "elapsed_ms": 183.991,
+        "engine_ms": 2.179,
+        "table_loaded": true,
+        "detail": "",
+        "unsupported": [],
+        "engine": "HyperFormula 3.5.0"
+      }
+    },
+    {
+      "id": "nl:train:8967:0",
+      "target": "Z100",
+      "formula": "=UNIQUE(CHOOSECOLS(FILTER(A2:E9,E2:E9=\"1-2\"),3))",
+      "group": "nl_medium",
+      "result": {
+        "status": "unsupported",
+        "value": null,
+        "error_type": null,
+        "elapsed_ms": 176.22,
+        "engine_ms": null,
+        "table_loaded": true,
+        "detail": "Function outside the shared Excel worksheet / engine dialect",
+        "unsupported": [
+          "CHOOSECOLS"
+        ],
+        "engine": "HyperFormula 3.5.0"
+      }
+    },
+    {
+      "id": "nl:train:7623:4",
+      "target": "Z100",
+      "formula": "=UNIQUE(CHOOSECOLS(FILTER(A2:F7,B2:B7=\"cbfx-fm-6\"),5))",
+      "group": "nl_medium",
+      "result": {
+        "status": "unsupported",
+        "value": null,
+        "error_type": null,
+        "elapsed_ms": 184.536,
+        "engine_ms": null,
+        "table_loaded": true,
+        "detail": "Function outside the shared Excel worksheet / engine dialect",
+        "unsupported": [
+          "CHOOSECOLS"
+        ],
+        "engine": "HyperFormula 3.5.0"
+      }
+    },
+    {
+      "id": "nl:train:13775:1",
+      "target": "Z100",
+      "formula": "=UNIQUE(CHOOSECOLS(FILTER(A2:E9,C2:C9=\"fk ibar\"),1))",
+      "group": "nl_medium",
+      "result": {
+        "status": "unsupported",
+        "value": null,
+        "error_type": null,
+        "elapsed_ms": 176.001,
+        "engine_ms": null,
+        "table_loaded": true,
+        "detail": "Function outside the shared Excel worksheet / engine dialect",
+        "unsupported": [
+          "CHOOSECOLS"
+        ],
+        "engine": "HyperFormula 3.5.0"
+      }
+    },
+    {
+      "id": "nl:train:11392:3",
+      "target": "Z100",
+      "formula": "=UNIQUE(CHOOSECOLS(FILTER(A2:G14,C2:C14=\"little sycamores\"),7))",
+      "group": "nl_medium",
+      "result": {
+        "status": "unsupported",
+        "value": null,
+        "error_type": null,
+        "elapsed_ms": 181.438,
+        "engine_ms": null,
+        "table_loaded": true,
+        "detail": "Function outside the shared Excel worksheet / engine dialect",
+        "unsupported": [
+          "CHOOSECOLS"
+        ],
+        "engine": "HyperFormula 3.5.0"
+      }
+    }
+  ]
+}

@@ -1,0 +1,291 @@
+{
+  "hf": {
+    "version": "HyperFormula 3.5.0",
+    "seconds": 34.67526590000489,
+    "groups": {
+      "control": {
+        "size": 29,
+        "statuses": {
+          "ok": 19,
+          "excel_error": 5,
+          "unsupported": 5
+        },
+        "normal": 19,
+        "same_normal": 19,
+        "agreed": 24
+      },
+      "forep_bad": {
+        "size": 50,
+        "statuses": {
+          "ok": 1,
+          "excel_error": 48,
+          "parse_error": 1
+        },
+        "normal": 1,
+        "same_normal": 1,
+        "agreed": 49
+      },
+      "forep_gold": {
+        "size": 50,
+        "statuses": {
+          "ok": 46,
+          "excel_error": 3,
+          "unsupported": 1
+        },
+        "normal": 46,
+        "same_normal": 46,
+        "agreed": 49
+      },
+      "nl_easy": {
+        "size": 20,
+        "statuses": {
+          "unsupported": 4,
+          "ok": 16
+        },
+        "normal": 16,
+        "same_normal": 16,
+        "agreed": 16
+      },
+      "nl_hard": {
+        "size": 20,
+        "statuses": {
+          "unsupported": 19,
+          "ok": 1
+        },
+        "normal": 1,
+        "same_normal": 1,
+        "agreed": 1
+      },
+      "nl_medium": {
+        "size": 20,
+        "statuses": {
+          "unsupported": 19,
+          "ok": 1
+        },
+        "normal": 1,
+        "same_normal": 1,
+        "agreed": 1
+      }
+    },
+    "controls": {
+      "n": 24,
+      "d": 29,
+      "rate": 0.8275862068965517
+    }
+  },
+  "excel": {
+    "version": "Excel 16.0 build 17932.0",
+    "seconds": 20.420634500012966,
+    "groups": {
+      "control": {
+        "size": 29,
+        "statuses": {
+          "ok": 22,
+          "excel_error": 7
+        },
+        "normal": 22,
+        "same_normal": 22,
+        "agreed": 29
+      },
+      "forep_bad": {
+        "size": 50,
+        "statuses": {
+          "ok": 1,
+          "excel_error": 49
+        },
+        "normal": 1,
+        "same_normal": 1,
+        "agreed": 50
+      },
+      "forep_gold": {
+        "size": 50,
+        "statuses": {
+          "ok": 46,
+          "excel_error": 3,
+          "formula_rejected": 1
+        },
+        "normal": 46,
+        "same_normal": 46,
+        "agreed": 49
+      },
+      "nl_easy": {
+        "size": 20,
+        "statuses": {
+          "excel_error": 4,
+          "ok": 16
+        },
+        "normal": 16,
+        "same_normal": 16,
+        "agreed": 20
+      },
+      "nl_hard": {
+        "size": 20,
+        "statuses": {
+          "excel_error": 19,
+          "ok": 1
+        },
+        "normal": 1,
+        "same_normal": 1,
+        "agreed": 20
+      },
+      "nl_medium": {
+        "size": 20,
+        "statuses": {
+          "ok": 20
+        },
+        "normal": 20,
+        "same_normal": 20,
+        "agreed": 20
+      }
+    },
+    "controls": {
+      "n": 29,
+      "d": 29,
+      "rate": 1.0
+    }
+  },
+  "libreoffice": {
+    "version": "LibreOffice 26.8.3.1 861effc5289d539f15c4c18d1ba8579ffd78728b",
+    "seconds": 61.82018429998425,
+    "groups": {
+      "control": {
+        "size": 29,
+        "statuses": {
+          "ok": 21,
+          "excel_error": 7,
+          "unsupported": 1
+        },
+        "normal": 21,
+        "same_normal": 21,
+        "agreed": 26
+      },
+      "forep_bad": {
+        "size": 50,
+        "statuses": {
+          "ok": 1,
+          "excel_error": 49
+        },
+        "normal": 1,
+        "same_normal": 1,
+        "agreed": 41
+      },
+      "forep_gold": {
+        "size": 50,
+        "statuses": {
+          "ok": 46,
+          "excel_error": 4
+        },
+        "normal": 46,
+        "same_normal": 46,
+        "agreed": 49
+      },
+      "nl_easy": {
+        "size": 20,
+        "statuses": {
+          "excel_error": 4,
+          "ok": 16
+        },
+        "normal": 16,
+        "same_normal": 16,
+        "agreed": 17
+      },
+      "nl_hard": {
+        "size": 20,
+        "statuses": {
+          "excel_error": 19,
+          "ok": 1
+        },
+        "normal": 1,
+        "same_normal": 1,
+        "agreed": 9
+      },
+      "nl_medium": {
+        "size": 20,
+        "statuses": {
+          "ok": 20
+        },
+        "normal": 20,
+        "same_normal": 20,
+        "agreed": 20
+      }
+    },
+    "controls": {
+      "n": 26,
+      "d": 29,
+      "rate": 0.896551724137931
+    }
+  },
+  "formulas": {
+    "version": "1.3.4",
+    "seconds": 27.309364100015955,
+    "groups": {
+      "control": {
+        "size": 29,
+        "statuses": {
+          "ok": 22,
+          "excel_error": 7
+        },
+        "normal": 22,
+        "same_normal": 22,
+        "agreed": 28
+      },
+      "forep_bad": {
+        "size": 50,
+        "statuses": {
+          "ok": 1,
+          "excel_error": 47,
+          "resource_limit": 2
+        },
+        "normal": 1,
+        "same_normal": 1,
+        "agreed": 47
+      },
+      "forep_gold": {
+        "size": 50,
+        "statuses": {
+          "ok": 44,
+          "excel_error": 4,
+          "resource_limit": 2
+        },
+        "normal": 44,
+        "same_normal": 44,
+        "agreed": 47
+      },
+      "nl_easy": {
+        "size": 20,
+        "statuses": {
+          "excel_error": 4,
+          "ok": 16
+        },
+        "normal": 16,
+        "same_normal": 16,
+        "agreed": 17
+      },
+      "nl_hard": {
+        "size": 20,
+        "statuses": {
+          "engine_error": 19,
+          "excel_error": 1
+        },
+        "normal": 0,
+        "same_normal": 0,
+        "agreed": 0
+      },
+      "nl_medium": {
+        "size": 20,
+        "statuses": {
+          "ok": 19,
+          "excel_error": 1
+        },
+        "normal": 19,
+        "same_normal": 19,
+        "agreed": 19
+      }
+    },
+    "controls": {
+      "n": 28,
+      "d": 29,
+      "rate": 0.9655172413793104
+    }
+  }
+}

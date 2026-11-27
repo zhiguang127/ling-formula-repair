@@ -1,0 +1,325 @@
+{
+  "metrics": {
+    "exact_match": {
+      "n": 0,
+      "d": 3,
+      "rate": 0.0
+    },
+    "execution_success_rate": {
+      "n": 3,
+      "d": 3,
+      "rate": 1.0
+    },
+    "execution_accuracy": {
+      "n": 1,
+      "d": 3,
+      "rate": 0.3333333333333333
+    },
+    "multi_test_execution_accuracy": {
+      "n": 0,
+      "d": 3,
+      "rate": 0.0
+    },
+    "execution_coverage": {
+      "n": 3,
+      "d": 3,
+      "rate": 1.0
+    },
+    "fixed_panel_success_lower_bound": {
+      "n": 3,
+      "d": 3,
+      "rate": 1.0
+    },
+    "fixed_panel_accuracy_lower_bound": {
+      "n": 1,
+      "d": 3,
+      "rate": 0.3333333333333333
+    },
+    "fixed_panel_accuracy_upper_bound": {
+      "n": 1,
+      "d": 3,
+      "rate": 0.3333333333333333
+    },
+    "fixed_panel_multi_lower_bound": {
+      "n": 0,
+      "d": 3,
+      "rate": 0.0
+    },
+    "fixed_panel_multi_upper_bound": {
+      "n": 0,
+      "d": 3,
+      "rate": 0.0
+    },
+    "per_error_accuracy": {
+      "silent_aggregate": {
+        "n": 1,
+        "d": 1,
+        "rate": 1.0
+      },
+      "silent_condition": {
+        "n": 0,
+        "d": 1,
+        "rate": 0.0
+      },
+      "silent_range": {
+        "n": 0,
+        "d": 1,
+        "rate": 0.0
+      }
+    },
+    "gold_ineligible": 0,
+    "missing_predictions": 0,
+    "unevaluated_predictions": 0
+  },
+  "rows": [
+    {
+      "id": "silent:valid:132:0",
+      "error": "silent_range",
+      "prediction": "=SUM(FILTER(E3:E12, C2:C11=87))",
+      "reference": "=SUM(FILTER(E2:E11, C2:C11=87))",
+      "runs": [
+        {
+          "table_sha256": "df9cdcccacf34754041f1433a5f9f01155cb338f47a86e4d7d2c5f0162ad510e",
+          "gold": {
+            "status": "ok",
+            "value": 39,
+            "error_type": null,
+            "elapsed_ms": 178.307,
+            "engine_ms": 2.303,
+            "table_loaded": true,
+            "detail": "",
+            "unsupported": [],
+            "engine": "HyperFormula 3.5.0"
+          },
+          "pred": {
+            "status": "ok",
+            "value": 12,
+            "error_type": null,
+            "elapsed_ms": 174.603,
+            "engine_ms": 2.175,
+            "table_loaded": true,
+            "detail": "",
+            "unsupported": [],
+            "engine": "HyperFormula 3.5.0"
+          }
+        },
+        {
+          "table_sha256": "4933245f1e3d10c2a4d44d99c4beae61f8cc19b886e81ee4ec93be9597a81a87",
+          "gold": {
+            "status": "ok",
+            "value": 41,
+            "error_type": null,
+            "elapsed_ms": 173.172,
+            "engine_ms": 2.062,
+            "table_loaded": true,
+            "detail": "",
+            "unsupported": [],
+            "engine": "HyperFormula 3.5.0"
+          },
+          "pred": {
+            "status": "ok",
+            "value": 12,
+            "error_type": null,
+            "elapsed_ms": 172.667,
+            "engine_ms": 2.096,
+            "table_loaded": true,
+            "detail": "",
+            "unsupported": [],
+            "engine": "HyperFormula 3.5.0"
+          }
+        },
+        {
+          "table_sha256": "7363a42427ab49baa6f136614e2bfaebb70f3dc9aaa6838d9a283f233113f6ec",
+          "gold": {
+            "status": "ok",
+            "value": 35,
+            "error_type": null,
+            "elapsed_ms": 172.243,
+            "engine_ms": 2.32,
+            "table_loaded": true,
+            "detail": "",
+            "unsupported": [],
+            "engine": "HyperFormula 3.5.0"
+          },
+          "pred": {
+            "status": "ok",
+            "value": 18,
+            "error_type": null,
+            "elapsed_ms": 172.957,
+            "engine_ms": 2.273,
+            "table_loaded": true,
+            "detail": "",
+            "unsupported": [],
+            "engine": "HyperFormula 3.5.0"
+          }
+        }
+      ]
+    },
+    {
+      "id": "silent:valid:53:4",
+      "error": "silent_condition",
+      "prediction": "=MIN(FILTER(D2:D7, B2:B7=92.3))",
+      "reference": "=MIN(FILTER(D2:D7, B2:B7=94.9))",
+      "runs": [
+        {
+          "table_sha256": "aea9f010b10c56f070aff094e46db5fd57d520797bedf8c69720e1055ee02c40",
+          "gold": {
+            "status": "ok",
+            "value": 62,
+            "error_type": null,
+            "elapsed_ms": 182.015,
+            "engine_ms": 2.128,
+            "table_loaded": true,
+            "detail": "",
+            "unsupported": [],
+            "engine": "HyperFormula 3.5.0"
+          },
+          "pred": {
+            "status": "ok",
+            "value": 170,
+            "error_type": null,
+            "elapsed_ms": 182.696,
+            "engine_ms": 2.478,
+            "table_loaded": true,
+            "detail": "",
+            "unsupported": [],
+            "engine": "HyperFormula 3.5.0"
+          }
+        },
+        {
+          "table_sha256": "57a1a0e0fbfc5a760ded2502a4af5d2890d78d2f209f36e1b168e70f6c54a08a",
+          "gold": {
+            "status": "ok",
+            "value": 75,
+            "error_type": null,
+            "elapsed_ms": 181.639,
+            "engine_ms": 2.253,
+            "table_loaded": true,
+            "detail": "",
+            "unsupported": [],
+            "engine": "HyperFormula 3.5.0"
+          },
+          "pred": {
+            "status": "ok",
+            "value": 170,
+            "error_type": null,
+            "elapsed_ms": 195.819,
+            "engine_ms": 4.101,
+            "table_loaded": true,
+            "detail": "",
+            "unsupported": [],
+            "engine": "HyperFormula 3.5.0"
+          }
+        },
+        {
+          "table_sha256": "2c83060ba991a03b6270d624f89f6d028c3bd7782256a0fb73376196e13612ae",
+          "gold": {
+            "status": "ok",
+            "value": 85,
+            "error_type": null,
+            "elapsed_ms": 197.205,
+            "engine_ms": 3.109,
+            "table_loaded": true,
+            "detail": "",
+            "unsupported": [],
+            "engine": "HyperFormula 3.5.0"
+          },
+          "pred": {
+            "status": "ok",
+            "value": 120,
+            "error_type": null,
+            "elapsed_ms": 208.364,
+            "engine_ms": 2.511,
+            "table_loaded": true,
+            "detail": "",
+            "unsupported": [],
+            "engine": "HyperFormula 3.5.0"
+          }
+        }
+      ]
+    },
+    {
+      "id": "silent:valid:384:2",
+      "error": "silent_aggregate",
+      "prediction": "=MIN(FILTER(F2:F10, E2:E10=23))",
+      "reference": "=MAX(FILTER(F2:F10, E2:E10=23))",
+      "runs": [
+        {
+          "table_sha256": "584efb10c48fe2ad72ade33b9467cf2036650929307ec6df28ac9eb7d7b3c4c2",
+          "gold": {
+            "status": "ok",
+            "value": 99000,
+            "error_type": null,
+            "elapsed_ms": 198.887,
+            "engine_ms": 2.417,
+            "table_loaded": true,
+            "detail": "",
+            "unsupported": [],
+            "engine": "HyperFormula 3.5.0"
+          },
+          "pred": {
+            "status": "ok",
+            "value": 99000,
+            "error_type": null,
+            "elapsed_ms": 202.786,
+            "engine_ms": 3.453,
+            "table_loaded": true,
+            "detail": "",
+            "unsupported": [],
+            "engine": "HyperFormula 3.5.0"
+          }
+        },
+        {
+          "table_sha256": "271813778e211fd98c17189f0e18f8c1009ddd9c4895b839c2d4151410419ac2",
+          "gold": {
+            "status": "ok",
+            "value": 100000,
+            "error_type": null,
+            "elapsed_ms": 209.401,
+            "engine_ms": 3.289,
+            "table_loaded": true,
+            "detail": "",
+            "unsupported": [],
+            "engine": "HyperFormula 3.5.0"
+          },
+          "pred": {
+            "status": "ok",
+            "value": 99000,
+            "error_type": null,
+            "elapsed_ms": 196.313,
+            "engine_ms": 4.165,
+            "table_loaded": true,
+            "detail": "",
+            "unsupported": [],
+            "engine": "HyperFormula 3.5.0"
+          }
+        },
+        {
+          "table_sha256": "91895eb78d7c6f174bb19095eebe52750e63ca69e689d26b105fe3181c04b449",
+          "gold": {
+            "status": "ok",
+            "value": 99000,
+            "error_type": null,
+            "elapsed_ms": 199.32,
+            "engine_ms": 2.297,
+            "table_loaded": true,
+            "detail": "",
+            "unsupported": [],
+            "engine": "HyperFormula 3.5.0"
+          },
+          "pred": {
+            "status": "ok",
+            "value": 97000,
+            "error_type": null,
+            "elapsed_ms": 199.751,
+            "engine_ms": 2.284,
+            "table_loaded": true,
+            "detail": "",
+            "unsupported": [],
+            "engine": "HyperFormula 3.5.0"
+          }
+        }
+      ]
+    }
+  ]
+}
