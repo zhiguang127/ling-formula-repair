@@ -1,0 +1,7210 @@
+{
+  "engine": "Excel 16.0 build 17932.0",
+  "total_checked_executions": 840,
+  "candidate_disagreements": 0,
+  "final_cases": 120,
+  "final_executions": 720,
+  "final_agreed": 720,
+  "rows": [
+    {
+      "id": "silent:test:1136:2:0:gold",
+      "hf_value": 80,
+      "excel": {
+        "status": "ok",
+        "value": 80.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1136:2:0:bad",
+      "hf_value": 80,
+      "excel": {
+        "status": "ok",
+        "value": 80.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1136:2:1:gold",
+      "hf_value": 80,
+      "excel": {
+        "status": "ok",
+        "value": 80.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1136:2:1:bad",
+      "hf_value": 90,
+      "excel": {
+        "status": "ok",
+        "value": 90.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1136:2:2:gold",
+      "hf_value": 76,
+      "excel": {
+        "status": "ok",
+        "value": 76.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1136:2:2:bad",
+      "hf_value": 103,
+      "excel": {
+        "status": "ok",
+        "value": 103.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:383:1:0:gold",
+      "hf_value": 9300,
+      "excel": {
+        "status": "ok",
+        "value": 9300.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:383:1:0:bad",
+      "hf_value": 9300,
+      "excel": {
+        "status": "ok",
+        "value": 9300.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:383:1:1:gold",
+      "hf_value": 10416,
+      "excel": {
+        "status": "ok",
+        "value": 10416.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:383:1:1:bad",
+      "hf_value": 9300,
+      "excel": {
+        "status": "ok",
+        "value": 9300.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:383:1:2:gold",
+      "hf_value": 11628,
+      "excel": {
+        "status": "ok",
+        "value": 11628.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:383:1:2:bad",
+      "hf_value": 3488,
+      "excel": {
+        "status": "ok",
+        "value": 3488.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:2483:5:0:gold",
+      "hf_value": 4,
+      "excel": {
+        "status": "ok",
+        "value": 4.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:2483:5:0:bad",
+      "hf_value": 4,
+      "excel": {
+        "status": "ok",
+        "value": 4.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:2483:5:1:gold",
+      "hf_value": 4,
+      "excel": {
+        "status": "ok",
+        "value": 4.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:2483:5:1:bad",
+      "hf_value": 5,
+      "excel": {
+        "status": "ok",
+        "value": 5.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:2483:5:2:gold",
+      "hf_value": 8,
+      "excel": {
+        "status": "ok",
+        "value": 8.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:2483:5:2:bad",
+      "hf_value": 12,
+      "excel": {
+        "status": "ok",
+        "value": 12.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:25:1:0:gold",
+      "hf_value": 229,
+      "excel": {
+        "status": "ok",
+        "value": 229.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:25:1:0:bad",
+      "hf_value": 229,
+      "excel": {
+        "status": "ok",
+        "value": 229.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:25:1:1:gold",
+      "hf_value": 229,
+      "excel": {
+        "status": "ok",
+        "value": 229.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:25:1:1:bad",
+      "hf_value": 256,
+      "excel": {
+        "status": "ok",
+        "value": 256.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:25:1:2:gold",
+      "hf_value": 223,
+      "excel": {
+        "status": "ok",
+        "value": 223.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:25:1:2:bad",
+      "hf_value": 289,
+      "excel": {
+        "status": "ok",
+        "value": 289.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:332:0:0:gold",
+      "hf_value": 5,
+      "excel": {
+        "status": "ok",
+        "value": 5.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:332:0:0:bad",
+      "hf_value": 5,
+      "excel": {
+        "status": "ok",
+        "value": 5.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:332:0:1:gold",
+      "hf_value": 6,
+      "excel": {
+        "status": "ok",
+        "value": 6.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:332:0:1:bad",
+      "hf_value": 5,
+      "excel": {
+        "status": "ok",
+        "value": 5.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:332:0:2:gold",
+      "hf_value": 9,
+      "excel": {
+        "status": "ok",
+        "value": 9.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:332:0:2:bad",
+      "hf_value": 2,
+      "excel": {
+        "status": "ok",
+        "value": 2.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:761:0:0:gold",
+      "hf_value": 1,
+      "excel": {
+        "status": "ok",
+        "value": 1.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:761:0:0:bad",
+      "hf_value": 1,
+      "excel": {
+        "status": "ok",
+        "value": 1.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:761:0:1:gold",
+      "hf_value": 2,
+      "excel": {
+        "status": "ok",
+        "value": 2.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:761:0:1:bad",
+      "hf_value": 1,
+      "excel": {
+        "status": "ok",
+        "value": 1.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:761:0:2:gold",
+      "hf_value": 5,
+      "excel": {
+        "status": "ok",
+        "value": 5.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:761:0:2:bad",
+      "hf_value": 2,
+      "excel": {
+        "status": "ok",
+        "value": 2.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:86:1:0:gold",
+      "hf_value": 2,
+      "excel": {
+        "status": "ok",
+        "value": 2.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:86:1:0:bad",
+      "hf_value": 2,
+      "excel": {
+        "status": "ok",
+        "value": 2.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:86:1:1:gold",
+      "hf_value": 5,
+      "excel": {
+        "status": "ok",
+        "value": 5.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:86:1:1:bad",
+      "hf_value": 2.5,
+      "excel": {
+        "status": "ok",
+        "value": 2.5,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:86:1:2:gold",
+      "hf_value": 16,
+      "excel": {
+        "status": "ok",
+        "value": 16.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:86:1:2:bad",
+      "hf_value": 8,
+      "excel": {
+        "status": "ok",
+        "value": 8.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:626:3:0:gold",
+      "hf_value": 2,
+      "excel": {
+        "status": "ok",
+        "value": 2.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:626:3:0:bad",
+      "hf_value": 2,
+      "excel": {
+        "status": "ok",
+        "value": 2.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:626:3:1:gold",
+      "hf_value": 2,
+      "excel": {
+        "status": "ok",
+        "value": 2.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:626:3:1:bad",
+      "hf_value": 3,
+      "excel": {
+        "status": "ok",
+        "value": 3.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:626:3:2:gold",
+      "hf_value": 0,
+      "excel": {
+        "status": "ok",
+        "value": 0.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:626:3:2:bad",
+      "hf_value": 6,
+      "excel": {
+        "status": "ok",
+        "value": 6.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:2210:1:0:gold",
+      "hf_value": 3,
+      "excel": {
+        "status": "ok",
+        "value": 3.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:2210:1:0:bad",
+      "hf_value": 3,
+      "excel": {
+        "status": "ok",
+        "value": 3.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:2210:1:1:gold",
+      "hf_value": 4,
+      "excel": {
+        "status": "ok",
+        "value": 4.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:2210:1:1:bad",
+      "hf_value": 3,
+      "excel": {
+        "status": "ok",
+        "value": 3.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:2210:1:2:gold",
+      "hf_value": 7,
+      "excel": {
+        "status": "ok",
+        "value": 7.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:2210:1:2:bad",
+      "hf_value": 2,
+      "excel": {
+        "status": "ok",
+        "value": 2.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1555:3:0:gold",
+      "hf_value": 4,
+      "excel": {
+        "status": "ok",
+        "value": 4.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1555:3:0:bad",
+      "hf_value": 4,
+      "excel": {
+        "status": "ok",
+        "value": 4.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1555:3:1:gold",
+      "hf_value": 4,
+      "excel": {
+        "status": "ok",
+        "value": 4.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1555:3:1:bad",
+      "hf_value": 5,
+      "excel": {
+        "status": "ok",
+        "value": 5.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1555:3:2:gold",
+      "hf_value": 2,
+      "excel": {
+        "status": "ok",
+        "value": 2.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1555:3:2:bad",
+      "hf_value": 8,
+      "excel": {
+        "status": "ok",
+        "value": 8.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:2472:0:0:gold",
+      "hf_value": 1999,
+      "excel": {
+        "status": "ok",
+        "value": 1999.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:2472:0:0:bad",
+      "hf_value": 1999,
+      "excel": {
+        "status": "ok",
+        "value": 1999.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:2472:0:1:gold",
+      "hf_value": 2239,
+      "excel": {
+        "status": "ok",
+        "value": 2239.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:2472:0:1:bad",
+      "hf_value": 1999,
+      "excel": {
+        "status": "ok",
+        "value": 1999.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:2472:0:2:gold",
+      "hf_value": 2502,
+      "excel": {
+        "status": "ok",
+        "value": 2502.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:2472:0:2:bad",
+      "hf_value": 2001,
+      "excel": {
+        "status": "ok",
+        "value": 2001.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:891:3:0:gold",
+      "hf_value": 2007,
+      "excel": {
+        "status": "ok",
+        "value": 2007.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:891:3:0:bad",
+      "hf_value": 2007,
+      "excel": {
+        "status": "ok",
+        "value": 2007.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:891:3:1:gold",
+      "hf_value": 2248,
+      "excel": {
+        "status": "ok",
+        "value": 2248.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:891:3:1:bad",
+      "hf_value": 2007,
+      "excel": {
+        "status": "ok",
+        "value": 2007.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:891:3:2:gold",
+      "hf_value": 2512,
+      "excel": {
+        "status": "ok",
+        "value": 2512.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:891:3:2:bad",
+      "hf_value": 2006,
+      "excel": {
+        "status": "ok",
+        "value": 2006.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:2744:3:0:gold",
+      "hf_value": 1986,
+      "excel": {
+        "status": "ok",
+        "value": 1986.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:2744:3:0:bad",
+      "hf_value": 1986,
+      "excel": {
+        "status": "ok",
+        "value": 1986.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:2744:3:1:gold",
+      "hf_value": 1986,
+      "excel": {
+        "status": "ok",
+        "value": 1986.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:2744:3:1:bad",
+      "hf_value": 2224,
+      "excel": {
+        "status": "ok",
+        "value": 2224.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:2744:3:2:gold",
+      "hf_value": 1978,
+      "excel": {
+        "status": "ok",
+        "value": 1978.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:2744:3:2:bad",
+      "hf_value": 2485,
+      "excel": {
+        "status": "ok",
+        "value": 2485.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:325:1:0:gold",
+      "hf_value": 1928,
+      "excel": {
+        "status": "ok",
+        "value": 1928.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:325:1:0:bad",
+      "hf_value": 1928,
+      "excel": {
+        "status": "ok",
+        "value": 1928.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:325:1:1:gold",
+      "hf_value": 1928,
+      "excel": {
+        "status": "ok",
+        "value": 1928.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:325:1:1:bad",
+      "hf_value": 2159,
+      "excel": {
+        "status": "ok",
+        "value": 2159.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:325:1:2:gold",
+      "hf_value": 1920,
+      "excel": {
+        "status": "ok",
+        "value": 1920.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:325:1:2:bad",
+      "hf_value": 2413,
+      "excel": {
+        "status": "ok",
+        "value": 2413.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:2036:1:0:gold",
+      "hf_value": 150,
+      "excel": {
+        "status": "ok",
+        "value": 150.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:2036:1:0:bad",
+      "hf_value": 150,
+      "excel": {
+        "status": "ok",
+        "value": 150.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:2036:1:1:gold",
+      "hf_value": 168,
+      "excel": {
+        "status": "ok",
+        "value": 168.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:2036:1:1:bad",
+      "hf_value": 150,
+      "excel": {
+        "status": "ok",
+        "value": 150.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:2036:1:2:gold",
+      "hf_value": 191,
+      "excel": {
+        "status": "ok",
+        "value": 191.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:2036:1:2:bad",
+      "hf_value": 174,
+      "excel": {
+        "status": "ok",
+        "value": 174.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:998:1:0:gold",
+      "hf_value": 2,
+      "excel": {
+        "status": "ok",
+        "value": 2.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:998:1:0:bad",
+      "hf_value": 2,
+      "excel": {
+        "status": "ok",
+        "value": 2.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:998:1:1:gold",
+      "hf_value": 2,
+      "excel": {
+        "status": "ok",
+        "value": 2.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:998:1:1:bad",
+      "hf_value": 3,
+      "excel": {
+        "status": "ok",
+        "value": 3.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:998:1:2:gold",
+      "hf_value": 3,
+      "excel": {
+        "status": "ok",
+        "value": 3.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:998:1:2:bad",
+      "hf_value": 6,
+      "excel": {
+        "status": "ok",
+        "value": 6.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1322:1:0:gold",
+      "hf_value": 2010,
+      "excel": {
+        "status": "ok",
+        "value": 2010.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1322:1:0:bad",
+      "hf_value": 2010,
+      "excel": {
+        "status": "ok",
+        "value": 2010.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1322:1:1:gold",
+      "hf_value": 2010,
+      "excel": {
+        "status": "ok",
+        "value": 2010.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1322:1:1:bad",
+      "hf_value": 2251,
+      "excel": {
+        "status": "ok",
+        "value": 2251.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1322:1:2:gold",
+      "hf_value": 2012,
+      "excel": {
+        "status": "ok",
+        "value": 2012.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1322:1:2:bad",
+      "hf_value": 2515,
+      "excel": {
+        "status": "ok",
+        "value": 2515.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1149:0:0:gold",
+      "hf_value": 7,
+      "excel": {
+        "status": "ok",
+        "value": 7.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1149:0:0:bad",
+      "hf_value": 7,
+      "excel": {
+        "status": "ok",
+        "value": 7.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1149:0:1:gold",
+      "hf_value": 7.5,
+      "excel": {
+        "status": "ok",
+        "value": 7.5,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1149:0:1:bad",
+      "hf_value": 15,
+      "excel": {
+        "status": "ok",
+        "value": 15.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1149:0:2:gold",
+      "hf_value": 6.5,
+      "excel": {
+        "status": "ok",
+        "value": 6.5,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1149:0:2:bad",
+      "hf_value": 13,
+      "excel": {
+        "status": "ok",
+        "value": 13.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:841:1:0:gold",
+      "hf_value": 23,
+      "excel": {
+        "status": "ok",
+        "value": 23.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:841:1:0:bad",
+      "hf_value": 23,
+      "excel": {
+        "status": "ok",
+        "value": 23.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:841:1:1:gold",
+      "hf_value": 26,
+      "excel": {
+        "status": "ok",
+        "value": 26.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:841:1:1:bad",
+      "hf_value": 23,
+      "excel": {
+        "status": "ok",
+        "value": 23.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:841:1:2:gold",
+      "hf_value": 32,
+      "excel": {
+        "status": "ok",
+        "value": 32.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:841:1:2:bad",
+      "hf_value": 22,
+      "excel": {
+        "status": "ok",
+        "value": 22.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1801:0:0:gold",
+      "hf_value": 2012,
+      "excel": {
+        "status": "ok",
+        "value": 2012.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1801:0:0:bad",
+      "hf_value": 2012,
+      "excel": {
+        "status": "ok",
+        "value": 2012.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1801:0:1:gold",
+      "hf_value": 2012,
+      "excel": {
+        "status": "ok",
+        "value": 2012.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1801:0:1:bad",
+      "hf_value": 2253,
+      "excel": {
+        "status": "ok",
+        "value": 2253.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1801:0:2:gold",
+      "hf_value": 2008,
+      "excel": {
+        "status": "ok",
+        "value": 2008.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1801:0:2:bad",
+      "hf_value": 2518,
+      "excel": {
+        "status": "ok",
+        "value": 2518.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1539:2:0:gold",
+      "hf_value": 258,
+      "excel": {
+        "status": "ok",
+        "value": 258.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1539:2:0:bad",
+      "hf_value": 258,
+      "excel": {
+        "status": "ok",
+        "value": 258.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1539:2:1:gold",
+      "hf_value": 289,
+      "excel": {
+        "status": "ok",
+        "value": 289.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1539:2:1:bad",
+      "hf_value": 258,
+      "excel": {
+        "status": "ok",
+        "value": 258.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1539:2:2:gold",
+      "hf_value": 325,
+      "excel": {
+        "status": "ok",
+        "value": 325.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1539:2:2:bad",
+      "hf_value": 293,
+      "excel": {
+        "status": "ok",
+        "value": 293.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:313:1:0:gold",
+      "hf_value": 7,
+      "excel": {
+        "status": "ok",
+        "value": 7.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:313:1:0:bad",
+      "hf_value": 7,
+      "excel": {
+        "status": "ok",
+        "value": 7.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:313:1:1:gold",
+      "hf_value": 8,
+      "excel": {
+        "status": "ok",
+        "value": 8.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:313:1:1:bad",
+      "hf_value": 7,
+      "excel": {
+        "status": "ok",
+        "value": 7.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:313:1:2:gold",
+      "hf_value": 12,
+      "excel": {
+        "status": "ok",
+        "value": 12.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:313:1:2:bad",
+      "hf_value": 2,
+      "excel": {
+        "status": "ok",
+        "value": 2.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:349:0:0:gold",
+      "hf_value": 2,
+      "excel": {
+        "status": "ok",
+        "value": 2.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:349:0:0:bad",
+      "hf_value": 2,
+      "excel": {
+        "status": "ok",
+        "value": 2.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:349:0:1:gold",
+      "hf_value": 3,
+      "excel": {
+        "status": "ok",
+        "value": 3.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:349:0:1:bad",
+      "hf_value": 2,
+      "excel": {
+        "status": "ok",
+        "value": 2.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:349:0:2:gold",
+      "hf_value": 6,
+      "excel": {
+        "status": "ok",
+        "value": 6.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:349:0:2:bad",
+      "hf_value": 3,
+      "excel": {
+        "status": "ok",
+        "value": 3.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:774:0:0:gold",
+      "hf_value": 17,
+      "excel": {
+        "status": "ok",
+        "value": 17.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:774:0:0:bad",
+      "hf_value": 17,
+      "excel": {
+        "status": "ok",
+        "value": 17.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:774:0:1:gold",
+      "hf_value": 19,
+      "excel": {
+        "status": "ok",
+        "value": 19.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:774:0:1:bad",
+      "hf_value": 17,
+      "excel": {
+        "status": "ok",
+        "value": 17.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:774:0:2:gold",
+      "hf_value": 24,
+      "excel": {
+        "status": "ok",
+        "value": 24.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:774:0:2:bad",
+      "hf_value": 3,
+      "excel": {
+        "status": "ok",
+        "value": 3.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:2684:2:0:gold",
+      "hf_value": 2,
+      "excel": {
+        "status": "ok",
+        "value": 2.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:2684:2:0:bad",
+      "hf_value": 2,
+      "excel": {
+        "status": "ok",
+        "value": 2.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:2684:2:1:gold",
+      "hf_value": 3,
+      "excel": {
+        "status": "ok",
+        "value": 3.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:2684:2:1:bad",
+      "hf_value": 2,
+      "excel": {
+        "status": "ok",
+        "value": 2.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:2684:2:2:gold",
+      "hf_value": 6,
+      "excel": {
+        "status": "ok",
+        "value": 6.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:2684:2:2:bad",
+      "hf_value": 3,
+      "excel": {
+        "status": "ok",
+        "value": 3.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:290:0:0:gold",
+      "hf_value": 19,
+      "excel": {
+        "status": "ok",
+        "value": 19.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:290:0:0:bad",
+      "hf_value": 19,
+      "excel": {
+        "status": "ok",
+        "value": 19.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:290:0:1:gold",
+      "hf_value": 40,
+      "excel": {
+        "status": "ok",
+        "value": 40.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:290:0:1:bad",
+      "hf_value": 20,
+      "excel": {
+        "status": "ok",
+        "value": 20.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:290:0:2:gold",
+      "hf_value": 59,
+      "excel": {
+        "status": "ok",
+        "value": 59.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:290:0:2:bad",
+      "hf_value": 29.5,
+      "excel": {
+        "status": "ok",
+        "value": 29.5,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:2477:3:0:gold",
+      "hf_value": 19340,
+      "excel": {
+        "status": "ok",
+        "value": 19340.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:2477:3:0:bad",
+      "hf_value": 19340,
+      "excel": {
+        "status": "ok",
+        "value": 19340.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:2477:3:1:gold",
+      "hf_value": 19340,
+      "excel": {
+        "status": "ok",
+        "value": 19340.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:2477:3:1:bad",
+      "hf_value": 21661,
+      "excel": {
+        "status": "ok",
+        "value": 21661.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:2477:3:2:gold",
+      "hf_value": 22841,
+      "excel": {
+        "status": "ok",
+        "value": 22841.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:2477:3:2:bad",
+      "hf_value": 24178,
+      "excel": {
+        "status": "ok",
+        "value": 24178.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1141:2:0:gold",
+      "hf_value": 2.04,
+      "excel": {
+        "status": "ok",
+        "value": 2.04,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1141:2:0:bad",
+      "hf_value": 2.04,
+      "excel": {
+        "status": "ok",
+        "value": 2.04,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1141:2:1:gold",
+      "hf_value": 2.04,
+      "excel": {
+        "status": "ok",
+        "value": 2.04,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1141:2:1:bad",
+      "hf_value": 2.54,
+      "excel": {
+        "status": "ok",
+        "value": 2.54,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1141:2:2:gold",
+      "hf_value": 1.83,
+      "excel": {
+        "status": "ok",
+        "value": 1.83,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1141:2:2:bad",
+      "hf_value": 2.65,
+      "excel": {
+        "status": "ok",
+        "value": 2.65,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1696:0:0:gold",
+      "hf_value": 8,
+      "excel": {
+        "status": "ok",
+        "value": 8.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1696:0:0:bad",
+      "hf_value": 8,
+      "excel": {
+        "status": "ok",
+        "value": 8.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1696:0:1:gold",
+      "hf_value": 8,
+      "excel": {
+        "status": "ok",
+        "value": 8.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1696:0:1:bad",
+      "hf_value": 9.2,
+      "excel": {
+        "status": "ok",
+        "value": 9.2,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1696:0:2:gold",
+      "hf_value": 10.4,
+      "excel": {
+        "status": "ok",
+        "value": 10.4,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1696:0:2:bad",
+      "hf_value": 111.1,
+      "excel": {
+        "status": "ok",
+        "value": 111.1,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:2520:3:0:gold",
+      "hf_value": 4,
+      "excel": {
+        "status": "ok",
+        "value": 4.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:2520:3:0:bad",
+      "hf_value": 4,
+      "excel": {
+        "status": "ok",
+        "value": 4.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:2520:3:1:gold",
+      "hf_value": 5,
+      "excel": {
+        "status": "ok",
+        "value": 5.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:2520:3:1:bad",
+      "hf_value": 4,
+      "excel": {
+        "status": "ok",
+        "value": 4.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:2520:3:2:gold",
+      "hf_value": 8,
+      "excel": {
+        "status": "ok",
+        "value": 8.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:2520:3:2:bad",
+      "hf_value": 2,
+      "excel": {
+        "status": "ok",
+        "value": 2.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1215:2:0:gold",
+      "hf_value": 105000,
+      "excel": {
+        "status": "ok",
+        "value": 105000.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1215:2:0:bad",
+      "hf_value": 32000,
+      "excel": {
+        "status": "ok",
+        "value": 32000.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1215:2:1:gold",
+      "hf_value": 117600,
+      "excel": {
+        "status": "ok",
+        "value": 117600.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1215:2:1:bad",
+      "hf_value": 32000,
+      "excel": {
+        "status": "ok",
+        "value": 32000.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1215:2:2:gold",
+      "hf_value": 131253,
+      "excel": {
+        "status": "ok",
+        "value": 131253.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1215:2:2:bad",
+      "hf_value": 32000,
+      "excel": {
+        "status": "ok",
+        "value": 32000.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1622:2:0:gold",
+      "hf_value": 326,
+      "excel": {
+        "status": "ok",
+        "value": 326.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1622:2:0:bad",
+      "hf_value": 725,
+      "excel": {
+        "status": "ok",
+        "value": 725.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1622:2:1:gold",
+      "hf_value": 365,
+      "excel": {
+        "status": "ok",
+        "value": 365.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1622:2:1:bad",
+      "hf_value": 725,
+      "excel": {
+        "status": "ok",
+        "value": 725.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1622:2:2:gold",
+      "hf_value": 411,
+      "excel": {
+        "status": "ok",
+        "value": 411.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1622:2:2:bad",
+      "hf_value": 725,
+      "excel": {
+        "status": "ok",
+        "value": 725.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1189:1:0:gold",
+      "hf_value": 4,
+      "excel": {
+        "status": "ok",
+        "value": 4.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1189:1:0:bad",
+      "hf_value": 2,
+      "excel": {
+        "status": "ok",
+        "value": 2.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1189:1:1:gold",
+      "hf_value": 5,
+      "excel": {
+        "status": "ok",
+        "value": 5.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1189:1:1:bad",
+      "hf_value": 2,
+      "excel": {
+        "status": "ok",
+        "value": 2.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1189:1:2:gold",
+      "hf_value": 8,
+      "excel": {
+        "status": "ok",
+        "value": 8.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1189:1:2:bad",
+      "hf_value": 2,
+      "excel": {
+        "status": "ok",
+        "value": 2.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:440:1:0:gold",
+      "hf_value": 21168,
+      "excel": {
+        "status": "ok",
+        "value": 21168.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:440:1:0:bad",
+      "hf_value": 15239,
+      "excel": {
+        "status": "ok",
+        "value": 15239.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:440:1:1:gold",
+      "hf_value": 23708,
+      "excel": {
+        "status": "ok",
+        "value": 23708.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:440:1:1:bad",
+      "hf_value": 15239,
+      "excel": {
+        "status": "ok",
+        "value": 15239.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:440:1:2:gold",
+      "hf_value": 26463,
+      "excel": {
+        "status": "ok",
+        "value": 26463.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:440:1:2:bad",
+      "hf_value": 15239,
+      "excel": {
+        "status": "ok",
+        "value": 15239.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:2040:0:0:gold",
+      "hf_value": 4,
+      "excel": {
+        "status": "ok",
+        "value": 4.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:2040:0:0:bad",
+      "hf_value": 3,
+      "excel": {
+        "status": "ok",
+        "value": 3.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:2040:0:1:gold",
+      "hf_value": 5,
+      "excel": {
+        "status": "ok",
+        "value": 5.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:2040:0:1:bad",
+      "hf_value": 3,
+      "excel": {
+        "status": "ok",
+        "value": 3.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:2040:0:2:gold",
+      "hf_value": 8,
+      "excel": {
+        "status": "ok",
+        "value": 8.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:2040:0:2:bad",
+      "hf_value": 3,
+      "excel": {
+        "status": "ok",
+        "value": 3.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1707:1:0:gold",
+      "hf_value": 4.73,
+      "excel": {
+        "status": "ok",
+        "value": 4.73,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1707:1:0:bad",
+      "hf_value": 19,
+      "excel": {
+        "status": "ok",
+        "value": 18.999999999999996,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1707:1:1:gold",
+      "hf_value": 5.44,
+      "excel": {
+        "status": "ok",
+        "value": 5.44,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1707:1:1:bad",
+      "hf_value": 19,
+      "excel": {
+        "status": "ok",
+        "value": 18.999999999999996,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1707:1:2:gold",
+      "hf_value": 6.15,
+      "excel": {
+        "status": "ok",
+        "value": 6.15,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1707:1:2:bad",
+      "hf_value": 19,
+      "excel": {
+        "status": "ok",
+        "value": 18.999999999999996,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1687:0:0:gold",
+      "hf_value": 12,
+      "excel": {
+        "status": "ok",
+        "value": 12.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1687:0:0:bad",
+      "hf_value": 8.7333333333,
+      "excel": {
+        "status": "ok",
+        "value": 8.733333333333333,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1687:0:1:gold",
+      "hf_value": 13,
+      "excel": {
+        "status": "ok",
+        "value": 13.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1687:0:1:bad",
+      "hf_value": 8.7333333333,
+      "excel": {
+        "status": "ok",
+        "value": 8.733333333333333,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1687:0:2:gold",
+      "hf_value": 18,
+      "excel": {
+        "status": "ok",
+        "value": 18.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1687:0:2:bad",
+      "hf_value": 8.7333333333,
+      "excel": {
+        "status": "ok",
+        "value": 8.733333333333333,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:2045:0:0:gold",
+      "hf_value": 0,
+      "excel": {
+        "status": "ok",
+        "value": 0.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:2045:0:0:bad",
+      "hf_value": 1,
+      "excel": {
+        "status": "ok",
+        "value": 1.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:2045:0:1:gold",
+      "hf_value": 1,
+      "excel": {
+        "status": "ok",
+        "value": 1.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:2045:0:1:bad",
+      "hf_value": 1,
+      "excel": {
+        "status": "ok",
+        "value": 1.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:2045:0:2:gold",
+      "hf_value": 4,
+      "excel": {
+        "status": "ok",
+        "value": 4.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:2045:0:2:bad",
+      "hf_value": 1,
+      "excel": {
+        "status": "ok",
+        "value": 1.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:660:1:0:gold",
+      "hf_value": 2,
+      "excel": {
+        "status": "ok",
+        "value": 2.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:660:1:0:bad",
+      "hf_value": 3,
+      "excel": {
+        "status": "ok",
+        "value": 3.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:660:1:1:gold",
+      "hf_value": 3,
+      "excel": {
+        "status": "ok",
+        "value": 3.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:660:1:1:bad",
+      "hf_value": 3,
+      "excel": {
+        "status": "ok",
+        "value": 3.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:660:1:2:gold",
+      "hf_value": 6,
+      "excel": {
+        "status": "ok",
+        "value": 6.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:660:1:2:bad",
+      "hf_value": 3,
+      "excel": {
+        "status": "ok",
+        "value": 3.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1604:0:0:gold",
+      "hf_value": 8,
+      "excel": {
+        "status": "ok",
+        "value": 8.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1604:0:0:bad",
+      "hf_value": 7,
+      "excel": {
+        "status": "ok",
+        "value": 7.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1604:0:1:gold",
+      "hf_value": 9,
+      "excel": {
+        "status": "ok",
+        "value": 9.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1604:0:1:bad",
+      "hf_value": 7,
+      "excel": {
+        "status": "ok",
+        "value": 7.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1604:0:2:gold",
+      "hf_value": 13,
+      "excel": {
+        "status": "ok",
+        "value": 13.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1604:0:2:bad",
+      "hf_value": 7,
+      "excel": {
+        "status": "ok",
+        "value": 7.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:2197:1:0:gold",
+      "hf_value": 1998,
+      "excel": {
+        "status": "ok",
+        "value": 1998.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:2197:1:0:bad",
+      "hf_value": 1994,
+      "excel": {
+        "status": "ok",
+        "value": 1994.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:2197:1:1:gold",
+      "hf_value": 2238,
+      "excel": {
+        "status": "ok",
+        "value": 2238.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:2197:1:1:bad",
+      "hf_value": 1994,
+      "excel": {
+        "status": "ok",
+        "value": 1994.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:2197:1:2:gold",
+      "hf_value": 2501,
+      "excel": {
+        "status": "ok",
+        "value": 2501.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:2197:1:2:bad",
+      "hf_value": 1994,
+      "excel": {
+        "status": "ok",
+        "value": 1994.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1343:0:0:gold",
+      "hf_value": 32,
+      "excel": {
+        "status": "ok",
+        "value": 32.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1343:0:0:bad",
+      "hf_value": 22,
+      "excel": {
+        "status": "ok",
+        "value": 22.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1343:0:1:gold",
+      "hf_value": 36,
+      "excel": {
+        "status": "ok",
+        "value": 36.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1343:0:1:bad",
+      "hf_value": 22,
+      "excel": {
+        "status": "ok",
+        "value": 22.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1343:0:2:gold",
+      "hf_value": 43,
+      "excel": {
+        "status": "ok",
+        "value": 43.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1343:0:2:bad",
+      "hf_value": 22,
+      "excel": {
+        "status": "ok",
+        "value": 22.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:2245:1:0:gold",
+      "hf_value": 2002,
+      "excel": {
+        "status": "ok",
+        "value": 2002.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:2245:1:0:bad",
+      "hf_value": 2008,
+      "excel": {
+        "status": "ok",
+        "value": 2008.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:2245:1:1:gold",
+      "hf_value": 2238,
+      "excel": {
+        "status": "ok",
+        "value": 2238.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:2245:1:1:bad",
+      "hf_value": 2008,
+      "excel": {
+        "status": "ok",
+        "value": 2008.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:2245:1:2:gold",
+      "hf_value": 2505,
+      "excel": {
+        "status": "ok",
+        "value": 2505.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:2245:1:2:bad",
+      "hf_value": 2008,
+      "excel": {
+        "status": "ok",
+        "value": 2008.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:2318:3:0:gold",
+      "hf_value": 2,
+      "excel": {
+        "status": "ok",
+        "value": 2.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:2318:3:0:bad",
+      "hf_value": 4,
+      "excel": {
+        "status": "ok",
+        "value": 4.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:2318:3:1:gold",
+      "hf_value": 3,
+      "excel": {
+        "status": "ok",
+        "value": 3.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:2318:3:1:bad",
+      "hf_value": 4,
+      "excel": {
+        "status": "ok",
+        "value": 4.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:2318:3:2:gold",
+      "hf_value": 6,
+      "excel": {
+        "status": "ok",
+        "value": 6.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:2318:3:2:bad",
+      "hf_value": 4,
+      "excel": {
+        "status": "ok",
+        "value": 4.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1916:1:0:gold",
+      "hf_value": 23,
+      "excel": {
+        "status": "ok",
+        "value": 23.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1916:1:0:bad",
+      "hf_value": 35,
+      "excel": {
+        "status": "ok",
+        "value": 35.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1916:1:1:gold",
+      "hf_value": 26,
+      "excel": {
+        "status": "ok",
+        "value": 26.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1916:1:1:bad",
+      "hf_value": 35,
+      "excel": {
+        "status": "ok",
+        "value": 35.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1916:1:2:gold",
+      "hf_value": 32,
+      "excel": {
+        "status": "ok",
+        "value": 32.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1916:1:2:bad",
+      "hf_value": 35,
+      "excel": {
+        "status": "ok",
+        "value": 35.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:222:4:0:gold",
+      "hf_value": 12,
+      "excel": {
+        "status": "ok",
+        "value": 12.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:222:4:0:bad",
+      "hf_value": 6,
+      "excel": {
+        "status": "ok",
+        "value": 6.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:222:4:1:gold",
+      "hf_value": 13,
+      "excel": {
+        "status": "ok",
+        "value": 13.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:222:4:1:bad",
+      "hf_value": 6,
+      "excel": {
+        "status": "ok",
+        "value": 6.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:222:4:2:gold",
+      "hf_value": 18,
+      "excel": {
+        "status": "ok",
+        "value": 18.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:222:4:2:bad",
+      "hf_value": 6,
+      "excel": {
+        "status": "ok",
+        "value": 6.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:205:1:0:gold",
+      "hf_value": 6,
+      "excel": {
+        "status": "ok",
+        "value": 6.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:205:1:0:bad",
+      "hf_value": 3,
+      "excel": {
+        "status": "ok",
+        "value": 3.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:205:1:1:gold",
+      "hf_value": 7,
+      "excel": {
+        "status": "ok",
+        "value": 7.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:205:1:1:bad",
+      "hf_value": 3,
+      "excel": {
+        "status": "ok",
+        "value": 3.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:205:1:2:gold",
+      "hf_value": 11,
+      "excel": {
+        "status": "ok",
+        "value": 11.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:205:1:2:bad",
+      "hf_value": 3,
+      "excel": {
+        "status": "ok",
+        "value": 3.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:115:2:0:gold",
+      "hf_value": 6,
+      "excel": {
+        "status": "ok",
+        "value": 6.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:115:2:0:bad",
+      "hf_value": 12,
+      "excel": {
+        "status": "ok",
+        "value": 12.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:115:2:1:gold",
+      "hf_value": 7,
+      "excel": {
+        "status": "ok",
+        "value": 7.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:115:2:1:bad",
+      "hf_value": 12,
+      "excel": {
+        "status": "ok",
+        "value": 12.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:115:2:2:gold",
+      "hf_value": 11,
+      "excel": {
+        "status": "ok",
+        "value": 11.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:115:2:2:bad",
+      "hf_value": 12,
+      "excel": {
+        "status": "ok",
+        "value": 12.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:513:1:0:gold",
+      "hf_value": 53.55,
+      "excel": {
+        "status": "ok",
+        "value": 53.55,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:513:1:0:bad",
+      "hf_value": 51.96,
+      "excel": {
+        "status": "ok",
+        "value": 51.96,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:513:1:1:gold",
+      "hf_value": 61.58,
+      "excel": {
+        "status": "ok",
+        "value": 61.58,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:513:1:1:bad",
+      "hf_value": 51.96,
+      "excel": {
+        "status": "ok",
+        "value": 51.96,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:513:1:2:gold",
+      "hf_value": 69.61,
+      "excel": {
+        "status": "ok",
+        "value": 69.61,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:513:1:2:bad",
+      "hf_value": 51.96,
+      "excel": {
+        "status": "ok",
+        "value": 51.96,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:2448:0:0:gold",
+      "hf_value": 1987,
+      "excel": {
+        "status": "ok",
+        "value": 1987.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:2448:0:0:bad",
+      "hf_value": 5970,
+      "excel": {
+        "status": "ok",
+        "value": 5970.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:2448:0:1:gold",
+      "hf_value": 2225,
+      "excel": {
+        "status": "ok",
+        "value": 2225.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:2448:0:1:bad",
+      "hf_value": 5970,
+      "excel": {
+        "status": "ok",
+        "value": 5970.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:2448:0:2:gold",
+      "hf_value": 2487,
+      "excel": {
+        "status": "ok",
+        "value": 2487.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:2448:0:2:bad",
+      "hf_value": 5970,
+      "excel": {
+        "status": "ok",
+        "value": 5970.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:467:0:0:gold",
+      "hf_value": 1208,
+      "excel": {
+        "status": "ok",
+        "value": 1208.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:467:0:0:bad",
+      "hf_value": 1594,
+      "excel": {
+        "status": "ok",
+        "value": 1594.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:467:0:1:gold",
+      "hf_value": 1353,
+      "excel": {
+        "status": "ok",
+        "value": 1353.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:467:0:1:bad",
+      "hf_value": 1594,
+      "excel": {
+        "status": "ok",
+        "value": 1594.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:467:0:2:gold",
+      "hf_value": 1513,
+      "excel": {
+        "status": "ok",
+        "value": 1513.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:467:0:2:bad",
+      "hf_value": 1594,
+      "excel": {
+        "status": "ok",
+        "value": 1594.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:2093:5:0:gold",
+      "hf_value": 92,
+      "excel": {
+        "status": "ok",
+        "value": 92.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:2093:5:0:bad",
+      "hf_value": 86,
+      "excel": {
+        "status": "ok",
+        "value": 86.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:2093:5:1:gold",
+      "hf_value": 103,
+      "excel": {
+        "status": "ok",
+        "value": 103.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:2093:5:1:bad",
+      "hf_value": 86,
+      "excel": {
+        "status": "ok",
+        "value": 86.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:2093:5:2:gold",
+      "hf_value": 118,
+      "excel": {
+        "status": "ok",
+        "value": 118.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:2093:5:2:bad",
+      "hf_value": 86,
+      "excel": {
+        "status": "ok",
+        "value": 86.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1833:4:0:gold",
+      "hf_value": 1923,
+      "excel": {
+        "status": "ok",
+        "value": 1923.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1833:4:0:bad",
+      "hf_value": 1922,
+      "excel": {
+        "status": "ok",
+        "value": 1922.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1833:4:1:gold",
+      "hf_value": 2154,
+      "excel": {
+        "status": "ok",
+        "value": 2154.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1833:4:1:bad",
+      "hf_value": 1922,
+      "excel": {
+        "status": "ok",
+        "value": 1922.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1833:4:2:gold",
+      "hf_value": 2407,
+      "excel": {
+        "status": "ok",
+        "value": 2407.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1833:4:2:bad",
+      "hf_value": 1922,
+      "excel": {
+        "status": "ok",
+        "value": 1922.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:967:1:0:gold",
+      "hf_value": 6,
+      "excel": {
+        "status": "ok",
+        "value": 6.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:967:1:0:bad",
+      "hf_value": 3,
+      "excel": {
+        "status": "ok",
+        "value": 3.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:967:1:1:gold",
+      "hf_value": 7,
+      "excel": {
+        "status": "ok",
+        "value": 7.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:967:1:1:bad",
+      "hf_value": 3,
+      "excel": {
+        "status": "ok",
+        "value": 3.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:967:1:2:gold",
+      "hf_value": 11,
+      "excel": {
+        "status": "ok",
+        "value": 11.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:967:1:2:bad",
+      "hf_value": 3,
+      "excel": {
+        "status": "ok",
+        "value": 3.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:2451:3:0:gold",
+      "hf_value": 5,
+      "excel": {
+        "status": "ok",
+        "value": 5.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:2451:3:0:bad",
+      "hf_value": 4,
+      "excel": {
+        "status": "ok",
+        "value": 4.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:2451:3:1:gold",
+      "hf_value": 6,
+      "excel": {
+        "status": "ok",
+        "value": 6.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:2451:3:1:bad",
+      "hf_value": 4,
+      "excel": {
+        "status": "ok",
+        "value": 4.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:2451:3:2:gold",
+      "hf_value": 9,
+      "excel": {
+        "status": "ok",
+        "value": 9.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:2451:3:2:bad",
+      "hf_value": 4,
+      "excel": {
+        "status": "ok",
+        "value": 4.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:107:2:0:gold",
+      "hf_value": 19,
+      "excel": {
+        "status": "ok",
+        "value": 19.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:107:2:0:bad",
+      "hf_value": 15,
+      "excel": {
+        "status": "ok",
+        "value": 15.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:107:2:1:gold",
+      "hf_value": 21,
+      "excel": {
+        "status": "ok",
+        "value": 21.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:107:2:1:bad",
+      "hf_value": 15,
+      "excel": {
+        "status": "ok",
+        "value": 15.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:107:2:2:gold",
+      "hf_value": 27,
+      "excel": {
+        "status": "ok",
+        "value": 27.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:107:2:2:bad",
+      "hf_value": 15,
+      "excel": {
+        "status": "ok",
+        "value": 15.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:2412:2:0:gold",
+      "hf_value": 2008,
+      "excel": {
+        "status": "ok",
+        "value": 2008.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:2412:2:0:bad",
+      "hf_value": 2007,
+      "excel": {
+        "status": "ok",
+        "value": 2007.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:2412:2:1:gold",
+      "hf_value": 2249,
+      "excel": {
+        "status": "ok",
+        "value": 2249.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:2412:2:1:bad",
+      "hf_value": 2007,
+      "excel": {
+        "status": "ok",
+        "value": 2007.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:2412:2:2:gold",
+      "hf_value": 2513,
+      "excel": {
+        "status": "ok",
+        "value": 2513.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:2412:2:2:bad",
+      "hf_value": 2007,
+      "excel": {
+        "status": "ok",
+        "value": 2007.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:2193:0:0:gold",
+      "hf_value": 2012,
+      "excel": {
+        "status": "ok",
+        "value": 2012.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:2193:0:0:bad",
+      "hf_value": 2009,
+      "excel": {
+        "status": "ok",
+        "value": 2009.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:2193:0:1:gold",
+      "hf_value": 2253,
+      "excel": {
+        "status": "ok",
+        "value": 2253.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:2193:0:1:bad",
+      "hf_value": 2009,
+      "excel": {
+        "status": "ok",
+        "value": 2009.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:2193:0:2:gold",
+      "hf_value": 2518,
+      "excel": {
+        "status": "ok",
+        "value": 2518.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:2193:0:2:bad",
+      "hf_value": 2009,
+      "excel": {
+        "status": "ok",
+        "value": 2009.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1958:3:0:gold",
+      "hf_value": 574,
+      "excel": {
+        "status": "ok",
+        "value": 574.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1958:3:0:bad",
+      "hf_value": 580,
+      "excel": {
+        "status": "ok",
+        "value": 580.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1958:3:1:gold",
+      "hf_value": 643,
+      "excel": {
+        "status": "ok",
+        "value": 643.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1958:3:1:bad",
+      "hf_value": 580,
+      "excel": {
+        "status": "ok",
+        "value": 580.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1958:3:2:gold",
+      "hf_value": 721,
+      "excel": {
+        "status": "ok",
+        "value": 721.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1958:3:2:bad",
+      "hf_value": 580,
+      "excel": {
+        "status": "ok",
+        "value": 580.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1487:2:0:gold",
+      "hf_value": 1,
+      "excel": {
+        "status": "ok",
+        "value": 1.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1487:2:0:bad",
+      "hf_value": 0,
+      "excel": {
+        "status": "ok",
+        "value": 0.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1487:2:1:gold",
+      "hf_value": 2,
+      "excel": {
+        "status": "ok",
+        "value": 2.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1487:2:1:bad",
+      "hf_value": 0,
+      "excel": {
+        "status": "ok",
+        "value": 0.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1487:2:2:gold",
+      "hf_value": 5,
+      "excel": {
+        "status": "ok",
+        "value": 5.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1487:2:2:bad",
+      "hf_value": 0,
+      "excel": {
+        "status": "ok",
+        "value": 0.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:549:0:0:gold",
+      "hf_value": 13,
+      "excel": {
+        "status": "ok",
+        "value": 13.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:549:0:0:bad",
+      "hf_value": 13,
+      "excel": {
+        "status": "ok",
+        "value": 13.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:549:0:1:gold",
+      "hf_value": 2,
+      "excel": {
+        "status": "ok",
+        "value": 2.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:549:0:1:bad",
+      "hf_value": 13,
+      "excel": {
+        "status": "ok",
+        "value": 13.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:549:0:2:gold",
+      "hf_value": 5,
+      "excel": {
+        "status": "ok",
+        "value": 5.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:549:0:2:bad",
+      "hf_value": 13,
+      "excel": {
+        "status": "ok",
+        "value": 13.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:704:0:0:gold",
+      "hf_value": 2,
+      "excel": {
+        "status": "ok",
+        "value": 2.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:704:0:0:bad",
+      "hf_value": 2,
+      "excel": {
+        "status": "ok",
+        "value": 2.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:704:0:1:gold",
+      "hf_value": 11,
+      "excel": {
+        "status": "ok",
+        "value": 11.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:704:0:1:bad",
+      "hf_value": 2,
+      "excel": {
+        "status": "ok",
+        "value": 2.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:704:0:2:gold",
+      "hf_value": 15,
+      "excel": {
+        "status": "ok",
+        "value": 15.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:704:0:2:bad",
+      "hf_value": 2,
+      "excel": {
+        "status": "ok",
+        "value": 2.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1915:2:0:gold",
+      "hf_value": 6,
+      "excel": {
+        "status": "ok",
+        "value": 6.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1915:2:0:bad",
+      "hf_value": 6,
+      "excel": {
+        "status": "ok",
+        "value": 6.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1915:2:1:gold",
+      "hf_value": 18,
+      "excel": {
+        "status": "ok",
+        "value": 18.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1915:2:1:bad",
+      "hf_value": 6,
+      "excel": {
+        "status": "ok",
+        "value": 6.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1915:2:2:gold",
+      "hf_value": 23,
+      "excel": {
+        "status": "ok",
+        "value": 23.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1915:2:2:bad",
+      "hf_value": 6,
+      "excel": {
+        "status": "ok",
+        "value": 6.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:146:3:0:gold",
+      "hf_value": 289,
+      "excel": {
+        "status": "ok",
+        "value": 289.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:146:3:0:bad",
+      "hf_value": 289,
+      "excel": {
+        "status": "ok",
+        "value": 289.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:146:3:1:gold",
+      "hf_value": 299,
+      "excel": {
+        "status": "ok",
+        "value": 299.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:146:3:1:bad",
+      "hf_value": 289,
+      "excel": {
+        "status": "ok",
+        "value": 289.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:146:3:2:gold",
+      "hf_value": 337,
+      "excel": {
+        "status": "ok",
+        "value": 337.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:146:3:2:bad",
+      "hf_value": 289,
+      "excel": {
+        "status": "ok",
+        "value": 289.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:149:1:0:gold",
+      "hf_value": 3,
+      "excel": {
+        "status": "ok",
+        "value": 3.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:149:1:0:bad",
+      "hf_value": 3,
+      "excel": {
+        "status": "ok",
+        "value": 3.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:149:1:1:gold",
+      "hf_value": 5,
+      "excel": {
+        "status": "ok",
+        "value": 5.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:149:1:1:bad",
+      "hf_value": 3,
+      "excel": {
+        "status": "ok",
+        "value": 3.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:149:1:2:gold",
+      "hf_value": 8,
+      "excel": {
+        "status": "ok",
+        "value": 8.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:149:1:2:bad",
+      "hf_value": 3,
+      "excel": {
+        "status": "ok",
+        "value": 3.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:2056:0:0:gold",
+      "hf_value": 2008,
+      "excel": {
+        "status": "ok",
+        "value": 2008.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:2056:0:0:bad",
+      "hf_value": 2008,
+      "excel": {
+        "status": "ok",
+        "value": 2008.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:2056:0:1:gold",
+      "hf_value": 2246,
+      "excel": {
+        "status": "ok",
+        "value": 2246.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:2056:0:1:bad",
+      "hf_value": 2008,
+      "excel": {
+        "status": "ok",
+        "value": 2008.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:2056:0:2:gold",
+      "hf_value": 2509,
+      "excel": {
+        "status": "ok",
+        "value": 2509.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:2056:0:2:bad",
+      "hf_value": 2008,
+      "excel": {
+        "status": "ok",
+        "value": 2008.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:2423:0:0:gold",
+      "hf_value": 32,
+      "excel": {
+        "status": "ok",
+        "value": 32.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:2423:0:0:bad",
+      "hf_value": 32,
+      "excel": {
+        "status": "ok",
+        "value": 32.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:2423:0:1:gold",
+      "hf_value": 57,
+      "excel": {
+        "status": "ok",
+        "value": 57.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:2423:0:1:bad",
+      "hf_value": 32,
+      "excel": {
+        "status": "ok",
+        "value": 32.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:2423:0:2:gold",
+      "hf_value": 67,
+      "excel": {
+        "status": "ok",
+        "value": 67.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:2423:0:2:bad",
+      "hf_value": 32,
+      "excel": {
+        "status": "ok",
+        "value": 32.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:490:0:0:gold",
+      "hf_value": 0,
+      "excel": {
+        "status": "ok",
+        "value": 0.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:490:0:0:bad",
+      "hf_value": 0,
+      "excel": {
+        "status": "ok",
+        "value": 0.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:490:0:1:gold",
+      "hf_value": 2230,
+      "excel": {
+        "status": "ok",
+        "value": 2230.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:490:0:1:bad",
+      "hf_value": 0,
+      "excel": {
+        "status": "ok",
+        "value": 0.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:490:0:2:gold",
+      "hf_value": 2492,
+      "excel": {
+        "status": "ok",
+        "value": 2492.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:490:0:2:bad",
+      "hf_value": 0,
+      "excel": {
+        "status": "ok",
+        "value": 0.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:465:0:0:gold",
+      "hf_value": 21081,
+      "excel": {
+        "status": "ok",
+        "value": 21081.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:465:0:0:bad",
+      "hf_value": 21081,
+      "excel": {
+        "status": "ok",
+        "value": 21081.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:465:0:1:gold",
+      "hf_value": 21081,
+      "excel": {
+        "status": "ok",
+        "value": 21081.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:465:0:1:bad",
+      "hf_value": 21081,
+      "excel": {
+        "status": "ok",
+        "value": 21081.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:465:0:2:gold",
+      "hf_value": 21161,
+      "excel": {
+        "status": "ok",
+        "value": 21161.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:465:0:2:bad",
+      "hf_value": 21081,
+      "excel": {
+        "status": "ok",
+        "value": 21081.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:860:2:0:gold",
+      "hf_value": 5,
+      "excel": {
+        "status": "ok",
+        "value": 5.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:860:2:0:bad",
+      "hf_value": 5,
+      "excel": {
+        "status": "ok",
+        "value": 5.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:860:2:1:gold",
+      "hf_value": 24,
+      "excel": {
+        "status": "ok",
+        "value": 24.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:860:2:1:bad",
+      "hf_value": 5,
+      "excel": {
+        "status": "ok",
+        "value": 5.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:860:2:2:gold",
+      "hf_value": 29,
+      "excel": {
+        "status": "ok",
+        "value": 29.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:860:2:2:bad",
+      "hf_value": 5,
+      "excel": {
+        "status": "ok",
+        "value": 5.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:2392:0:0:gold",
+      "hf_value": 0,
+      "excel": {
+        "status": "ok",
+        "value": 0.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:2392:0:0:bad",
+      "hf_value": 0,
+      "excel": {
+        "status": "ok",
+        "value": 0.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:2392:0:1:gold",
+      "hf_value": 8,
+      "excel": {
+        "status": "ok",
+        "value": 8.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:2392:0:1:bad",
+      "hf_value": 0,
+      "excel": {
+        "status": "ok",
+        "value": 0.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:2392:0:2:gold",
+      "hf_value": 12,
+      "excel": {
+        "status": "ok",
+        "value": 12.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:2392:0:2:bad",
+      "hf_value": 0,
+      "excel": {
+        "status": "ok",
+        "value": 0.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:353:1:0:gold",
+      "hf_value": 3586,
+      "excel": {
+        "status": "ok",
+        "value": 3586.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:353:1:0:bad",
+      "hf_value": 3586,
+      "excel": {
+        "status": "ok",
+        "value": 3586.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:353:1:1:gold",
+      "hf_value": 12789,
+      "excel": {
+        "status": "ok",
+        "value": 12789.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:353:1:1:bad",
+      "hf_value": 3586,
+      "excel": {
+        "status": "ok",
+        "value": 3586.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:353:1:2:gold",
+      "hf_value": 14277,
+      "excel": {
+        "status": "ok",
+        "value": 14277.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:353:1:2:bad",
+      "hf_value": 3586,
+      "excel": {
+        "status": "ok",
+        "value": 3586.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:2424:0:0:gold",
+      "hf_value": 47924,
+      "excel": {
+        "status": "ok",
+        "value": 47924.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:2424:0:0:bad",
+      "hf_value": 47924,
+      "excel": {
+        "status": "ok",
+        "value": 47924.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:2424:0:1:gold",
+      "hf_value": 63019,
+      "excel": {
+        "status": "ok",
+        "value": 63019.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:2424:0:1:bad",
+      "hf_value": 47924,
+      "excel": {
+        "status": "ok",
+        "value": 47924.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:2424:0:2:gold",
+      "hf_value": 70337,
+      "excel": {
+        "status": "ok",
+        "value": 70337.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:2424:0:2:bad",
+      "hf_value": 47924,
+      "excel": {
+        "status": "ok",
+        "value": 47924.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:632:1:0:gold",
+      "hf_value": 14573101,
+      "excel": {
+        "status": "ok",
+        "value": 14573101.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:632:1:0:bad",
+      "hf_value": 14573101,
+      "excel": {
+        "status": "ok",
+        "value": 14573101.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:632:1:1:gold",
+      "hf_value": 45339840,
+      "excel": {
+        "status": "ok",
+        "value": 45339840.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:632:1:1:bad",
+      "hf_value": 14573101,
+      "excel": {
+        "status": "ok",
+        "value": 14573101.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:632:1:2:gold",
+      "hf_value": 50602503,
+      "excel": {
+        "status": "ok",
+        "value": 50602503.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:632:1:2:bad",
+      "hf_value": 14573101,
+      "excel": {
+        "status": "ok",
+        "value": 14573101.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:2216:3:0:gold",
+      "hf_value": 16,
+      "excel": {
+        "status": "ok",
+        "value": 16.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:2216:3:0:bad",
+      "hf_value": 16,
+      "excel": {
+        "status": "ok",
+        "value": 16.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:2216:3:1:gold",
+      "hf_value": 22,
+      "excel": {
+        "status": "ok",
+        "value": 22.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:2216:3:1:bad",
+      "hf_value": 16,
+      "excel": {
+        "status": "ok",
+        "value": 16.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:2216:3:2:gold",
+      "hf_value": 25,
+      "excel": {
+        "status": "ok",
+        "value": 25.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:2216:3:2:bad",
+      "hf_value": 16,
+      "excel": {
+        "status": "ok",
+        "value": 16.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:935:0:0:gold",
+      "hf_value": 0,
+      "excel": {
+        "status": "ok",
+        "value": 0.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:935:0:0:bad",
+      "hf_value": 0,
+      "excel": {
+        "status": "ok",
+        "value": 0.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:935:0:1:gold",
+      "hf_value": 2238,
+      "excel": {
+        "status": "ok",
+        "value": 2238.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:935:0:1:bad",
+      "hf_value": 0,
+      "excel": {
+        "status": "ok",
+        "value": 0.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:935:0:2:gold",
+      "hf_value": 2501,
+      "excel": {
+        "status": "ok",
+        "value": 2501.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:935:0:2:bad",
+      "hf_value": 0,
+      "excel": {
+        "status": "ok",
+        "value": 0.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1330:0:0:gold",
+      "hf_value": 34,
+      "excel": {
+        "status": "ok",
+        "value": 34.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1330:0:0:bad",
+      "hf_value": 34,
+      "excel": {
+        "status": "ok",
+        "value": 34.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1330:0:1:gold",
+      "hf_value": 79,
+      "excel": {
+        "status": "ok",
+        "value": 79.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1330:0:1:bad",
+      "hf_value": 34,
+      "excel": {
+        "status": "ok",
+        "value": 34.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1330:0:2:gold",
+      "hf_value": 87,
+      "excel": {
+        "status": "ok",
+        "value": 87.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1330:0:2:bad",
+      "hf_value": 34,
+      "excel": {
+        "status": "ok",
+        "value": 34.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:606:1:0:gold",
+      "hf_value": 1600,
+      "excel": {
+        "status": "ok",
+        "value": 1600.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:606:1:0:bad",
+      "hf_value": 1600,
+      "excel": {
+        "status": "ok",
+        "value": 1600.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:606:1:1:gold",
+      "hf_value": 1562,
+      "excel": {
+        "status": "ok",
+        "value": 1562.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:606:1:1:bad",
+      "hf_value": 1600,
+      "excel": {
+        "status": "ok",
+        "value": 1600.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:606:1:2:gold",
+      "hf_value": 1600,
+      "excel": {
+        "status": "ok",
+        "value": 1600.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:606:1:2:bad",
+      "hf_value": 1600,
+      "excel": {
+        "status": "ok",
+        "value": 1600.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:853:5:0:gold",
+      "hf_value": 2009,
+      "excel": {
+        "status": "ok",
+        "value": 2009.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:853:5:0:bad",
+      "hf_value": 2009,
+      "excel": {
+        "status": "ok",
+        "value": 2009.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:853:5:1:gold",
+      "hf_value": 2253,
+      "excel": {
+        "status": "ok",
+        "value": 2253.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:853:5:1:bad",
+      "hf_value": 2009,
+      "excel": {
+        "status": "ok",
+        "value": 2009.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:853:5:2:gold",
+      "hf_value": 2518,
+      "excel": {
+        "status": "ok",
+        "value": 2518.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:853:5:2:bad",
+      "hf_value": 2009,
+      "excel": {
+        "status": "ok",
+        "value": 2009.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1420:3:0:gold",
+      "hf_value": 3210,
+      "excel": {
+        "status": "ok",
+        "value": 3210.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1420:3:0:bad",
+      "hf_value": 3210,
+      "excel": {
+        "status": "ok",
+        "value": 3210.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1420:3:1:gold",
+      "hf_value": 7150,
+      "excel": {
+        "status": "ok",
+        "value": 7150.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1420:3:1:bad",
+      "hf_value": 3210,
+      "excel": {
+        "status": "ok",
+        "value": 3210.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1420:3:2:gold",
+      "hf_value": 7611,
+      "excel": {
+        "status": "ok",
+        "value": 7611.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1420:3:2:bad",
+      "hf_value": 3210,
+      "excel": {
+        "status": "ok",
+        "value": 3210.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:924:3:0:gold",
+      "hf_value": 7652065,
+      "excel": {
+        "status": "ok",
+        "value": 7652065.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:924:3:0:bad",
+      "hf_value": 7652065,
+      "excel": {
+        "status": "ok",
+        "value": 7652065.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:924:3:1:gold",
+      "hf_value": 109054,
+      "excel": {
+        "status": "ok",
+        "value": 109054.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:924:3:1:bad",
+      "hf_value": 7652065,
+      "excel": {
+        "status": "ok",
+        "value": 7652065.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:924:3:2:gold",
+      "hf_value": 121715,
+      "excel": {
+        "status": "ok",
+        "value": 121715.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:924:3:2:bad",
+      "hf_value": 7652065,
+      "excel": {
+        "status": "ok",
+        "value": 7652065.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:35:2:0:gold",
+      "hf_value": 0,
+      "excel": {
+        "status": "ok",
+        "value": 0.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:35:2:0:bad",
+      "hf_value": 0,
+      "excel": {
+        "status": "ok",
+        "value": 0.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:35:2:1:gold",
+      "hf_value": 213,
+      "excel": {
+        "status": "ok",
+        "value": 213.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:35:2:1:bad",
+      "hf_value": 0,
+      "excel": {
+        "status": "ok",
+        "value": 0.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:35:2:2:gold",
+      "hf_value": 241,
+      "excel": {
+        "status": "ok",
+        "value": 241.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:35:2:2:bad",
+      "hf_value": 0,
+      "excel": {
+        "status": "ok",
+        "value": 0.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1243:4:0:gold",
+      "hf_value": 9,
+      "excel": {
+        "status": "ok",
+        "value": 9.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1243:4:0:bad",
+      "hf_value": 9,
+      "excel": {
+        "status": "ok",
+        "value": 9.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1243:4:1:gold",
+      "hf_value": 12,
+      "excel": {
+        "status": "ok",
+        "value": 12.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1243:4:1:bad",
+      "hf_value": 9,
+      "excel": {
+        "status": "ok",
+        "value": 9.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1243:4:2:gold",
+      "hf_value": 17,
+      "excel": {
+        "status": "ok",
+        "value": 17.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1243:4:2:bad",
+      "hf_value": 9,
+      "excel": {
+        "status": "ok",
+        "value": 9.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:737:0:0:gold",
+      "hf_value": 8,
+      "excel": {
+        "status": "ok",
+        "value": 8.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:737:0:0:bad",
+      "hf_value": 8,
+      "excel": {
+        "status": "ok",
+        "value": 8.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:737:0:1:gold",
+      "hf_value": 8,
+      "excel": {
+        "status": "ok",
+        "value": 8.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:737:0:1:bad",
+      "hf_value": 8,
+      "excel": {
+        "status": "ok",
+        "value": 8.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:737:0:2:gold",
+      "hf_value": 12,
+      "excel": {
+        "status": "ok",
+        "value": 12.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:737:0:2:bad",
+      "hf_value": 8,
+      "excel": {
+        "status": "ok",
+        "value": 8.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1171:0:0:gold",
+      "hf_value": 47,
+      "excel": {
+        "status": "ok",
+        "value": 47.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1171:0:0:bad",
+      "hf_value": 47,
+      "excel": {
+        "status": "ok",
+        "value": 47.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1171:0:1:gold",
+      "hf_value": 99,
+      "excel": {
+        "status": "ok",
+        "value": 99.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1171:0:1:bad",
+      "hf_value": 47,
+      "excel": {
+        "status": "ok",
+        "value": 47.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1171:0:2:gold",
+      "hf_value": 108,
+      "excel": {
+        "status": "ok",
+        "value": 108.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1171:0:2:bad",
+      "hf_value": 47,
+      "excel": {
+        "status": "ok",
+        "value": 47.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:2226:1:0:gold",
+      "hf_value": 150,
+      "excel": {
+        "status": "ok",
+        "value": 150.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:2226:1:0:bad",
+      "hf_value": 150,
+      "excel": {
+        "status": "ok",
+        "value": 150.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:2226:1:1:gold",
+      "hf_value": 317,
+      "excel": {
+        "status": "ok",
+        "value": 317.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:2226:1:1:bad",
+      "hf_value": 150,
+      "excel": {
+        "status": "ok",
+        "value": 150.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:2226:1:2:gold",
+      "hf_value": 339,
+      "excel": {
+        "status": "ok",
+        "value": 339.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:2226:1:2:bad",
+      "hf_value": 150,
+      "excel": {
+        "status": "ok",
+        "value": 150.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:665:2:0:gold",
+      "hf_value": 141,
+      "excel": {
+        "status": "ok",
+        "value": 141.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:665:2:0:bad",
+      "hf_value": 141,
+      "excel": {
+        "status": "ok",
+        "value": 141.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:665:2:1:gold",
+      "hf_value": 161,
+      "excel": {
+        "status": "ok",
+        "value": 161.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:665:2:1:bad",
+      "hf_value": 141,
+      "excel": {
+        "status": "ok",
+        "value": 141.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:665:2:2:gold",
+      "hf_value": 183,
+      "excel": {
+        "status": "ok",
+        "value": 183.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:665:2:2:bad",
+      "hf_value": 141,
+      "excel": {
+        "status": "ok",
+        "value": 141.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:2023:3:0:gold",
+      "hf_value": 1,
+      "excel": {
+        "status": "ok",
+        "value": 1.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:2023:3:0:bad",
+      "hf_value": 1,
+      "excel": {
+        "status": "ok",
+        "value": 1.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:2023:3:1:gold",
+      "hf_value": 8.5,
+      "excel": {
+        "status": "ok",
+        "value": 8.5,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:2023:3:1:bad",
+      "hf_value": 1,
+      "excel": {
+        "status": "ok",
+        "value": 1.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:2023:3:2:gold",
+      "hf_value": 11,
+      "excel": {
+        "status": "ok",
+        "value": 11.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:2023:3:2:bad",
+      "hf_value": 1,
+      "excel": {
+        "status": "ok",
+        "value": 1.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1662:1:0:gold",
+      "hf_value": 13612,
+      "excel": {
+        "status": "ok",
+        "value": 13612.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1662:1:0:bad",
+      "hf_value": 13612,
+      "excel": {
+        "status": "ok",
+        "value": 13612.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1662:1:1:gold",
+      "hf_value": 7276,
+      "excel": {
+        "status": "ok",
+        "value": 7276.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1662:1:1:bad",
+      "hf_value": 13612,
+      "excel": {
+        "status": "ok",
+        "value": 13612.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1662:1:2:gold",
+      "hf_value": 8123,
+      "excel": {
+        "status": "ok",
+        "value": 8123.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1662:1:2:bad",
+      "hf_value": 13612,
+      "excel": {
+        "status": "ok",
+        "value": 13612.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1482:0:0:gold",
+      "hf_value": 3201,
+      "excel": {
+        "status": "ok",
+        "value": 3201.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1482:0:0:bad",
+      "hf_value": 3201,
+      "excel": {
+        "status": "ok",
+        "value": 3201.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1482:0:1:gold",
+      "hf_value": 6889,
+      "excel": {
+        "status": "ok",
+        "value": 6889.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1482:0:1:bad",
+      "hf_value": 3201,
+      "excel": {
+        "status": "ok",
+        "value": 3201.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1482:0:2:gold",
+      "hf_value": 7320,
+      "excel": {
+        "status": "ok",
+        "value": 7320.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1482:0:2:bad",
+      "hf_value": 3201,
+      "excel": {
+        "status": "ok",
+        "value": 3201.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:2583:1:0:gold",
+      "hf_value": 400,
+      "excel": {
+        "status": "ok",
+        "value": 400.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:2583:1:0:bad",
+      "hf_value": 2,
+      "excel": {
+        "status": "ok",
+        "value": 2.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:2583:1:1:gold",
+      "hf_value": 400,
+      "excel": {
+        "status": "ok",
+        "value": 400.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:2583:1:1:bad",
+      "hf_value": 2,
+      "excel": {
+        "status": "ok",
+        "value": 2.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:2583:1:2:gold",
+      "hf_value": 500,
+      "excel": {
+        "status": "ok",
+        "value": 500.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:2583:1:2:bad",
+      "hf_value": 2,
+      "excel": {
+        "status": "ok",
+        "value": 2.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1571:2:0:gold",
+      "hf_value": 1146,
+      "excel": {
+        "status": "ok",
+        "value": 1146.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1571:2:0:bad",
+      "hf_value": 10,
+      "excel": {
+        "status": "ok",
+        "value": 10.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1571:2:1:gold",
+      "hf_value": 1170,
+      "excel": {
+        "status": "ok",
+        "value": 1170.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1571:2:1:bad",
+      "hf_value": 10,
+      "excel": {
+        "status": "ok",
+        "value": 10.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1571:2:2:gold",
+      "hf_value": 1241,
+      "excel": {
+        "status": "ok",
+        "value": 1241.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1571:2:2:bad",
+      "hf_value": 10,
+      "excel": {
+        "status": "ok",
+        "value": 10.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:612:0:0:gold",
+      "hf_value": 5.8333333333,
+      "excel": {
+        "status": "ok",
+        "value": 5.833333333333333,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:612:0:0:bad",
+      "hf_value": 3.5,
+      "excel": {
+        "status": "ok",
+        "value": 3.5,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:612:0:1:gold",
+      "hf_value": 6.1,
+      "excel": {
+        "status": "ok",
+        "value": 6.1000000000000005,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:612:0:1:bad",
+      "hf_value": 3.5,
+      "excel": {
+        "status": "ok",
+        "value": 3.5,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:612:0:2:gold",
+      "hf_value": 5.9333333333,
+      "excel": {
+        "status": "ok",
+        "value": 5.933333333333334,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:612:0:2:bad",
+      "hf_value": 3.5,
+      "excel": {
+        "status": "ok",
+        "value": 3.5,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:2333:1:0:gold",
+      "hf_value": 4.4666666667,
+      "excel": {
+        "status": "ok",
+        "value": 4.466666666666667,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:2333:1:0:bad",
+      "hf_value": 1.8,
+      "excel": {
+        "status": "ok",
+        "value": 1.8,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:2333:1:1:gold",
+      "hf_value": 4.5333333333,
+      "excel": {
+        "status": "ok",
+        "value": 4.533333333333333,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:2333:1:1:bad",
+      "hf_value": 1.8,
+      "excel": {
+        "status": "ok",
+        "value": 1.8,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:2333:1:2:gold",
+      "hf_value": 4.8,
+      "excel": {
+        "status": "ok",
+        "value": 4.8,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:2333:1:2:bad",
+      "hf_value": 1.8,
+      "excel": {
+        "status": "ok",
+        "value": 1.8,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:387:0:0:gold",
+      "hf_value": 8,
+      "excel": {
+        "status": "ok",
+        "value": 8.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:387:0:0:bad",
+      "hf_value": 15,
+      "excel": {
+        "status": "ok",
+        "value": 15.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:387:0:1:gold",
+      "hf_value": 9,
+      "excel": {
+        "status": "ok",
+        "value": 9.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:387:0:1:bad",
+      "hf_value": 15,
+      "excel": {
+        "status": "ok",
+        "value": 15.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:387:0:2:gold",
+      "hf_value": 8,
+      "excel": {
+        "status": "ok",
+        "value": 8.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:387:0:2:bad",
+      "hf_value": 15,
+      "excel": {
+        "status": "ok",
+        "value": 15.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1990:1:0:gold",
+      "hf_value": 47.3,
+      "excel": {
+        "status": "ok",
+        "value": 47.3,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1990:1:0:bad",
+      "hf_value": 65,
+      "excel": {
+        "status": "ok",
+        "value": 65.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1990:1:1:gold",
+      "hf_value": 54.4,
+      "excel": {
+        "status": "ok",
+        "value": 54.4,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1990:1:1:bad",
+      "hf_value": 65,
+      "excel": {
+        "status": "ok",
+        "value": 65.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1990:1:2:gold",
+      "hf_value": 61.5,
+      "excel": {
+        "status": "ok",
+        "value": 61.5,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1990:1:2:bad",
+      "hf_value": 65,
+      "excel": {
+        "status": "ok",
+        "value": 65.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:625:0:0:gold",
+      "hf_value": 1,
+      "excel": {
+        "status": "ok",
+        "value": 1.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:625:0:0:bad",
+      "hf_value": 58,
+      "excel": {
+        "status": "ok",
+        "value": 58.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:625:0:1:gold",
+      "hf_value": 2,
+      "excel": {
+        "status": "ok",
+        "value": 2.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:625:0:1:bad",
+      "hf_value": 58,
+      "excel": {
+        "status": "ok",
+        "value": 58.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:625:0:2:gold",
+      "hf_value": 1,
+      "excel": {
+        "status": "ok",
+        "value": 1.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:625:0:2:bad",
+      "hf_value": 58,
+      "excel": {
+        "status": "ok",
+        "value": 58.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1540:15:0:gold",
+      "hf_value": 120,
+      "excel": {
+        "status": "ok",
+        "value": 120.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1540:15:0:bad",
+      "hf_value": 87,
+      "excel": {
+        "status": "ok",
+        "value": 87.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1540:15:1:gold",
+      "hf_value": 121,
+      "excel": {
+        "status": "ok",
+        "value": 121.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1540:15:1:bad",
+      "hf_value": 87,
+      "excel": {
+        "status": "ok",
+        "value": 87.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1540:15:2:gold",
+      "hf_value": 127,
+      "excel": {
+        "status": "ok",
+        "value": 127.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1540:15:2:bad",
+      "hf_value": 87,
+      "excel": {
+        "status": "ok",
+        "value": 87.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:875:0:0:gold",
+      "hf_value": 6000,
+      "excel": {
+        "status": "ok",
+        "value": 6000.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:875:0:0:bad",
+      "hf_value": 242,
+      "excel": {
+        "status": "ok",
+        "value": 242.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:875:0:1:gold",
+      "hf_value": 6720,
+      "excel": {
+        "status": "ok",
+        "value": 6720.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:875:0:1:bad",
+      "hf_value": 242,
+      "excel": {
+        "status": "ok",
+        "value": 242.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:875:0:2:gold",
+      "hf_value": 7503,
+      "excel": {
+        "status": "ok",
+        "value": 7503.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:875:0:2:bad",
+      "hf_value": 242,
+      "excel": {
+        "status": "ok",
+        "value": 242.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:2006:2:0:gold",
+      "hf_value": 8,
+      "excel": {
+        "status": "ok",
+        "value": 8.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:2006:2:0:bad",
+      "hf_value": 21,
+      "excel": {
+        "status": "ok",
+        "value": 21.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:2006:2:1:gold",
+      "hf_value": 9,
+      "excel": {
+        "status": "ok",
+        "value": 9.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:2006:2:1:bad",
+      "hf_value": 21,
+      "excel": {
+        "status": "ok",
+        "value": 21.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:2006:2:2:gold",
+      "hf_value": 8,
+      "excel": {
+        "status": "ok",
+        "value": 8.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:2006:2:2:bad",
+      "hf_value": 21,
+      "excel": {
+        "status": "ok",
+        "value": 21.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1444:1:0:gold",
+      "hf_value": 74,
+      "excel": {
+        "status": "ok",
+        "value": 74.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1444:1:0:bad",
+      "hf_value": 170,
+      "excel": {
+        "status": "ok",
+        "value": 170.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1444:1:1:gold",
+      "hf_value": 83,
+      "excel": {
+        "status": "ok",
+        "value": 83.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1444:1:1:bad",
+      "hf_value": 170,
+      "excel": {
+        "status": "ok",
+        "value": 170.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1444:1:2:gold",
+      "hf_value": 95,
+      "excel": {
+        "status": "ok",
+        "value": 95.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1444:1:2:bad",
+      "hf_value": 170,
+      "excel": {
+        "status": "ok",
+        "value": 170.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:2381:0:0:gold",
+      "hf_value": 47212,
+      "excel": {
+        "status": "ok",
+        "value": 47212.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:2381:0:0:bad",
+      "hf_value": 72709.3,
+      "excel": {
+        "status": "ok",
+        "value": 72709.3,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:2381:0:1:gold",
+      "hf_value": 50740.4,
+      "excel": {
+        "status": "ok",
+        "value": 50740.4,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:2381:0:1:bad",
+      "hf_value": 72709.3,
+      "excel": {
+        "status": "ok",
+        "value": 72709.3,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:2381:0:2:gold",
+      "hf_value": 47273,
+      "excel": {
+        "status": "ok",
+        "value": 47273.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:2381:0:2:bad",
+      "hf_value": 72709.3,
+      "excel": {
+        "status": "ok",
+        "value": 72709.3,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1421:1:0:gold",
+      "hf_value": 1962,
+      "excel": {
+        "status": "ok",
+        "value": 1962.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1421:1:0:bad",
+      "hf_value": 1926,
+      "excel": {
+        "status": "ok",
+        "value": 1926.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1421:1:1:gold",
+      "hf_value": 2197,
+      "excel": {
+        "status": "ok",
+        "value": 2197.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1421:1:1:bad",
+      "hf_value": 1926,
+      "excel": {
+        "status": "ok",
+        "value": 1926.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1421:1:2:gold",
+      "hf_value": 2455,
+      "excel": {
+        "status": "ok",
+        "value": 2455.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1421:1:2:bad",
+      "hf_value": 1926,
+      "excel": {
+        "status": "ok",
+        "value": 1926.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1594:2:0:gold",
+      "hf_value": 481,
+      "excel": {
+        "status": "ok",
+        "value": 481.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1594:2:0:bad",
+      "hf_value": 111,
+      "excel": {
+        "status": "ok",
+        "value": 111.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1594:2:1:gold",
+      "hf_value": 513,
+      "excel": {
+        "status": "ok",
+        "value": 513.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1594:2:1:bad",
+      "hf_value": 111,
+      "excel": {
+        "status": "ok",
+        "value": 111.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1594:2:2:gold",
+      "hf_value": 538,
+      "excel": {
+        "status": "ok",
+        "value": 538.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1594:2:2:bad",
+      "hf_value": 111,
+      "excel": {
+        "status": "ok",
+        "value": 111.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:75:0:0:gold",
+      "hf_value": 0,
+      "excel": {
+        "status": "ok",
+        "value": 0.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:75:0:0:bad",
+      "hf_value": 1,
+      "excel": {
+        "status": "ok",
+        "value": 1.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:75:0:1:gold",
+      "hf_value": 1,
+      "excel": {
+        "status": "ok",
+        "value": 1.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:75:0:1:bad",
+      "hf_value": 1,
+      "excel": {
+        "status": "ok",
+        "value": 1.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:75:0:2:gold",
+      "hf_value": 4,
+      "excel": {
+        "status": "ok",
+        "value": 4.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:75:0:2:bad",
+      "hf_value": 1,
+      "excel": {
+        "status": "ok",
+        "value": 1.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:2638:2:0:gold",
+      "hf_value": 1,
+      "excel": {
+        "status": "ok",
+        "value": 1.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:2638:2:0:bad",
+      "hf_value": 0,
+      "excel": {
+        "status": "ok",
+        "value": 0.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:2638:2:1:gold",
+      "hf_value": 2,
+      "excel": {
+        "status": "ok",
+        "value": 2.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:2638:2:1:bad",
+      "hf_value": 0,
+      "excel": {
+        "status": "ok",
+        "value": 0.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:2638:2:2:gold",
+      "hf_value": 5,
+      "excel": {
+        "status": "ok",
+        "value": 5.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:2638:2:2:bad",
+      "hf_value": 0,
+      "excel": {
+        "status": "ok",
+        "value": 0.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:986:0:0:gold",
+      "hf_value": 19,
+      "excel": {
+        "status": "ok",
+        "value": 19.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:986:0:0:bad",
+      "hf_value": 6,
+      "excel": {
+        "status": "ok",
+        "value": 6.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:986:0:1:gold",
+      "hf_value": 19,
+      "excel": {
+        "status": "ok",
+        "value": 19.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:986:0:1:bad",
+      "hf_value": 6,
+      "excel": {
+        "status": "ok",
+        "value": 6.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:986:0:2:gold",
+      "hf_value": 27,
+      "excel": {
+        "status": "ok",
+        "value": 27.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:986:0:2:bad",
+      "hf_value": 6,
+      "excel": {
+        "status": "ok",
+        "value": 6.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1637:2:0:gold",
+      "hf_value": 57.4,
+      "excel": {
+        "status": "ok",
+        "value": 57.4,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1637:2:0:bad",
+      "hf_value": 96,
+      "excel": {
+        "status": "ok",
+        "value": 96.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1637:2:1:gold",
+      "hf_value": 66,
+      "excel": {
+        "status": "ok",
+        "value": 66.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1637:2:1:bad",
+      "hf_value": 96,
+      "excel": {
+        "status": "ok",
+        "value": 96.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1637:2:2:gold",
+      "hf_value": 74.6,
+      "excel": {
+        "status": "ok",
+        "value": 74.6,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1637:2:2:bad",
+      "hf_value": 96,
+      "excel": {
+        "status": "ok",
+        "value": 96.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1831:3:0:gold",
+      "hf_value": 0,
+      "excel": {
+        "status": "ok",
+        "value": 0.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1831:3:0:bad",
+      "hf_value": 12,
+      "excel": {
+        "status": "ok",
+        "value": 12.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1831:3:1:gold",
+      "hf_value": 1,
+      "excel": {
+        "status": "ok",
+        "value": 1.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1831:3:1:bad",
+      "hf_value": 12,
+      "excel": {
+        "status": "ok",
+        "value": 12.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1831:3:2:gold",
+      "hf_value": 4,
+      "excel": {
+        "status": "ok",
+        "value": 4.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1831:3:2:bad",
+      "hf_value": 12,
+      "excel": {
+        "status": "ok",
+        "value": 12.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:909:3:0:gold",
+      "hf_value": 756,
+      "excel": {
+        "status": "ok",
+        "value": 756.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:909:3:0:bad",
+      "hf_value": 806,
+      "excel": {
+        "status": "ok",
+        "value": 806.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:909:3:1:gold",
+      "hf_value": 847,
+      "excel": {
+        "status": "ok",
+        "value": 847.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:909:3:1:bad",
+      "hf_value": 806,
+      "excel": {
+        "status": "ok",
+        "value": 806.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:909:3:2:gold",
+      "hf_value": 948,
+      "excel": {
+        "status": "ok",
+        "value": 948.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:909:3:2:bad",
+      "hf_value": 806,
+      "excel": {
+        "status": "ok",
+        "value": 806.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1598:1:0:gold",
+      "hf_value": 28,
+      "excel": {
+        "status": "ok",
+        "value": 28.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1598:1:0:bad",
+      "hf_value": 245,
+      "excel": {
+        "status": "ok",
+        "value": 245.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1598:1:1:gold",
+      "hf_value": 29,
+      "excel": {
+        "status": "ok",
+        "value": 29.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1598:1:1:bad",
+      "hf_value": 245,
+      "excel": {
+        "status": "ok",
+        "value": 245.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1598:1:2:gold",
+      "hf_value": 33,
+      "excel": {
+        "status": "ok",
+        "value": 33.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1598:1:2:bad",
+      "hf_value": 245,
+      "excel": {
+        "status": "ok",
+        "value": 245.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1321:2:0:gold",
+      "hf_value": 13589,
+      "excel": {
+        "status": "ok",
+        "value": 13589.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1321:2:0:bad",
+      "hf_value": 67,
+      "excel": {
+        "status": "ok",
+        "value": 67.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1321:2:1:gold",
+      "hf_value": 15220,
+      "excel": {
+        "status": "ok",
+        "value": 15220.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1321:2:1:bad",
+      "hf_value": 67,
+      "excel": {
+        "status": "ok",
+        "value": 67.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1321:2:2:gold",
+      "hf_value": 13589,
+      "excel": {
+        "status": "ok",
+        "value": 13589.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1321:2:2:bad",
+      "hf_value": 67,
+      "excel": {
+        "status": "ok",
+        "value": 67.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:2329:1:0:gold",
+      "hf_value": 48000,
+      "excel": {
+        "status": "ok",
+        "value": 48000.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:2329:1:0:bad",
+      "hf_value": 7000,
+      "excel": {
+        "status": "ok",
+        "value": 7000.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:2329:1:1:gold",
+      "hf_value": 53760,
+      "excel": {
+        "status": "ok",
+        "value": 53760.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:2329:1:1:bad",
+      "hf_value": 7000,
+      "excel": {
+        "status": "ok",
+        "value": 7000.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:2329:1:2:gold",
+      "hf_value": 60003,
+      "excel": {
+        "status": "ok",
+        "value": 60003.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:2329:1:2:bad",
+      "hf_value": 7000,
+      "excel": {
+        "status": "ok",
+        "value": 7000.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1327:1:0:gold",
+      "hf_value": 18,
+      "excel": {
+        "status": "ok",
+        "value": 18.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1327:1:0:bad",
+      "hf_value": 24,
+      "excel": {
+        "status": "ok",
+        "value": 24.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1327:1:1:gold",
+      "hf_value": 20,
+      "excel": {
+        "status": "ok",
+        "value": 20.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1327:1:1:bad",
+      "hf_value": 24,
+      "excel": {
+        "status": "ok",
+        "value": 24.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1327:1:2:gold",
+      "hf_value": 25,
+      "excel": {
+        "status": "ok",
+        "value": 25.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1327:1:2:bad",
+      "hf_value": 24,
+      "excel": {
+        "status": "ok",
+        "value": 24.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:553:1:0:gold",
+      "hf_value": 0,
+      "excel": {
+        "status": "ok",
+        "value": 0.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:553:1:0:bad",
+      "hf_value": 34.8,
+      "excel": {
+        "status": "ok",
+        "value": 34.8,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:553:1:1:gold",
+      "hf_value": 1,
+      "excel": {
+        "status": "ok",
+        "value": 1.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:553:1:1:bad",
+      "hf_value": 34.8,
+      "excel": {
+        "status": "ok",
+        "value": 34.8,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:553:1:2:gold",
+      "hf_value": 4,
+      "excel": {
+        "status": "ok",
+        "value": 4.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:553:1:2:bad",
+      "hf_value": 34.8,
+      "excel": {
+        "status": "ok",
+        "value": 34.8,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:2092:1:0:gold",
+      "hf_value": 1986,
+      "excel": {
+        "status": "ok",
+        "value": 1986.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:2092:1:0:bad",
+      "hf_value": 48308,
+      "excel": {
+        "status": "ok",
+        "value": 48308.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:2092:1:1:gold",
+      "hf_value": 2224,
+      "excel": {
+        "status": "ok",
+        "value": 2224.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:2092:1:1:bad",
+      "hf_value": 48308,
+      "excel": {
+        "status": "ok",
+        "value": 48308.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:2092:1:2:gold",
+      "hf_value": 2485,
+      "excel": {
+        "status": "ok",
+        "value": 2485.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:2092:1:2:bad",
+      "hf_value": 48308,
+      "excel": {
+        "status": "ok",
+        "value": 48308.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:593:1:0:gold",
+      "hf_value": 57.4,
+      "excel": {
+        "status": "ok",
+        "value": 57.4,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:593:1:0:bad",
+      "hf_value": 96,
+      "excel": {
+        "status": "ok",
+        "value": 96.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:593:1:1:gold",
+      "hf_value": 66,
+      "excel": {
+        "status": "ok",
+        "value": 66.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:593:1:1:bad",
+      "hf_value": 96,
+      "excel": {
+        "status": "ok",
+        "value": 96.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:593:1:2:gold",
+      "hf_value": 74.6,
+      "excel": {
+        "status": "ok",
+        "value": 74.6,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:593:1:2:bad",
+      "hf_value": 96,
+      "excel": {
+        "status": "ok",
+        "value": 96.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1496:2:0:gold",
+      "hf_value": 24,
+      "excel": {
+        "status": "ok",
+        "value": 24.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1496:2:0:bad",
+      "hf_value": 68,
+      "excel": {
+        "status": "ok",
+        "value": 68.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1496:2:1:gold",
+      "hf_value": 27,
+      "excel": {
+        "status": "ok",
+        "value": 27.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1496:2:1:bad",
+      "hf_value": 68,
+      "excel": {
+        "status": "ok",
+        "value": 68.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1496:2:2:gold",
+      "hf_value": 33,
+      "excel": {
+        "status": "ok",
+        "value": 33.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1496:2:2:bad",
+      "hf_value": 68,
+      "excel": {
+        "status": "ok",
+        "value": 68.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1221:0:0:gold",
+      "hf_value": 0,
+      "excel": {
+        "status": "ok",
+        "value": 0.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1221:0:0:bad",
+      "hf_value": 85,
+      "excel": {
+        "status": "ok",
+        "value": 85.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1221:0:1:gold",
+      "hf_value": 1,
+      "excel": {
+        "status": "ok",
+        "value": 1.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1221:0:1:bad",
+      "hf_value": 85,
+      "excel": {
+        "status": "ok",
+        "value": 85.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1221:0:2:gold",
+      "hf_value": 4,
+      "excel": {
+        "status": "ok",
+        "value": 4.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:1221:0:2:bad",
+      "hf_value": 85,
+      "excel": {
+        "status": "ok",
+        "value": 85.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:2122:1:0:gold",
+      "hf_value": 15,
+      "excel": {
+        "status": "ok",
+        "value": 15.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:2122:1:0:bad",
+      "hf_value": 86,
+      "excel": {
+        "status": "ok",
+        "value": 86.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:2122:1:1:gold",
+      "hf_value": 17,
+      "excel": {
+        "status": "ok",
+        "value": 17.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:2122:1:1:bad",
+      "hf_value": 86,
+      "excel": {
+        "status": "ok",
+        "value": 86.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:2122:1:2:gold",
+      "hf_value": 22,
+      "excel": {
+        "status": "ok",
+        "value": 22.0,
+        "error_type": null
+      },
+      "agrees": true
+    },
+    {
+      "id": "silent:test:2122:1:2:bad",
+      "hf_value": 86,
+      "excel": {
+        "status": "ok",
+        "value": 86.0,
+        "error_type": null
+      },
+      "agrees": true
+    }
+  ]
+}

@@ -1,0 +1,3698 @@
+{
+  "seed": 20261126,
+  "source_split": "test",
+  "zero_overlap_with": [
+    "train",
+    "valid"
+  ],
+  "total_cases": 120,
+  "per_error": {
+    "silent_aggregate": 30,
+    "silent_condition": 30,
+    "silent_range": 30,
+    "silent_column": 30
+  },
+  "orig_coincides_total": 60,
+  "orig_coincides_by_error": {
+    "silent_aggregate": 30,
+    "silent_condition": 0,
+    "silent_range": 30,
+    "silent_column": 0
+  },
+  "faulty_baseline_metrics": {
+    "exact_match": {
+      "n": 0,
+      "d": 120,
+      "rate": 0.0
+    },
+    "execution_success_rate": {
+      "n": 120,
+      "d": 120,
+      "rate": 1.0
+    },
+    "execution_accuracy": {
+      "n": 60,
+      "d": 120,
+      "rate": 0.5
+    },
+    "multi_test_execution_accuracy": {
+      "n": 0,
+      "d": 120,
+      "rate": 0.0
+    },
+    "execution_coverage": {
+      "n": 120,
+      "d": 120,
+      "rate": 1.0
+    },
+    "fixed_panel_success_lower_bound": {
+      "n": 120,
+      "d": 120,
+      "rate": 1.0
+    },
+    "fixed_panel_accuracy_lower_bound": {
+      "n": 60,
+      "d": 120,
+      "rate": 0.5
+    },
+    "fixed_panel_accuracy_upper_bound": {
+      "n": 60,
+      "d": 120,
+      "rate": 0.5
+    },
+    "fixed_panel_multi_lower_bound": {
+      "n": 0,
+      "d": 120,
+      "rate": 0.0
+    },
+    "fixed_panel_multi_upper_bound": {
+      "n": 0,
+      "d": 120,
+      "rate": 0.0
+    },
+    "per_error_accuracy": {
+      "silent_aggregate": {
+        "n": 30,
+        "d": 30,
+        "rate": 1.0
+      },
+      "silent_column": {
+        "n": 0,
+        "d": 30,
+        "rate": 0.0
+      },
+      "silent_condition": {
+        "n": 0,
+        "d": 30,
+        "rate": 0.0
+      },
+      "silent_range": {
+        "n": 30,
+        "d": 30,
+        "rate": 1.0
+      }
+    },
+    "gold_ineligible": 0,
+    "missing_predictions": 0,
+    "unevaluated_predictions": 0
+  },
+  "excel_verified": true,
+  "cases": [
+    {
+      "id": "silent:test:1136:2",
+      "error": "silent_aggregate",
+      "question": "What is the lowest Game, when Date is \"April 12\"?",
+      "target": "Z100",
+      "gold": "=MINIFS(A2:A9,B2:B9,\"april 12\")",
+      "bad": "=MAXIFS(A2:A9,B2:B9,\"april 12\")",
+      "variant_edits": [
+        {
+          "B2": "april 12",
+          "A2": 90
+        },
+        {
+          "B3": "april 12",
+          "A7": 103
+        }
+      ],
+      "orig_coincides": true,
+      "gold_values": [
+        80,
+        80,
+        76
+      ],
+      "bad_values": [
+        80,
+        90,
+        103
+      ],
+      "source_table": "train_2-17325580-10",
+      "source_table_sha256": "dfe2f6d1da0a22f260162b6c7cea5ea6d01d278992290ee437737a902e3b6ed6"
+    },
+    {
+      "id": "silent:test:383:1",
+      "error": "silent_aggregate",
+      "question": "Barry University had the highest enrollment of what number?",
+      "target": "Z100",
+      "gold": "=MAXIFS(E2:E9,A2:A9,\"Barry University\")",
+      "bad": "=MINIFS(E2:E9,A2:A9,\"Barry University\")",
+      "variant_edits": [
+        {
+          "A3": "Barry University",
+          "E3": 10416
+        },
+        {
+          "A4": "Barry University",
+          "E2": 11628
+        }
+      ],
+      "orig_coincides": true,
+      "gold_values": [
+        9300,
+        10416,
+        11628
+      ],
+      "bad_values": [
+        9300,
+        9300,
+        3488
+      ],
+      "source_table": "train_1-1183842-1",
+      "source_table_sha256": "4253391e52d287dc3c7dffba1d0ba9fa49180783cd67422429c63555652a9329"
+    },
+    {
+      "id": "silent:test:2483:5",
+      "error": "silent_aggregate",
+      "question": "What is the lowest number of wickets for farveez maharoof?",
+      "target": "Z100",
+      "gold": "=MINIFS(E2:E10,A2:A10,\"Farveez Maharoof\")",
+      "bad": "=MAXIFS(E2:E10,A2:A10,\"Farveez Maharoof\")",
+      "variant_edits": [
+        {
+          "A2": "Farveez Maharoof",
+          "E2": 5
+        },
+        {
+          "A3": "Farveez Maharoof",
+          "E9": 8
+        }
+      ],
+      "orig_coincides": true,
+      "gold_values": [
+        4,
+        4,
+        8
+      ],
+      "bad_values": [
+        4,
+        5,
+        12
+      ],
+      "source_table": "train_1-15700367-6",
+      "source_table_sha256": "38bce7b1d4f7c34fc33daaffa16fa405cf58352dee9e3a7408d3d9cee542b1f7"
+    },
+    {
+      "id": "silent:test:25:1",
+      "error": "silent_aggregate",
+      "question": "Name the least episode for fibre cement siding",
+      "target": "Z100",
+      "gold": "=MINIFS(B2:B13,F2:F13,\"Fibre Cement Siding\")",
+      "bad": "=MAXIFS(B2:B13,F2:F13,\"Fibre Cement Siding\")",
+      "variant_edits": [
+        {
+          "F2": "Fibre Cement Siding",
+          "B2": 256
+        },
+        {
+          "F3": "Fibre Cement Siding",
+          "B9": 289
+        }
+      ],
+      "orig_coincides": true,
+      "gold_values": [
+        229,
+        229,
+        223
+      ],
+      "bad_values": [
+        229,
+        256,
+        289
+      ],
+      "source_table": "train_1-15187735-18",
+      "source_table_sha256": "a17dc5e0a18a4163eb9788da1abb708d82153192663539f2ca25607319fd3ba0"
+    },
+    {
+      "id": "silent:test:332:0",
+      "error": "silent_aggregate",
+      "question": "What is the highest rank of a player from Ethiopia?",
+      "target": "Z100",
+      "gold": "=MAXIFS(A2:A6,C2:C6,\"ethiopia\")",
+      "bad": "=MINIFS(A2:A6,C2:C6,\"ethiopia\")",
+      "variant_edits": [
+        {
+          "C2": "ethiopia",
+          "A2": 6
+        },
+        {
+          "C3": "ethiopia",
+          "A6": 9
+        }
+      ],
+      "orig_coincides": true,
+      "gold_values": [
+        5,
+        6,
+        9
+      ],
+      "bad_values": [
+        5,
+        5,
+        2
+      ],
+      "source_table": "train_2-1590321-78",
+      "source_table_sha256": "c637cf58bb6fa34bbf8217cb5a78c40e960a5b05258314259a6b6b3d1fad9352"
+    },
+    {
+      "id": "silent:test:761:0",
+      "error": "silent_aggregate",
+      "question": "What was the most total medals awarded to Poland?",
+      "target": "Z100",
+      "gold": "=MAXIFS(F2:F11,B2:B11,\"poland\")",
+      "bad": "=MINIFS(F2:F11,B2:B11,\"poland\")",
+      "variant_edits": [
+        {
+          "B2": "poland",
+          "F2": 2
+        },
+        {
+          "B3": "poland",
+          "F8": 5
+        }
+      ],
+      "orig_coincides": true,
+      "gold_values": [
+        1,
+        2,
+        5
+      ],
+      "bad_values": [
+        1,
+        1,
+        2
+      ],
+      "source_table": "test_2-15362194-1",
+      "source_table_sha256": "f8ea0c846823aeeba328cdbe01c2d3bd3ffa699d6cd3636e49b8bd76305a140b"
+    },
+    {
+      "id": "silent:test:86:1",
+      "error": "silent_aggregate",
+      "question": "what is the total when the rank is 4?",
+      "target": "Z100",
+      "gold": "=SUM(FILTER(F2:F19, A2:A19=4))",
+      "bad": "=AVERAGE(FILTER(F2:F19, A2:A19=4))",
+      "variant_edits": [
+        {
+          "A2": 4,
+          "F2": 3
+        },
+        {
+          "A3": 4,
+          "F5": 6
+        }
+      ],
+      "orig_coincides": true,
+      "gold_values": [
+        2,
+        5,
+        16
+      ],
+      "bad_values": [
+        2,
+        2.5,
+        8
+      ],
+      "source_table": "train_2-10929638-3",
+      "source_table_sha256": "7e91b62b0d166fedf76b8cd6d2dd225d75da83deb3204fe2f988d520f07c72fe"
+    },
+    {
+      "id": "silent:test:626:3",
+      "error": "silent_aggregate",
+      "question": "What is the smallest number of extra points for a left halfback?",
+      "target": "Z100",
+      "gold": "=MINIFS(E2:E7,B2:B7,\"Left halfback\")",
+      "bad": "=MAXIFS(E2:E7,B2:B7,\"Left halfback\")",
+      "variant_edits": [
+        {
+          "B3": "Left halfback",
+          "E3": 3
+        },
+        {
+          "B4": "Left halfback",
+          "E2": 6
+        }
+      ],
+      "orig_coincides": true,
+      "gold_values": [
+        2,
+        2,
+        0
+      ],
+      "bad_values": [
+        2,
+        3,
+        6
+      ],
+      "source_table": "test_1-25517718-3",
+      "source_table_sha256": "bcbcc32b6d10f5f9dff6c8b1800268556c681cd2b4413199783037efa99ac213"
+    },
+    {
+      "id": "silent:test:2210:1",
+      "error": "silent_aggregate",
+      "question": "What is the highest rank of rider colin martin?",
+      "target": "Z100",
+      "gold": "=MAXIFS(A2:A7,B2:B7,\"colin martin\")",
+      "bad": "=MINIFS(A2:A7,B2:B7,\"colin martin\")",
+      "variant_edits": [
+        {
+          "B2": "colin martin",
+          "A2": 4
+        },
+        {
+          "B3": "colin martin",
+          "A4": 7
+        }
+      ],
+      "orig_coincides": true,
+      "gold_values": [
+        3,
+        4,
+        7
+      ],
+      "bad_values": [
+        3,
+        3,
+        2
+      ],
+      "source_table": "train_2-18649514-3",
+      "source_table_sha256": "4cfda6d307254c0d41e0aa842fa9467acd9402484b13a11c6779a8b06668088c"
+    },
+    {
+      "id": "silent:test:1555:3",
+      "error": "silent_aggregate",
+      "question": "What is the smallest rank by average for a team averaging 22.8?",
+      "target": "Z100",
+      "gold": "=MIN(FILTER(A2:A11, F2:F11=22.8))",
+      "bad": "=MAX(FILTER(A2:A11, F2:F11=22.8))",
+      "variant_edits": [
+        {
+          "F2": 22.8,
+          "A2": 5
+        },
+        {
+          "F3": 22.8,
+          "A5": 8
+        }
+      ],
+      "orig_coincides": true,
+      "gold_values": [
+        4,
+        4,
+        2
+      ],
+      "bad_values": [
+        4,
+        5,
+        8
+      ],
+      "source_table": "train_1-25391981-3",
+      "source_table_sha256": "e3a3f421da1d56780424812e395c40c4b32b6638e58eaa2c2145185a7424f888"
+    },
+    {
+      "id": "silent:test:2472:0",
+      "error": "silent_aggregate",
+      "question": "What is the highest year for the US Open?",
+      "target": "Z100",
+      "gold": "=MAXIFS(B2:B14,C2:C14,\"us open\")",
+      "bad": "=MINIFS(B2:B14,C2:C14,\"us open\")",
+      "variant_edits": [
+        {
+          "C4": "us open",
+          "B4": 2239
+        },
+        {
+          "C5": "us open",
+          "B3": 2502
+        }
+      ],
+      "orig_coincides": true,
+      "gold_values": [
+        1999,
+        2239,
+        2502
+      ],
+      "bad_values": [
+        1999,
+        1999,
+        2001
+      ],
+      "source_table": "train_2-164910-3",
+      "source_table_sha256": "9ec2a8818218d56707b7a889b9abe379ac5225eff679d114723757a2f02360a9"
+    },
+    {
+      "id": "silent:test:891:3",
+      "error": "silent_aggregate",
+      "question": "What is the latest year when Call of Duty 4: Modern Warfare was the game?",
+      "target": "Z100",
+      "gold": "=MAXIFS(A2:A6,B2:B6,\"call of duty 4: modern warfare\")",
+      "bad": "=MINIFS(A2:A6,B2:B6,\"call of duty 4: modern warfare\")",
+      "variant_edits": [
+        {
+          "B2": "call of duty 4: modern warfare",
+          "A2": 2248
+        },
+        {
+          "B3": "call of duty 4: modern warfare",
+          "A4": 2512
+        }
+      ],
+      "orig_coincides": true,
+      "gold_values": [
+        2007,
+        2248,
+        2512
+      ],
+      "bad_values": [
+        2007,
+        2007,
+        2006
+      ],
+      "source_table": "train_2-1851722-8",
+      "source_table_sha256": "901085f9db3ffa520a9f53de0634550b680309413b602470de81108be1e873b3"
+    },
+    {
+      "id": "silent:test:2744:3",
+      "error": "silent_aggregate",
+      "question": "When was the earliest year that Guillermo Vilas was the runner-up?",
+      "target": "Z100",
+      "gold": "=MINIFS(B2:B15,D2:D15,\"guillermo vilas\")",
+      "bad": "=MAXIFS(B2:B15,D2:D15,\"guillermo vilas\")",
+      "variant_edits": [
+        {
+          "D2": "guillermo vilas",
+          "B2": 2224
+        },
+        {
+          "D3": "guillermo vilas",
+          "B11": 2485
+        }
+      ],
+      "orig_coincides": true,
+      "gold_values": [
+        1986,
+        1986,
+        1978
+      ],
+      "bad_values": [
+        1986,
+        2224,
+        2485
+      ],
+      "source_table": "train_2-16236714-1",
+      "source_table_sha256": "e040c107cf3f6eb78660f2f12df83485ad674d04f597dc0d69f30323d233801a"
+    },
+    {
+      "id": "silent:test:325:1",
+      "error": "silent_aggregate",
+      "question": "What is the lowest founded that has bizerte athletic f.c. as the club?",
+      "target": "Z100",
+      "gold": "=MINIFS(C2:C15,A2:A15,\"bizerte athletic f.c.\")",
+      "bad": "=MAXIFS(C2:C15,A2:A15,\"bizerte athletic f.c.\")",
+      "variant_edits": [
+        {
+          "A2": "bizerte athletic f.c.",
+          "C2": 2159
+        },
+        {
+          "A3": "bizerte athletic f.c.",
+          "C13": 2413
+        }
+      ],
+      "orig_coincides": true,
+      "gold_values": [
+        1928,
+        1928,
+        1920
+      ],
+      "bad_values": [
+        1928,
+        2159,
+        2413
+      ],
+      "source_table": "test_2-17747473-1",
+      "source_table_sha256": "7e1d85b6cd4f3bcbc9aa22a789865f0a40cde8039ff2ff33dec066068e10b5e0"
+    },
+    {
+      "id": "silent:test:2036:1",
+      "error": "silent_aggregate",
+      "question": "What's the maximum wickets taken by players named Bill Lockwood?",
+      "target": "Z100",
+      "gold": "=MAXIFS(E2:E6,A2:A6,\"Bill Lockwood\")",
+      "bad": "=MINIFS(E2:E6,A2:A6,\"Bill Lockwood\")",
+      "variant_edits": [
+        {
+          "A2": "Bill Lockwood",
+          "E2": 168
+        },
+        {
+          "A3": "Bill Lockwood",
+          "E6": 191
+        }
+      ],
+      "orig_coincides": true,
+      "gold_values": [
+        150,
+        168,
+        191
+      ],
+      "bad_values": [
+        150,
+        150,
+        174
+      ],
+      "source_table": "train_1-2482547-5",
+      "source_table_sha256": "e87634ed39da0a3c475120229b0215776f9a7491afe3785ba3bac1bce77e16b9"
+    },
+    {
+      "id": "silent:test:998:1",
+      "error": "silent_aggregate",
+      "question": "What is the least rank for athletes with a time of 6:36.65?",
+      "target": "Z100",
+      "gold": "=MINIFS(A2:A7,D2:D7,\"6:36.65\")",
+      "bad": "=MAXIFS(A2:A7,D2:D7,\"6:36.65\")",
+      "variant_edits": [
+        {
+          "D2": "6:36.65",
+          "A2": 3
+        },
+        {
+          "D4": "6:36.65",
+          "A3": 6
+        }
+      ],
+      "orig_coincides": true,
+      "gold_values": [
+        2,
+        2,
+        3
+      ],
+      "bad_values": [
+        2,
+        3,
+        6
+      ],
+      "source_table": "train_2-18662689-7",
+      "source_table_sha256": "7ab9ce123b5dc0c7bfb1febc398abac112acfee507af6646a93518cda07700cd"
+    },
+    {
+      "id": "silent:test:1322:1",
+      "error": "silent_aggregate",
+      "question": "What was the earliest year featuring Sideline reporter(s) of michelle tafoya and suzy kolber?",
+      "target": "Z100",
+      "gold": "=MINIFS(A2:A6,E2:E6,\"michelle tafoya and suzy kolber\")",
+      "bad": "=MAXIFS(A2:A6,E2:E6,\"michelle tafoya and suzy kolber\")",
+      "variant_edits": [
+        {
+          "E3": "michelle tafoya and suzy kolber",
+          "A3": 2251
+        },
+        {
+          "E4": "michelle tafoya and suzy kolber",
+          "A2": 2515
+        }
+      ],
+      "orig_coincides": true,
+      "gold_values": [
+        2010,
+        2010,
+        2012
+      ],
+      "bad_values": [
+        2010,
+        2251,
+        2515
+      ],
+      "source_table": "test_2-10656249-7",
+      "source_table_sha256": "a70d57af25cf07f72e70baab1311c2fcb92f012c1182639851126de4a05062e0"
+    },
+    {
+      "id": "silent:test:1149:0",
+      "error": "silent_aggregate",
+      "question": "What is the average Round number of Player Adrien Clarke?",
+      "target": "Z100",
+      "gold": "=AVERAGE(FILTER(B2:B15,A2:A15=\"adrien clarke\"))",
+      "bad": "=SUM(FILTER(B2:B15,A2:A15=\"adrien clarke\"))",
+      "variant_edits": [
+        {
+          "A2": "adrien clarke",
+          "B2": 8
+        },
+        {
+          "A3": "adrien clarke",
+          "B15": 12
+        }
+      ],
+      "orig_coincides": true,
+      "gold_values": [
+        7,
+        7.5,
+        6.5
+      ],
+      "bad_values": [
+        7,
+        15,
+        13
+      ],
+      "source_table": "dev_2-12754127-2",
+      "source_table_sha256": "bdca5207f3cc9ca9d74dfd2f2eb06bd22ffcd03bc71336a937ccd484e2a0e5f3"
+    },
+    {
+      "id": "silent:test:841:1",
+      "error": "silent_aggregate",
+      "question": "When allen/moore/wyatt – 4 have the highest amount of assists what is the highest game?",
+      "target": "Z100",
+      "gold": "=MAXIFS(A2:A7,G2:G7,\"Allen/Moore/Wyatt – 4\")",
+      "bad": "=MINIFS(A2:A7,G2:G7,\"Allen/Moore/Wyatt – 4\")",
+      "variant_edits": [
+        {
+          "G2": "Allen/Moore/Wyatt – 4",
+          "A2": 26
+        },
+        {
+          "G3": "Allen/Moore/Wyatt – 4",
+          "A4": 32
+        }
+      ],
+      "orig_coincides": true,
+      "gold_values": [
+        23,
+        26,
+        32
+      ],
+      "bad_values": [
+        23,
+        23,
+        22
+      ],
+      "source_table": "train_1-29556461-8",
+      "source_table_sha256": "62d9db9dc66c34336d50492403d973299caeead6c3a9e5e5b8edc20c710ee93b"
+    },
+    {
+      "id": "silent:test:1801:0",
+      "error": "silent_aggregate",
+      "question": "Which Year is the lowest when the Viewers are 13.7 million?",
+      "target": "Z100",
+      "gold": "=MIN(FILTER(A2:A8,H2:H8=\"13.7 million\"))",
+      "bad": "=MAX(FILTER(A2:A8,H2:H8=\"13.7 million\"))",
+      "variant_edits": [
+        {
+          "H2": "13.7 million",
+          "A2": 2253
+        },
+        {
+          "H3": "13.7 million",
+          "A7": 2518
+        }
+      ],
+      "orig_coincides": true,
+      "gold_values": [
+        2012,
+        2012,
+        2008
+      ],
+      "bad_values": [
+        2012,
+        2253,
+        2518
+      ],
+      "source_table": "dev_2-11691212-4",
+      "source_table_sha256": "f427c7f40914e767c154db20b1e1f2a3283b999f46faafbbc14fa9fb3f9f7550"
+    },
+    {
+      "id": "silent:test:1539:2",
+      "error": "silent_aggregate",
+      "question": "Name the most goals for 56 points",
+      "target": "Z100",
+      "gold": "=MAX(FILTER(G2:G7, F2:F7=56))",
+      "bad": "=MIN(FILTER(G2:G7, F2:F7=56))",
+      "variant_edits": [
+        {
+          "F2": 56,
+          "G2": 289
+        },
+        {
+          "F3": 56,
+          "G4": 325
+        }
+      ],
+      "orig_coincides": true,
+      "gold_values": [
+        258,
+        289,
+        325
+      ],
+      "bad_values": [
+        258,
+        258,
+        293
+      ],
+      "source_table": "train_1-2509505-1",
+      "source_table_sha256": "c49a14e064811b8733e71b76f9805de96002c9fbc1bcd194de17677b5f56cbf4"
+    },
+    {
+      "id": "silent:test:313:1",
+      "error": "silent_aggregate",
+      "question": "What was the latest week that the Tampa Bay Buccaneers were an opponent?",
+      "target": "Z100",
+      "gold": "=MAXIFS(A2:A18,C2:C18,\"tampa bay buccaneers\")",
+      "bad": "=MINIFS(A2:A18,C2:C18,\"tampa bay buccaneers\")",
+      "variant_edits": [
+        {
+          "C2": "tampa bay buccaneers",
+          "A2": 8
+        },
+        {
+          "C3": "tampa bay buccaneers",
+          "A8": 12
+        }
+      ],
+      "orig_coincides": true,
+      "gold_values": [
+        7,
+        8,
+        12
+      ],
+      "bad_values": [
+        7,
+        7,
+        2
+      ],
+      "source_table": "train_2-10147486-2",
+      "source_table_sha256": "4b7cc0d46c31bcaeef3cfc1e8a0180e219451a903872d0b84f7f5e226f946293"
+    },
+    {
+      "id": "silent:test:349:0",
+      "error": "silent_aggregate",
+      "question": "What is the highest rank for PSV - FC Barcelona?",
+      "target": "Z100",
+      "gold": "=MAXIFS(A2:A11,C2:C11,\"psv - fc barcelona\")",
+      "bad": "=MINIFS(A2:A11,C2:C11,\"psv - fc barcelona\")",
+      "variant_edits": [
+        {
+          "C2": "psv - fc barcelona",
+          "A2": 3
+        },
+        {
+          "C4": "psv - fc barcelona",
+          "A3": 6
+        }
+      ],
+      "orig_coincides": true,
+      "gold_values": [
+        2,
+        3,
+        6
+      ],
+      "bad_values": [
+        2,
+        2,
+        3
+      ],
+      "source_table": "test_2-15551831-1",
+      "source_table_sha256": "b74c94e04985483a7d6ba90cc39561fd95dd98fef36628e4f249e0fef3c3ca70"
+    },
+    {
+      "id": "silent:test:774:0",
+      "error": "silent_aggregate",
+      "question": "Name the most number in season for leslie hill",
+      "target": "Z100",
+      "gold": "=MAX(FILTER(B2:B16,D2:D16=\"Leslie Hill\"))",
+      "bad": "=MIN(FILTER(B2:B16,D2:D16=\"Leslie Hill\"))",
+      "variant_edits": [
+        {
+          "D2": "Leslie Hill",
+          "B2": 19
+        },
+        {
+          "D3": "Leslie Hill",
+          "B15": 24
+        }
+      ],
+      "orig_coincides": true,
+      "gold_values": [
+        17,
+        19,
+        24
+      ],
+      "bad_values": [
+        17,
+        17,
+        3
+      ],
+      "source_table": "dev_1-25604014-9",
+      "source_table_sha256": "760ce440aaa55a00ef01c5ebe3c4d37958780ad869f7ac7d6beed3167ef52294"
+    },
+    {
+      "id": "silent:test:2684:2",
+      "error": "silent_aggregate",
+      "question": "Name the max game for attendance being 54774",
+      "target": "Z100",
+      "gold": "=MAX(FILTER(A2:A10, H2:H10=54774))",
+      "bad": "=MIN(FILTER(A2:A10, H2:H10=54774))",
+      "variant_edits": [
+        {
+          "H2": 54774,
+          "A2": 3
+        },
+        {
+          "H4": 54774,
+          "A3": 6
+        }
+      ],
+      "orig_coincides": true,
+      "gold_values": [
+        2,
+        3,
+        6
+      ],
+      "bad_values": [
+        2,
+        2,
+        3
+      ],
+      "source_table": "train_1-16710829-2",
+      "source_table_sha256": "c6b2280d6046f058ce6d20a5227198a7cf35525c2e4e24eb3dff8ea6e934799d"
+    },
+    {
+      "id": "silent:test:290:0",
+      "error": "silent_aggregate",
+      "question": "What is the total number of points when draw is 4?",
+      "target": "Z100",
+      "gold": "=SUM(FILTER(H2:H11, D2:D11=4))",
+      "bad": "=AVERAGE(FILTER(H2:H11, D2:D11=4))",
+      "variant_edits": [
+        {
+          "D2": 4,
+          "H2": 21
+        },
+        {
+          "D3": 4,
+          "H10": 27
+        }
+      ],
+      "orig_coincides": true,
+      "gold_values": [
+        19,
+        40,
+        59
+      ],
+      "bad_values": [
+        19,
+        20,
+        29.5
+      ],
+      "source_table": "train_2-13018938-1",
+      "source_table_sha256": "ada9befb48316234ab228d02366d41b4501e7806c8a3c58bbf1a72664fd48b56"
+    },
+    {
+      "id": "silent:test:2477:3",
+      "error": "silent_aggregate",
+      "question": "what was the lowest elevation in april 2006?",
+      "target": "Z100",
+      "gold": "=MINIFS(E2:E7,A2:A7,\"April 2006\")",
+      "bad": "=MAXIFS(E2:E7,A2:A7,\"April 2006\")",
+      "variant_edits": [
+        {
+          "A3": "April 2006",
+          "E3": 21661
+        },
+        {
+          "A4": "April 2006",
+          "E2": 24178
+        }
+      ],
+      "orig_coincides": true,
+      "gold_values": [
+        19340,
+        19340,
+        22841
+      ],
+      "bad_values": [
+        19340,
+        21661,
+        24178
+      ],
+      "source_table": "train_1-27435931-1",
+      "source_table_sha256": "f30dd40fb32401239f1d5590599df19787743636fada9224922e623834ca240f"
+    },
+    {
+      "id": "silent:test:1141:2",
+      "error": "silent_aggregate",
+      "question": "What is the lowest height for Rans Brempong?",
+      "target": "Z100",
+      "gold": "=MINIFS(B2:B13,A2:A13,\"rans brempong\")",
+      "bad": "=MAXIFS(B2:B13,A2:A13,\"rans brempong\")",
+      "variant_edits": [
+        {
+          "A2": "rans brempong",
+          "B2": 2.54
+        },
+        {
+          "A3": "rans brempong",
+          "B11": 2.65
+        }
+      ],
+      "orig_coincides": true,
+      "gold_values": [
+        2.04,
+        2.04,
+        1.83
+      ],
+      "bad_values": [
+        2.04,
+        2.54,
+        2.65
+      ],
+      "source_table": "train_2-18228282-3",
+      "source_table_sha256": "5b653d82f8e0e227a146434020c02d3add384814cc6248597df689436c6fd745"
+    },
+    {
+      "id": "silent:test:1696:0",
+      "error": "silent_aggregate",
+      "question": "What is the lowest Overs with a Run that is 18?",
+      "target": "Z100",
+      "gold": "=MIN(FILTER(C2:C15,E2:E15=18))",
+      "bad": "=MAX(FILTER(C2:C15,E2:E15=18))",
+      "variant_edits": [
+        {
+          "E3": 18,
+          "C3": 9.2
+        },
+        {
+          "E4": 18,
+          "C2": 10.4
+        }
+      ],
+      "orig_coincides": true,
+      "gold_values": [
+        8,
+        8,
+        10.4
+      ],
+      "bad_values": [
+        8,
+        9.2,
+        111.1
+      ],
+      "source_table": "dev_2-15893020-4",
+      "source_table_sha256": "aebc93063a5f81a6170f026fe77cd38bb732c79983f278e8e110683a016a028d"
+    },
+    {
+      "id": "silent:test:2520:3",
+      "error": "silent_aggregate",
+      "question": "what's the maximum position with winnings  $50,000",
+      "target": "Z100",
+      "gold": "=MAXIFS(A2:A12,D2:D12,\"$50,000\")",
+      "bad": "=MINIFS(A2:A12,D2:D12,\"$50,000\")",
+      "variant_edits": [
+        {
+          "D2": "$50,000",
+          "A2": 5
+        },
+        {
+          "D3": "$50,000",
+          "A5": 8
+        }
+      ],
+      "orig_coincides": true,
+      "gold_values": [
+        4,
+        5,
+        8
+      ],
+      "bad_values": [
+        4,
+        4,
+        2
+      ],
+      "source_table": "train_1-10160447-1",
+      "source_table_sha256": "8d5d190a4940d7b7706d3c424ff90c698a40bf9a1a78d3c6fd7d0104cfad4824"
+    },
+    {
+      "id": "silent:test:1215:2",
+      "error": "silent_condition",
+      "question": "Name the total viewers on hallmark for pilot",
+      "target": "Z100",
+      "gold": "=SUMIFS(F2:F13,B2:B13,\"Pilot\")",
+      "bad": "=SUMIFS(F2:F13,B2:B13,\"Tasers and Mind Erasers\")",
+      "variant_edits": [
+        {
+          "F2": 117600
+        },
+        {
+          "F2": 131253
+        }
+      ],
+      "orig_coincides": false,
+      "gold_values": [
+        105000,
+        117600,
+        131253
+      ],
+      "bad_values": [
+        32000,
+        32000,
+        32000
+      ],
+      "source_table": "train_1-24222929-4",
+      "source_table_sha256": "021d97ccd396c3c446a23fc39260736c907ce509bafdd5c683bdea8a72e23798"
+    },
+    {
+      "id": "silent:test:1622:2",
+      "error": "silent_condition",
+      "question": "Name the total number of laps for 23rd position",
+      "target": "Z100",
+      "gold": "=SUMIFS(E2:E15,F2:F15,\"23rd\")",
+      "bad": "=SUMIFS(E2:E15,F2:F15,\"4th\")",
+      "variant_edits": [
+        {
+          "E15": 365
+        },
+        {
+          "E15": 411
+        }
+      ],
+      "orig_coincides": false,
+      "gold_values": [
+        326,
+        365,
+        411
+      ],
+      "bad_values": [
+        725,
+        725,
+        725
+      ],
+      "source_table": "train_2-1235891-4",
+      "source_table_sha256": "c89d60cec09054286a31587775a82ca05da5825bcabffb7c83411c45b7c6f034"
+    },
+    {
+      "id": "silent:test:1189:1",
+      "error": "silent_condition",
+      "question": "What is the total number of cuts made when the events are more than 3?",
+      "target": "Z100",
+      "gold": "=SUM(FILTER(F2:F6, E2:E6>3))",
+      "bad": "=SUM(FILTER(F2:F6, E2:E6<3))",
+      "variant_edits": [
+        {
+          "F6": 5
+        },
+        {
+          "F6": 8
+        }
+      ],
+      "orig_coincides": false,
+      "gold_values": [
+        4,
+        5,
+        8
+      ],
+      "bad_values": [
+        2,
+        2,
+        2
+      ],
+      "source_table": "test_2-18491777-2",
+      "source_table_sha256": "7cab7c68f3d63c8d38f70fec20089c9f4708beeccef570cbaf32251c63b42c08"
+    },
+    {
+      "id": "silent:test:440:1",
+      "error": "silent_condition",
+      "question": "What is the total for Chuquisaca?",
+      "target": "Z100",
+      "gold": "=SUMIFS(F2:F8,A2:A8,\"Chuquisaca\")",
+      "bad": "=SUMIFS(F2:F8,A2:A8,\"Santa Cruz\")",
+      "variant_edits": [
+        {
+          "F2": 23708
+        },
+        {
+          "F2": 26463
+        }
+      ],
+      "orig_coincides": false,
+      "gold_values": [
+        21168,
+        23708,
+        26463
+      ],
+      "bad_values": [
+        15239,
+        15239,
+        15239
+      ],
+      "source_table": "train_1-21249915-1",
+      "source_table_sha256": "9ead49abc4d4b35401b83f10a32ab19da01f6697401858dbcd7d4e6c5f1566d4"
+    },
+    {
+      "id": "silent:test:2040:0",
+      "error": "silent_condition",
+      "question": "How many games that ended in a draw were played by a team with more than 15 total games?",
+      "target": "Z100",
+      "gold": "=SUM(FILTER(E2:E10, D2:D10>15))",
+      "bad": "=SUM(FILTER(E2:E10, D2:D10<15))",
+      "variant_edits": [
+        {
+          "E5": 5
+        },
+        {
+          "E5": 8
+        }
+      ],
+      "orig_coincides": false,
+      "gold_values": [
+        4,
+        5,
+        8
+      ],
+      "bad_values": [
+        3,
+        3,
+        3
+      ],
+      "source_table": "test_2-15402201-1",
+      "source_table_sha256": "1191a47d0acff0c3542898d17ffef2b2e5de632f9985dd828458c089b5cde7aa"
+    },
+    {
+      "id": "silent:test:1707:1",
+      "error": "silent_condition",
+      "question": "What is the sum of the live viewers for episodes with share over 5?",
+      "target": "Z100",
+      "gold": "=SUM(FILTER(E2:E12, C2:C12>5))",
+      "bad": "=SUM(FILTER(E2:E12, C2:C12<5))",
+      "variant_edits": [
+        {
+          "E2": 5.44
+        },
+        {
+          "E2": 6.15
+        }
+      ],
+      "orig_coincides": false,
+      "gold_values": [
+        4.73,
+        5.44,
+        6.15
+      ],
+      "bad_values": [
+        19,
+        19,
+        19
+      ],
+      "source_table": "train_2-15149563-12",
+      "source_table_sha256": "7d574232d2f2837e0731dc00794e474f8cd91f7cdc16060bd560aa41b52c196b"
+    },
+    {
+      "id": "silent:test:1687:0",
+      "error": "silent_condition",
+      "question": "What is the average grid for the competitiors who had laps smaller than 3?",
+      "target": "Z100",
+      "gold": "=AVERAGE(FILTER(E2:E19,C2:C19<3))",
+      "bad": "=AVERAGE(FILTER(E2:E19,C2:C19>3))",
+      "variant_edits": [
+        {
+          "E19": 13
+        },
+        {
+          "E19": 18
+        }
+      ],
+      "orig_coincides": false,
+      "gold_values": [
+        12,
+        13,
+        18
+      ],
+      "bad_values": [
+        8.7333333333,
+        8.7333333333,
+        8.7333333333
+      ],
+      "source_table": "dev_2-11385308-1",
+      "source_table_sha256": "ea5aa48b33a0c6ee60721e53aade7d6de81ba9ca99997b996dc206024b05b8bc"
+    },
+    {
+      "id": "silent:test:2045:0",
+      "error": "silent_condition",
+      "question": "What is the total number of points for entrants with a Jordan 192 chassis?",
+      "target": "Z100",
+      "gold": "=SUMIFS(E2:E7,C2:C7,\"jordan 192\")",
+      "bad": "=SUMIFS(E2:E7,C2:C7,\"Leyton House CG901\")",
+      "variant_edits": [
+        {
+          "E7": 1
+        },
+        {
+          "E7": 4
+        }
+      ],
+      "orig_coincides": false,
+      "gold_values": [
+        0,
+        1,
+        4
+      ],
+      "bad_values": [
+        1,
+        1,
+        1
+      ],
+      "source_table": "train_2-1226502-2",
+      "source_table_sha256": "606597a12c260d399e3686ab83d933deba5e0e5136ca4d47094f5bd6f06f3192"
+    },
+    {
+      "id": "silent:test:660:1",
+      "error": "silent_condition",
+      "question": "What is the highest rank for the team that raced a time of 6:50.40?",
+      "target": "Z100",
+      "gold": "=MAX(FILTER(A2:A7,D2:D7=\"6:50.40\"))",
+      "bad": "=MAX(FILTER(A2:A7,D2:D7=\"6:53.26\"))",
+      "variant_edits": [
+        {
+          "A3": 3
+        },
+        {
+          "A3": 6
+        }
+      ],
+      "orig_coincides": false,
+      "gold_values": [
+        2,
+        3,
+        6
+      ],
+      "bad_values": [
+        3,
+        3,
+        3
+      ],
+      "source_table": "dev_2-18662643-11",
+      "source_table_sha256": "7da3cedfd6d875512c2cdae660d3033d7dc50e2a7c239fa597b5166efea64830"
+    },
+    {
+      "id": "silent:test:1604:0",
+      "error": "silent_condition",
+      "question": "What is the highest place for song that was draw number 6?",
+      "target": "Z100",
+      "gold": "=MAX(FILTER(E2:E11, A2:A11=6))",
+      "bad": "=MAX(FILTER(E2:E11, A2:A11=1))",
+      "variant_edits": [
+        {
+          "E7": 9
+        },
+        {
+          "E7": 13
+        }
+      ],
+      "orig_coincides": false,
+      "gold_values": [
+        8,
+        9,
+        13
+      ],
+      "bad_values": [
+        7,
+        7,
+        7
+      ],
+      "source_table": "train_2-15668066-1",
+      "source_table_sha256": "be250e7dc61d85278a77a9d00cca75b004b1ecd6d7d698b675136f10b3a6e757"
+    },
+    {
+      "id": "silent:test:2197:1",
+      "error": "silent_condition",
+      "question": "What's listed for the lowest Year that a Silver of Kim Kyung-Ho?",
+      "target": "Z100",
+      "gold": "=MINIFS(A2:A10,D2:D10,\"kim kyung-ho\")",
+      "bad": "=MINIFS(A2:A10,D2:D10,\"Chung Jae-Hun\")",
+      "variant_edits": [
+        {
+          "A7": 2238
+        },
+        {
+          "A7": 2501
+        }
+      ],
+      "orig_coincides": false,
+      "gold_values": [
+        1998,
+        2238,
+        2501
+      ],
+      "bad_values": [
+        1994,
+        1994,
+        1994
+      ],
+      "source_table": "train_2-14769579-3",
+      "source_table_sha256": "6ede945e794fe0a30989fb7467722db998c3a5d9ef18924a1d0a2a8ced7dfe66"
+    },
+    {
+      "id": "silent:test:1343:0",
+      "error": "silent_condition",
+      "question": "What is the highest Points with a Lost total of 8?",
+      "target": "Z100",
+      "gold": "=MAX(FILTER(C2:C15, F2:F15=8))",
+      "bad": "=MAX(FILTER(C2:C15, F2:F15=14))",
+      "variant_edits": [
+        {
+          "C6": 36
+        },
+        {
+          "C6": 43
+        }
+      ],
+      "orig_coincides": false,
+      "gold_values": [
+        32,
+        36,
+        43
+      ],
+      "bad_values": [
+        22,
+        22,
+        22
+      ],
+      "source_table": "train_2-15369962-1",
+      "source_table_sha256": "056924f4a433037e5182824f415ca5aea43921ab80fcdc997afd2ce2625fe2a3"
+    },
+    {
+      "id": "silent:test:2245:1",
+      "error": "silent_condition",
+      "question": "What is the latest Date, when Label is Captain Oi! Records?",
+      "target": "Z100",
+      "gold": "=MAXIFS(B2:B9,C2:C9,\"captain oi! records\")",
+      "bad": "=MAXIFS(B2:B9,C2:C9,\"Taang! Records\")",
+      "variant_edits": [
+        {
+          "B4": 2238
+        },
+        {
+          "B5": 2505
+        }
+      ],
+      "orig_coincides": false,
+      "gold_values": [
+        2002,
+        2238,
+        2505
+      ],
+      "bad_values": [
+        2008,
+        2008,
+        2008
+      ],
+      "source_table": "train_2-15682621-2",
+      "source_table_sha256": "0bb8a37e6a094be8b3d43ffc90a9135c71ad9b5ccfaabe1c890657e02ff69536"
+    },
+    {
+      "id": "silent:test:2318:3",
+      "error": "silent_condition",
+      "question": "What is the average round of the number 16 pick?",
+      "target": "Z100",
+      "gold": "=AVERAGE(FILTER(A2:A8, B2:B8=16))",
+      "bad": "=AVERAGE(FILTER(A2:A8, B2:B8=32))",
+      "variant_edits": [
+        {
+          "A3": 3
+        },
+        {
+          "A3": 6
+        }
+      ],
+      "orig_coincides": false,
+      "gold_values": [
+        2,
+        3,
+        6
+      ],
+      "bad_values": [
+        4,
+        4,
+        4
+      ],
+      "source_table": "train_2-11994830-1",
+      "source_table_sha256": "085a7d45119e0a1b8a3c1c46f8d8bea7e530502d0270b31a8f6e9756d54c61e7"
+    },
+    {
+      "id": "silent:test:1916:1",
+      "error": "silent_condition",
+      "question": "What was the earliest game with a record of 16–4–3?",
+      "target": "Z100",
+      "gold": "=MINIFS(A2:A15,E2:E15,\"16–4–3\")",
+      "bad": "=MINIFS(A2:A15,E2:E15,\"24–7–4\")",
+      "variant_edits": [
+        {
+          "A3": 26
+        },
+        {
+          "A3": 32
+        }
+      ],
+      "orig_coincides": false,
+      "gold_values": [
+        23,
+        26,
+        32
+      ],
+      "bad_values": [
+        35,
+        35,
+        35
+      ],
+      "source_table": "train_2-14305802-4",
+      "source_table_sha256": "4a9501cc0de33e813ae249c9ce10030a019169301a52c275cf56cd6be81c298a"
+    },
+    {
+      "id": "silent:test:222:4",
+      "error": "silent_condition",
+      "question": "When the q1 time is 1:16.218 what is the highest q1 pos? ",
+      "target": "Z100",
+      "gold": "=MAXIFS(G2:G18,F2:F18,\"1:16.218\")",
+      "bad": "=MAXIFS(G2:G18,F2:F18,\"1:15.128\")",
+      "variant_edits": [
+        {
+          "G12": 13
+        },
+        {
+          "G12": 18
+        }
+      ],
+      "orig_coincides": false,
+      "gold_values": [
+        12,
+        13,
+        18
+      ],
+      "bad_values": [
+        6,
+        6,
+        6
+      ],
+      "source_table": "test_1-1924975-1",
+      "source_table_sha256": "d8784ed521813e027799fb78810d3724a77cd4edea8c3338a8d4deaf5424bf2e"
+    },
+    {
+      "id": "silent:test:205:1",
+      "error": "silent_condition",
+      "question": "What are grid 4's average points?",
+      "target": "Z100",
+      "gold": "=AVERAGE(FILTER(F2:F19, E2:E19=4))",
+      "bad": "=AVERAGE(FILTER(F2:F19, E2:E19=15))",
+      "variant_edits": [
+        {
+          "F16": 7
+        },
+        {
+          "F16": 11
+        }
+      ],
+      "orig_coincides": false,
+      "gold_values": [
+        6,
+        7,
+        11
+      ],
+      "bad_values": [
+        3,
+        3,
+        3
+      ],
+      "source_table": "train_2-16874390-2",
+      "source_table_sha256": "5b7dc43f8e31290e12f2a8bf02b17bcfb162f89ef100f57073231f0df68010ed"
+    },
+    {
+      "id": "silent:test:115:2",
+      "error": "silent_condition",
+      "question": "What's the Lowest Volume Number that was published November 2004?",
+      "target": "Z100",
+      "gold": "=MIN(FILTER(A2:A13,D2:D13=\"november 2004\"))",
+      "bad": "=MIN(FILTER(A2:A13,D2:D13=\"January 2007\"))",
+      "variant_edits": [
+        {
+          "A7": 7
+        },
+        {
+          "A7": 11
+        }
+      ],
+      "orig_coincides": false,
+      "gold_values": [
+        6,
+        7,
+        11
+      ],
+      "bad_values": [
+        12,
+        12,
+        12
+      ],
+      "source_table": "dev_2-144367-5",
+      "source_table_sha256": "28dbac3e1138586cef8fcabed99e1946f1c860ffee9d33498068ed44e586f959"
+    },
+    {
+      "id": "silent:test:513:1",
+      "error": "silent_condition",
+      "question": "What was Great Britain's total time?",
+      "target": "Z100",
+      "gold": "=SUMIFS(E2:E9,D2:D9,\"great britain\")",
+      "bad": "=SUMIFS(E2:E9,D2:D9,\"Australia\")",
+      "variant_edits": [
+        {
+          "E7": 61.58
+        },
+        {
+          "E7": 69.61
+        }
+      ],
+      "orig_coincides": false,
+      "gold_values": [
+        53.55,
+        61.58,
+        69.61
+      ],
+      "bad_values": [
+        51.96,
+        51.96,
+        51.96
+      ],
+      "source_table": "test_2-12446342-4",
+      "source_table_sha256": "cdab4a54fdada2afee32552ca768d31c2857bfc74d82a822bc42a004babf0a27"
+    },
+    {
+      "id": "silent:test:2448:0",
+      "error": "silent_condition",
+      "question": "What's the total of Year that's got a Team of Porsche Kremer Racing?",
+      "target": "Z100",
+      "gold": "=SUMIFS(A2:A6,C2:C6,\"porsche kremer racing\")",
+      "bad": "=SUMIFS(A2:A6,C2:C6,\"Mazdaspeed Co. Ltd.\")",
+      "variant_edits": [
+        {
+          "A6": 2225
+        },
+        {
+          "A6": 2487
+        }
+      ],
+      "orig_coincides": false,
+      "gold_values": [
+        1987,
+        2225,
+        2487
+      ],
+      "bad_values": [
+        5970,
+        5970,
+        5970
+      ],
+      "source_table": "test_2-1353450-3",
+      "source_table_sha256": "0a23f091070650ea74c815c0ad28bcdaf0ef2793fe7af17f6559f43bb795d5ea"
+    },
+    {
+      "id": "silent:test:467:0",
+      "error": "silent_condition",
+      "question": "What was the highest attendance against Real Juventud?",
+      "target": "Z100",
+      "gold": "=MAXIFS(E2:E6,D2:D6,\"real juventud\")",
+      "bad": "=MAXIFS(E2:E6,D2:D6,\"Deportes Savio\")",
+      "variant_edits": [
+        {
+          "E5": 1353
+        },
+        {
+          "E5": 1513
+        }
+      ],
+      "orig_coincides": false,
+      "gold_values": [
+        1208,
+        1353,
+        1513
+      ],
+      "bad_values": [
+        1594,
+        1594,
+        1594
+      ],
+      "source_table": "train_2-17026847-6",
+      "source_table_sha256": "09e0643237b4cb6556e34590fce99a8dc52c66a4036bb608365daeeefc47e3fd"
+    },
+    {
+      "id": "silent:test:2093:5",
+      "error": "silent_condition",
+      "question": "what is the total number of pick # where nhl team is philadelphia flyers",
+      "target": "Z100",
+      "gold": "=SUMIFS(A2:A15,E2:E15,\"Philadelphia Flyers\")",
+      "bad": "=SUMIFS(A2:A15,E2:E15,\"Detroit Red Wings\")",
+      "variant_edits": [
+        {
+          "A9": 103
+        },
+        {
+          "A9": 118
+        }
+      ],
+      "orig_coincides": false,
+      "gold_values": [
+        92,
+        103,
+        118
+      ],
+      "bad_values": [
+        86,
+        86,
+        86
+      ],
+      "source_table": "train_1-1213511-7",
+      "source_table_sha256": "30fde3db8125a5d2287761f01da61954f904ebd3cf7079e4a38a5dd455e7c76a"
+    },
+    {
+      "id": "silent:test:1833:4",
+      "error": "silent_condition",
+      "question": "Name the least year for walter hagen",
+      "target": "Z100",
+      "gold": "=MINIFS(A2:A7,F2:F7,\"Walter Hagen\")",
+      "bad": "=MINIFS(A2:A7,F2:F7,\"Bobby Jones\")",
+      "variant_edits": [
+        {
+          "A4": 2154
+        },
+        {
+          "A4": 2407
+        }
+      ],
+      "orig_coincides": false,
+      "gold_values": [
+        1923,
+        2154,
+        2407
+      ],
+      "bad_values": [
+        1922,
+        1922,
+        1922
+      ],
+      "source_table": "train_1-225880-1",
+      "source_table_sha256": "9f72145d9e5ba8723a8930f33588beec8d51ad583b4145a2980f9f22d2b76109"
+    },
+    {
+      "id": "silent:test:967:1",
+      "error": "silent_condition",
+      "question": "Which tournament has the highest number of cuts while also having 4 top 25 appearances?",
+      "target": "Z100",
+      "gold": "=MAX(FILTER(F2:F6, D2:D6=4))",
+      "bad": "=MAX(FILTER(F2:F6, D2:D6=1))",
+      "variant_edits": [
+        {
+          "F2": 7
+        },
+        {
+          "F2": 11
+        }
+      ],
+      "orig_coincides": false,
+      "gold_values": [
+        6,
+        7,
+        11
+      ],
+      "bad_values": [
+        3,
+        3,
+        3
+      ],
+      "source_table": "train_2-10856203-5",
+      "source_table_sha256": "0a56cb65a45a6a46855187bfd4de2598a8b44ab14b00fa38225632c42716fcb1"
+    },
+    {
+      "id": "silent:test:2451:3",
+      "error": "silent_condition",
+      "question": "What is the largest goal with a Score of 3-0?",
+      "target": "Z100",
+      "gold": "=MAXIFS(A2:A6,D2:D6,\"3-0\")",
+      "bad": "=MAXIFS(A2:A6,D2:D6,\"1-0\")",
+      "variant_edits": [
+        {
+          "A6": 6
+        },
+        {
+          "A6": 9
+        }
+      ],
+      "orig_coincides": false,
+      "gold_values": [
+        5,
+        6,
+        9
+      ],
+      "bad_values": [
+        4,
+        4,
+        4
+      ],
+      "source_table": "train_2-12257608-1",
+      "source_table_sha256": "a3cbffcbb6ad53f89ec86178e6a41f0be16f1740fbd5520ee0da7a4d922eb316"
+    },
+    {
+      "id": "silent:test:107:2",
+      "error": "silent_condition",
+      "question": "What is the largest points number where the difference is 12?",
+      "target": "Z100",
+      "gold": "=MAX(FILTER(C2:C8, H2:H8=12))",
+      "bad": "=MAX(FILTER(C2:C8, H2:H8=4))",
+      "variant_edits": [
+        {
+          "C3": 21
+        },
+        {
+          "C3": 27
+        }
+      ],
+      "orig_coincides": false,
+      "gold_values": [
+        19,
+        21,
+        27
+      ],
+      "bad_values": [
+        15,
+        15,
+        15
+      ],
+      "source_table": "test_2-15354254-1",
+      "source_table_sha256": "9a7808a11530c1e07080d83155a2830ad3403ef023ee131c57de51180d8147c4"
+    },
+    {
+      "id": "silent:test:2412:2",
+      "error": "silent_condition",
+      "question": "What is the sum of Year, when Result is 9th?",
+      "target": "Z100",
+      "gold": "=SUMIFS(A2:A6,D2:D6,\"9th\")",
+      "bad": "=SUMIFS(A2:A6,D2:D6,\"14th\")",
+      "variant_edits": [
+        {
+          "A5": 2249
+        },
+        {
+          "A5": 2513
+        }
+      ],
+      "orig_coincides": false,
+      "gold_values": [
+        2008,
+        2249,
+        2513
+      ],
+      "bad_values": [
+        2007,
+        2007,
+        2007
+      ],
+      "source_table": "train_2-16909739-1",
+      "source_table_sha256": "089fa60d2ab3545a4240174bfdca797d9e703273cb7f94e4d079ffd707041e03"
+    },
+    {
+      "id": "silent:test:2193:0",
+      "error": "silent_condition",
+      "question": "What's the lowest rank of a player who played in 2012?",
+      "target": "Z100",
+      "gold": "=MIN(FILTER(B2:B20, C2:C20=2012))",
+      "bad": "=MIN(FILTER(B2:B20, C2:C20=2009))",
+      "variant_edits": [
+        {
+          "B10": 2253
+        },
+        {
+          "B10": 2518
+        }
+      ],
+      "orig_coincides": false,
+      "gold_values": [
+        2012,
+        2253,
+        2518
+      ],
+      "bad_values": [
+        2009,
+        2009,
+        2009
+      ],
+      "source_table": "train_2-12509095-16",
+      "source_table_sha256": "95ac526ad0b8de8e6b0a0ae06ec38e672f508bd0ffaacce1e2722c15023eaacc"
+    },
+    {
+      "id": "silent:test:1958:3",
+      "error": "silent_condition",
+      "question": "Name the most serial number for feb 1994",
+      "target": "Z100",
+      "gold": "=MAXIFS(B2:B6,E2:E6,\"Feb 1994\")",
+      "bad": "=MAXIFS(B2:B6,E2:E6,\"Sep 1997\")",
+      "variant_edits": [
+        {
+          "B3": 643
+        },
+        {
+          "B3": 721
+        }
+      ],
+      "orig_coincides": false,
+      "gold_values": [
+        574,
+        643,
+        721
+      ],
+      "bad_values": [
+        580,
+        580,
+        580
+      ],
+      "source_table": "train_1-29002641-1",
+      "source_table_sha256": "940f36065f83463ca59aceb39c2954ca0e75dc639c34c51f317368ed795d1b0b"
+    },
+    {
+      "id": "silent:test:1487:2",
+      "error": "silent_condition",
+      "question": "What's the largest amount of wins Texas has? ",
+      "target": "Z100",
+      "gold": "=MAX(FILTER(C2:C12,B2:B12=\"Texas\"))",
+      "bad": "=MAX(FILTER(C2:C12,B2:B12=\"Missouri\"))",
+      "variant_edits": [
+        {
+          "C7": 2
+        },
+        {
+          "C7": 5
+        }
+      ],
+      "orig_coincides": false,
+      "gold_values": [
+        1,
+        2,
+        5
+      ],
+      "bad_values": [
+        0,
+        0,
+        0
+      ],
+      "source_table": "dev_1-16225511-2",
+      "source_table_sha256": "6ea1a445d1032332fa4ddca1a1f06b60aa68c8035743b5e13b3b5c025ae2014c"
+    },
+    {
+      "id": "silent:test:549:0",
+      "error": "silent_range",
+      "question": "What was the earliest week the Titans played at Ford Field?",
+      "target": "Z100",
+      "gold": "=MINIFS(A2:A18,E2:E18,\"ford field\")",
+      "bad": "=MINIFS(A3:A18,E3:E18,\"ford field\")",
+      "variant_edits": [
+        {
+          "E2": "ford field",
+          "A2": 2
+        },
+        {
+          "E2": "ford field",
+          "A2": 5
+        }
+      ],
+      "orig_coincides": true,
+      "gold_values": [
+        13,
+        2,
+        5
+      ],
+      "bad_values": [
+        13,
+        13,
+        13
+      ],
+      "source_table": "test_2-15601837-2",
+      "source_table_sha256": "8a931214f8c48af27fcdc8563b8993a228e5596a5c8dcdf730f4cad35f239c48"
+    },
+    {
+      "id": "silent:test:704:0",
+      "error": "silent_range",
+      "question": "For the 2013 completion schedule, what is the total S.no.?",
+      "target": "Z100",
+      "gold": "=SUM(FILTER(A2:A9, E2:E9=2013))",
+      "bad": "=SUM(FILTER(A2:A8, E2:E8=2013))",
+      "variant_edits": [
+        {
+          "E9": 2013,
+          "A9": 9
+        },
+        {
+          "E9": 2013,
+          "A9": 13
+        }
+      ],
+      "orig_coincides": true,
+      "gold_values": [
+        2,
+        11,
+        15
+      ],
+      "bad_values": [
+        2,
+        2,
+        2
+      ],
+      "source_table": "train_2-18145877-2",
+      "source_table_sha256": "d5bb00aa3df31f4032465aced6d9e83eda8c42a176761b54e3eb8c4ad9fbf30c"
+    },
+    {
+      "id": "silent:test:1915:2",
+      "error": "silent_range",
+      "question": "When the away team is Millwall, what is the total possible amount of tie numbers?",
+      "target": "Z100",
+      "gold": "=SUMIFS(A2:A8,D2:D8,\"Millwall\")",
+      "bad": "=SUMIFS(A2:A7,D2:D7,\"Millwall\")",
+      "variant_edits": [
+        {
+          "D8": "Millwall",
+          "A8": 12
+        },
+        {
+          "D8": "Millwall",
+          "A8": 17
+        }
+      ],
+      "orig_coincides": true,
+      "gold_values": [
+        6,
+        18,
+        23
+      ],
+      "bad_values": [
+        6,
+        6,
+        6
+      ],
+      "source_table": "test_1-24887326-7",
+      "source_table_sha256": "39585932347cecd21759245f48251cacf0b6f9ea29279e0b096aa99980752ab0"
+    },
+    {
+      "id": "silent:test:146:3",
+      "error": "silent_range",
+      "question": "What is the highest total to par of +9?",
+      "target": "Z100",
+      "gold": "=MAX(FILTER(D2:D6, E2:E6=9))",
+      "bad": "=MAX(FILTER(D3:D6, E3:E6=9))",
+      "variant_edits": [
+        {
+          "E2": 9,
+          "D2": 299
+        },
+        {
+          "E2": 9,
+          "D2": 337
+        }
+      ],
+      "orig_coincides": true,
+      "gold_values": [
+        289,
+        299,
+        337
+      ],
+      "bad_values": [
+        289,
+        289,
+        289
+      ],
+      "source_table": "train_2-18116595-2",
+      "source_table_sha256": "9f6e8a3bab065a0d55c3e2f59d97c5cbc16ec7404183d3ac5c2206b6dd7d1758"
+    },
+    {
+      "id": "silent:test:149:1",
+      "error": "silent_range",
+      "question": "What is the total round of the tight end position player?",
+      "target": "Z100",
+      "gold": "=SUMIFS(C2:C7,B2:B7,\"tight end\")",
+      "bad": "=SUMIFS(C3:C7,B3:B7,\"tight end\")",
+      "variant_edits": [
+        {
+          "B2": "tight end",
+          "C2": 2
+        },
+        {
+          "B2": "tight end",
+          "C2": 5
+        }
+      ],
+      "orig_coincides": true,
+      "gold_values": [
+        3,
+        5,
+        8
+      ],
+      "bad_values": [
+        3,
+        3,
+        3
+      ],
+      "source_table": "train_2-17249036-15",
+      "source_table_sha256": "dc5c6096b7382d11e9819d36bf1d5c97534723acf39b07e20adcfacdbed48627"
+    },
+    {
+      "id": "silent:test:2056:0",
+      "error": "silent_range",
+      "question": "What was the highest season with Barwa International Campos Team as champion?",
+      "target": "Z100",
+      "gold": "=MAXIFS(A2:A10,E2:E10,\"barwa international campos team\")",
+      "bad": "=MAXIFS(A3:A10,E3:E10,\"barwa international campos team\")",
+      "variant_edits": [
+        {
+          "E2": "barwa international campos team",
+          "A2": 2246
+        },
+        {
+          "E2": "barwa international campos team",
+          "A2": 2509
+        }
+      ],
+      "orig_coincides": true,
+      "gold_values": [
+        2008,
+        2246,
+        2509
+      ],
+      "bad_values": [
+        2008,
+        2008,
+        2008
+      ],
+      "source_table": "train_2-1430822-5",
+      "source_table_sha256": "c21f57b30ce4009aa9f26261606de668214556a182fe407cb9bd931755cc30e7"
+    },
+    {
+      "id": "silent:test:2423:0",
+      "error": "silent_range",
+      "question": "What is are the highest matches with £5,000 in prize money?",
+      "target": "Z100",
+      "gold": "=MAXIFS(C2:C11,F2:F11,\"£5,000\")",
+      "bad": "=MAXIFS(C3:C11,F3:F11,\"£5,000\")",
+      "variant_edits": [
+        {
+          "F2": "£5,000",
+          "C2": 57
+        },
+        {
+          "F2": "£5,000",
+          "C2": 67
+        }
+      ],
+      "orig_coincides": true,
+      "gold_values": [
+        32,
+        57,
+        67
+      ],
+      "bad_values": [
+        32,
+        32,
+        32
+      ],
+      "source_table": "train_2-17972198-1",
+      "source_table_sha256": "0310bb48f9921e642a35498e143e0039356d1d6a98ae5828b5dce532ee0bb210"
+    },
+    {
+      "id": "silent:test:490:0",
+      "error": "silent_range",
+      "question": "Name the least year for paris, france venue",
+      "target": "Z100",
+      "gold": "=MINIFS(A2:A16,C2:C16,\"paris, france\")",
+      "bad": "=MINIFS(A3:A16,C3:C16,\"paris, france\")",
+      "variant_edits": [
+        {
+          "C2": "paris, france",
+          "A2": 2230
+        },
+        {
+          "C2": "paris, france",
+          "A2": 2492
+        }
+      ],
+      "orig_coincides": true,
+      "gold_values": [
+        0,
+        2230,
+        2492
+      ],
+      "bad_values": [
+        0,
+        0,
+        0
+      ],
+      "source_table": "train_2-13252480-1",
+      "source_table_sha256": "d4ec610504e97842a128bf51db95ed6c8474b59ad7164cfc1587c8ae8b006e7a"
+    },
+    {
+      "id": "silent:test:465:0",
+      "error": "silent_range",
+      "question": "What was the largest attended game?",
+      "target": "Z100",
+      "gold": "=MAX(F2:F15)",
+      "bad": "=MAX(F2:F14)",
+      "variant_edits": [
+        {
+          "F15": 18957
+        },
+        {
+          "F15": 21161
+        }
+      ],
+      "orig_coincides": true,
+      "gold_values": [
+        21081,
+        21081,
+        21161
+      ],
+      "bad_values": [
+        21081,
+        21081,
+        21081
+      ],
+      "source_table": "dev_1-23486853-5",
+      "source_table_sha256": "46673d522557b786435535f2ca751d01a111127181716352d54ca2cff0f8691f"
+    },
+    {
+      "id": "silent:test:860:2",
+      "error": "silent_range",
+      "question": "Name the total apps for league apps being 4",
+      "target": "Z100",
+      "gold": "=SUM(FILTER(H2:H19, D2:D19=4))",
+      "bad": "=SUM(FILTER(H3:H19, D3:D19=4))",
+      "variant_edits": [
+        {
+          "D2": 4,
+          "H2": 19
+        },
+        {
+          "D2": 4,
+          "H2": 24
+        }
+      ],
+      "orig_coincides": true,
+      "gold_values": [
+        5,
+        24,
+        29
+      ],
+      "bad_values": [
+        5,
+        5,
+        5
+      ],
+      "source_table": "test_1-27086613-5",
+      "source_table_sha256": "f795412df4d7709a8e81bd9b456706e76c0f356e775301749f0dca36f7307a3c"
+    },
+    {
+      "id": "silent:test:2392:0",
+      "error": "silent_range",
+      "question": "Name the most extra points for john heston",
+      "target": "Z100",
+      "gold": "=MAXIFS(C2:C9,A2:A9,\"John Heston\")",
+      "bad": "=MAXIFS(C3:C9,A3:A9,\"John Heston\")",
+      "variant_edits": [
+        {
+          "A2": "John Heston",
+          "C2": 8
+        },
+        {
+          "A2": "John Heston",
+          "C2": 12
+        }
+      ],
+      "orig_coincides": true,
+      "gold_values": [
+        0,
+        8,
+        12
+      ],
+      "bad_values": [
+        0,
+        0,
+        0
+      ],
+      "source_table": "train_1-14341967-2",
+      "source_table_sha256": "ab749b03489872d9235336f8d065007227bf32169fbe1ea5ddf892b0a56bffa7"
+    },
+    {
+      "id": "silent:test:353:1",
+      "error": "silent_range",
+      "question": "what is the highest mccain # where obama got 33.7%",
+      "target": "Z100",
+      "gold": "=MAXIFS(B2:B17,E2:E17,\"33.7%\")",
+      "bad": "=MAXIFS(B3:B17,E3:E17,\"33.7%\")",
+      "variant_edits": [
+        {
+          "E2": "33.7%",
+          "B2": 12789
+        },
+        {
+          "E2": "33.7%",
+          "B2": 14277
+        }
+      ],
+      "orig_coincides": true,
+      "gold_values": [
+        3586,
+        12789,
+        14277
+      ],
+      "bad_values": [
+        3586,
+        3586,
+        3586
+      ],
+      "source_table": "train_1-20424014-1",
+      "source_table_sha256": "85a53cf3fdf4f9d93fa2a5c98590aef363cebe320e14bdb19fdaf114296517fd"
+    },
+    {
+      "id": "silent:test:2424:0",
+      "error": "silent_range",
+      "question": "The record of 7-3 had the largest attendance of what?",
+      "target": "Z100",
+      "gold": "=MAXIFS(H2:H14,G2:G14,\"7-3\")",
+      "bad": "=MAXIFS(H3:H14,G3:G14,\"7-3\")",
+      "variant_edits": [
+        {
+          "G2": "7-3",
+          "H2": 63019
+        },
+        {
+          "G2": "7-3",
+          "H2": 70337
+        }
+      ],
+      "orig_coincides": true,
+      "gold_values": [
+        47924,
+        63019,
+        70337
+      ],
+      "bad_values": [
+        47924,
+        47924,
+        47924
+      ],
+      "source_table": "train_1-10361453-2",
+      "source_table_sha256": "41f9219111487e29d6bc1dec411accdbfd843c96935c95c037b3df5c27d19fc8"
+    },
+    {
+      "id": "silent:test:632:1",
+      "error": "silent_range",
+      "question": "What was the maximum population of the country with Quito as capital?",
+      "target": "Z100",
+      "gold": "=MAXIFS(C2:C16,E2:E16,\"Quito\")",
+      "bad": "=MAXIFS(C3:C16,E3:E16,\"Quito\")",
+      "variant_edits": [
+        {
+          "E2": "Quito",
+          "C2": 45339840
+        },
+        {
+          "E2": "Quito",
+          "C2": 50602503
+        }
+      ],
+      "orig_coincides": true,
+      "gold_values": [
+        14573101,
+        45339840,
+        50602503
+      ],
+      "bad_values": [
+        14573101,
+        14573101,
+        14573101
+      ],
+      "source_table": "test_1-26769-1",
+      "source_table_sha256": "2c2579b9daf6c75a162fd841e1525cd0dc88c0b280a15f450f170402189da627"
+    },
+    {
+      "id": "silent:test:2216:3",
+      "error": "silent_range",
+      "question": "What is the sum of the wards/branches in Arkansas of the North Little Rock Arkansas stake?",
+      "target": "Z100",
+      "gold": "=SUMIFS(C2:C6,A2:A6,\"north little rock arkansas\")",
+      "bad": "=SUMIFS(C3:C6,A3:A6,\"north little rock arkansas\")",
+      "variant_edits": [
+        {
+          "A2": "north little rock arkansas",
+          "C2": 6
+        },
+        {
+          "A2": "north little rock arkansas",
+          "C2": 9
+        }
+      ],
+      "orig_coincides": true,
+      "gold_values": [
+        16,
+        22,
+        25
+      ],
+      "bad_values": [
+        16,
+        16,
+        16
+      ],
+      "source_table": "train_2-15978776-2",
+      "source_table_sha256": "6fcd400e1cf6096f18ac4abe6578927142644fdc6d4059568a6042783c18df47"
+    },
+    {
+      "id": "silent:test:935:0",
+      "error": "silent_range",
+      "question": "What is the latest year in Annecy, France?",
+      "target": "Z100",
+      "gold": "=MAXIFS(A2:A8,C2:C8,\"annecy, france\")",
+      "bad": "=MAXIFS(A3:A8,C3:C8,\"annecy, france\")",
+      "variant_edits": [
+        {
+          "C2": "annecy, france",
+          "A2": 2238
+        },
+        {
+          "C2": "annecy, france",
+          "A2": 2501
+        }
+      ],
+      "orig_coincides": true,
+      "gold_values": [
+        0,
+        2238,
+        2501
+      ],
+      "bad_values": [
+        0,
+        0,
+        0
+      ],
+      "source_table": "test_2-11409339-1",
+      "source_table_sha256": "a28f322cf89e82e65daa6b1356d30d67d7eef5b56e16ac5e81b73305f7bac3ed"
+    },
+    {
+      "id": "silent:test:1330:0",
+      "error": "silent_range",
+      "question": "What is the sum of Pick #, when College is Laurier?",
+      "target": "Z100",
+      "gold": "=SUMIFS(A2:A9,E2:E9,\"laurier\")",
+      "bad": "=SUMIFS(A2:A8,E2:E8,\"laurier\")",
+      "variant_edits": [
+        {
+          "E9": "laurier",
+          "A9": 45
+        },
+        {
+          "E9": "laurier",
+          "A9": 53
+        }
+      ],
+      "orig_coincides": true,
+      "gold_values": [
+        34,
+        79,
+        87
+      ],
+      "bad_values": [
+        34,
+        34,
+        34
+      ],
+      "source_table": "train_2-16575609-5",
+      "source_table_sha256": "dfd318a9a474af98b411df9b3f98480364527a197bba866decef2d26e386414a"
+    },
+    {
+      "id": "silent:test:606:1",
+      "error": "silent_range",
+      "question": "What is the smallest enrollment for institutions founded in exactly 1880?",
+      "target": "Z100",
+      "gold": "=MIN(FILTER(F2:F9, D2:D9=1880))",
+      "bad": "=MIN(FILTER(F2:F8, D2:D8=1880))",
+      "variant_edits": [
+        {
+          "D9": 1880,
+          "F9": 1562
+        },
+        {
+          "D9": 1880,
+          "F9": 1747
+        }
+      ],
+      "orig_coincides": true,
+      "gold_values": [
+        1600,
+        1562,
+        1600
+      ],
+      "bad_values": [
+        1600,
+        1600,
+        1600
+      ],
+      "source_table": "test_1-1974443-1",
+      "source_table_sha256": "c3b57216397a5166bfe4951a3ee7e9dddde02bebe7364f5c1dd9d07f8761acfa"
+    },
+    {
+      "id": "silent:test:853:5",
+      "error": "silent_range",
+      "question": "What is the highest year premiered when Benjamin Castaldi is main presenter?",
+      "target": "Z100",
+      "gold": "=MAXIFS(E2:E16,C2:C16,\"Benjamin Castaldi\")",
+      "bad": "=MAXIFS(E2:E15,C2:C15,\"Benjamin Castaldi\")",
+      "variant_edits": [
+        {
+          "C16": "Benjamin Castaldi",
+          "E16": 2253
+        },
+        {
+          "C16": "Benjamin Castaldi",
+          "E16": 2518
+        }
+      ],
+      "orig_coincides": true,
+      "gold_values": [
+        2009,
+        2253,
+        2518
+      ],
+      "bad_values": [
+        2009,
+        2009,
+        2009
+      ],
+      "source_table": "train_1-24224647-2",
+      "source_table_sha256": "0c276a83ac8998547fd6620f6f9391c84355b4bdd519b28e4e8f03aa0102dc5d"
+    },
+    {
+      "id": "silent:test:1420:3",
+      "error": "silent_range",
+      "question": "If the qatari female is 918, what is the total number of females?",
+      "target": "Z100",
+      "gold": "=SUM(FILTER(I2:I9, C2:C9=918))",
+      "bad": "=SUM(FILTER(I2:I8, C2:C8=918))",
+      "variant_edits": [
+        {
+          "C9": 918,
+          "I9": 3940
+        },
+        {
+          "C9": 918,
+          "I9": 4401
+        }
+      ],
+      "orig_coincides": true,
+      "gold_values": [
+        3210,
+        7150,
+        7611
+      ],
+      "bad_values": [
+        3210,
+        3210,
+        3210
+      ],
+      "source_table": "test_1-26214389-3",
+      "source_table_sha256": "8ed7d18cab9b5edff5e3727d0b140b9729c593629dcd0dcf11049e7b74988d2a"
+    },
+    {
+      "id": "silent:test:924:3",
+      "error": "silent_range",
+      "question": "What is the minimum number of members Africa had in 2001?",
+      "target": "Z100",
+      "gold": "=MIN(FILTER(C2:C10, A2:A10=2001))",
+      "bad": "=MIN(FILTER(C3:C10, A3:A10=2001))",
+      "variant_edits": [
+        {
+          "A2": 2001,
+          "C2": 109054
+        },
+        {
+          "A2": 2001,
+          "C2": 121715
+        }
+      ],
+      "orig_coincides": true,
+      "gold_values": [
+        7652065,
+        109054,
+        121715
+      ],
+      "bad_values": [
+        7652065,
+        7652065,
+        7652065
+      ],
+      "source_table": "train_1-1914090-2",
+      "source_table_sha256": "5c3af54c269636d666676a7345d622c0ae1d7d891fdb927aaf72391f435e7352"
+    },
+    {
+      "id": "silent:test:35:2",
+      "error": "silent_range",
+      "question": "What is the sum of Weight for the person with a height of 6'6\"?",
+      "target": "Z100",
+      "gold": "=SUMIFS(C2:C17,B2:B17,\"6'6\")",
+      "bad": "=SUMIFS(C2:C16,B2:B16,\"6'6\")",
+      "variant_edits": [
+        {
+          "B17": "6'6",
+          "C17": 213
+        },
+        {
+          "B17": "6'6",
+          "C17": 241
+        }
+      ],
+      "orig_coincides": true,
+      "gold_values": [
+        0,
+        213,
+        241
+      ],
+      "bad_values": [
+        0,
+        0,
+        0
+      ],
+      "source_table": "train_2-15746812-1",
+      "source_table_sha256": "0ea29bb2b441c226e85e5ecfa023286f01ee9f78042016cc6a32da1fbcac8385"
+    },
+    {
+      "id": "silent:test:1243:4",
+      "error": "silent_range",
+      "question": "what is the maximum round and fabien foret had the pole position?",
+      "target": "Z100",
+      "gold": "=MAXIFS(A2:A12,E2:E12,\"Fabien Foret\")",
+      "bad": "=MAXIFS(A2:A11,E2:E11,\"Fabien Foret\")",
+      "variant_edits": [
+        {
+          "E12": "Fabien Foret",
+          "A12": 12
+        },
+        {
+          "E12": "Fabien Foret",
+          "A12": 17
+        }
+      ],
+      "orig_coincides": true,
+      "gold_values": [
+        9,
+        12,
+        17
+      ],
+      "bad_values": [
+        9,
+        9,
+        9
+      ],
+      "source_table": "train_1-29686983-1",
+      "source_table_sha256": "17103c61680a9894be7e0b80259cb993ce02a4f9b030384de4cd2255e5c7d1cf"
+    },
+    {
+      "id": "silent:test:737:0",
+      "error": "silent_range",
+      "question": "What is the largest number for trine dehli cleve?",
+      "target": "Z100",
+      "gold": "=MAX(D2:D10)",
+      "bad": "=MAX(D3:D10)",
+      "variant_edits": [
+        {
+          "D2": 8
+        },
+        {
+          "D2": 12
+        }
+      ],
+      "orig_coincides": true,
+      "gold_values": [
+        8,
+        8,
+        12
+      ],
+      "bad_values": [
+        8,
+        8,
+        8
+      ],
+      "source_table": "train_1-28677723-5",
+      "source_table_sha256": "e3cc37e1ea0c5244c52e21f7232adf6a9186807b78a277600a8533762e801325"
+    },
+    {
+      "id": "silent:test:1171:0",
+      "error": "silent_range",
+      "question": "What is the sum of Game with a Score that is w 104–90 (ot)?",
+      "target": "Z100",
+      "gold": "=SUMIFS(A2:A12,D2:D12,\"w 104–90 (ot)\")",
+      "bad": "=SUMIFS(A3:A12,D3:D12,\"w 104–90 (ot)\")",
+      "variant_edits": [
+        {
+          "D2": "w 104–90 (ot)",
+          "A2": 52
+        },
+        {
+          "D2": "w 104–90 (ot)",
+          "A2": 61
+        }
+      ],
+      "orig_coincides": true,
+      "gold_values": [
+        47,
+        99,
+        108
+      ],
+      "bad_values": [
+        47,
+        47,
+        47
+      ],
+      "source_table": "train_2-15873014-6",
+      "source_table_sha256": "0e3c02059ea79ba5534c0d4086f72f9999eb513baa33281843eedcc7cfeaded9"
+    },
+    {
+      "id": "silent:test:2226:1",
+      "error": "silent_range",
+      "question": "WHAT IS THE TOTAL WITH A TO PAR OF 10?",
+      "target": "Z100",
+      "gold": "=SUM(FILTER(D2:D7, E2:E7=10))",
+      "bad": "=SUM(FILTER(D3:D7, E3:E7=10))",
+      "variant_edits": [
+        {
+          "E2": 10,
+          "D2": 167
+        },
+        {
+          "E2": 10,
+          "D2": 189
+        }
+      ],
+      "orig_coincides": true,
+      "gold_values": [
+        150,
+        317,
+        339
+      ],
+      "bad_values": [
+        150,
+        150,
+        150
+      ],
+      "source_table": "train_2-18059698-3",
+      "source_table_sha256": "94e52ec2d0244136aa6d0ed9d5dd1f1f8d370f11436fba1e2c37db7f35749f4d"
+    },
+    {
+      "id": "silent:test:665:2",
+      "error": "silent_range",
+      "question": "what is the highest pick for the position tight end?",
+      "target": "Z100",
+      "gold": "=MAXIFS(A2:A9,D2:D9,\"tight end\")",
+      "bad": "=MAXIFS(A2:A8,D2:D8,\"tight end\")",
+      "variant_edits": [
+        {
+          "D9": "tight end",
+          "A9": 161
+        },
+        {
+          "D9": "tight end",
+          "A9": 183
+        }
+      ],
+      "orig_coincides": true,
+      "gold_values": [
+        141,
+        161,
+        183
+      ],
+      "bad_values": [
+        141,
+        141,
+        141
+      ],
+      "source_table": "test_2-18652198-18",
+      "source_table_sha256": "1811fa17f7f44ed869bef0992ec5884158488cba944c36082007d064a2f892ed"
+    },
+    {
+      "id": "silent:test:2023:3",
+      "error": "silent_range",
+      "question": "What is the wins average when 17 games were lost?",
+      "target": "Z100",
+      "gold": "=AVERAGE(FILTER(B2:B9, D2:D9=17))",
+      "bad": "=AVERAGE(FILTER(B3:B9, D3:D9=17))",
+      "variant_edits": [
+        {
+          "D2": 17,
+          "B2": 16
+        },
+        {
+          "D2": 17,
+          "B2": 21
+        }
+      ],
+      "orig_coincides": true,
+      "gold_values": [
+        1,
+        8.5,
+        11
+      ],
+      "bad_values": [
+        1,
+        1,
+        1
+      ],
+      "source_table": "train_2-17746037-17",
+      "source_table_sha256": "0e30617d8dcfef81fc542bf421ac0b0c09053837d109fc74e40c4993a6d1d669"
+    },
+    {
+      "id": "silent:test:1662:1",
+      "error": "silent_range",
+      "question": "Private/Catholic school's minimum enrollment is?",
+      "target": "Z100",
+      "gold": "=MINIFS(E2:E7,D2:D7,\"Private/Catholic\")",
+      "bad": "=MINIFS(E3:E7,D3:D7,\"Private/Catholic\")",
+      "variant_edits": [
+        {
+          "D2": "Private/Catholic",
+          "E2": 7276
+        },
+        {
+          "D2": "Private/Catholic",
+          "E2": 8123
+        }
+      ],
+      "orig_coincides": true,
+      "gold_values": [
+        13612,
+        7276,
+        8123
+      ],
+      "bad_values": [
+        13612,
+        13612,
+        13612
+      ],
+      "source_table": "train_1-16403890-1",
+      "source_table_sha256": "0171e413c56e3b9020802152a1317f542ba59ee92bc48139b7e4146cf47c6849"
+    },
+    {
+      "id": "silent:test:1482:0",
+      "error": "silent_range",
+      "question": "What is the sum of NGC numbers for Constellation vela?",
+      "target": "Z100",
+      "gold": "=SUM(FILTER(A2:A10,C2:C10=\"vela\"))",
+      "bad": "=SUM(FILTER(A2:A9,C2:C9=\"vela\"))",
+      "variant_edits": [
+        {
+          "C10": "vela",
+          "A10": 3688
+        },
+        {
+          "C10": "vela",
+          "A10": 4119
+        }
+      ],
+      "orig_coincides": true,
+      "gold_values": [
+        3201,
+        6889,
+        7320
+      ],
+      "bad_values": [
+        3201,
+        3201,
+        3201
+      ],
+      "source_table": "dev_2-11097691-3",
+      "source_table_sha256": "31bc36932dc9e5b25b875dfbd1b4901b04f2635593416d43be67e722169a079c"
+    },
+    {
+      "id": "silent:test:2583:1",
+      "error": "silent_column",
+      "question": "Name the least number of believers",
+      "target": "Z100",
+      "gold": "=MIN(C2:C6)",
+      "bad": "=MIN(D2:D6)",
+      "variant_edits": [
+        {
+          "C2": 560
+        },
+        {
+          "C6": 503
+        }
+      ],
+      "orig_coincides": false,
+      "gold_values": [
+        400,
+        400,
+        500
+      ],
+      "bad_values": [
+        2,
+        2,
+        2
+      ],
+      "source_table": "train_1-24613895-1",
+      "source_table_sha256": "427f98479a5ea9d10fa1391f6633cd0f24788726df11ec488f75d8055796c85e"
+    },
+    {
+      "id": "silent:test:1571:2",
+      "error": "silent_column",
+      "question": "What is the total number of customers across banks?",
+      "target": "Z100",
+      "gold": "=SUM(C2:C5)",
+      "bad": "=SUM(A2:A5)",
+      "variant_edits": [
+        {
+          "C2": 227
+        },
+        {
+          "C5": 462
+        }
+      ],
+      "orig_coincides": false,
+      "gold_values": [
+        1146,
+        1170,
+        1241
+      ],
+      "bad_values": [
+        10,
+        10,
+        10
+      ],
+      "source_table": "loan_1_bank",
+      "source_table_sha256": "95a4c8bd260e2a07f68a5a9c5fed098a7539e49bf2d1327265afa630f7db48f7"
+    },
+    {
+      "id": "silent:test:612:0",
+      "error": "silent_column",
+      "question": "What is the average number of gold medals for clubs?",
+      "target": "Z100",
+      "gold": "=AVERAGE(C2:C7)",
+      "bad": "=AVERAGE(B2:B7)",
+      "variant_edits": [
+        {
+          "C2": 12.6
+        },
+        {
+          "C7": 2.6
+        }
+      ],
+      "orig_coincides": false,
+      "gold_values": [
+        5.8333333333,
+        6.1,
+        5.9333333333
+      ],
+      "bad_values": [
+        3.5,
+        3.5,
+        3.5
+      ],
+      "source_table": "sports_competition_club_rank",
+      "source_table_sha256": "04cf8c6a4d75bc65592d9779245285b192f4734ce392b2122a1b68aac3730712"
+    },
+    {
+      "id": "silent:test:2333:1",
+      "error": "silent_column",
+      "question": "Find the average number of bedrooms of all the apartments.",
+      "target": "Z100",
+      "gold": "=AVERAGE(F2:F16)",
+      "bad": "=AVERAGE(E2:E16)",
+      "variant_edits": [
+        {
+          "F2": 4
+        },
+        {
+          "F16": 11
+        }
+      ],
+      "orig_coincides": false,
+      "gold_values": [
+        4.4666666667,
+        4.5333333333,
+        4.8
+      ],
+      "bad_values": [
+        1.8,
+        1.8,
+        1.8
+      ],
+      "source_table": "apartment_rentals_apartments",
+      "source_table_sha256": "c8e908e4c0e3a59e46eae07081c12e8126b33cf0da8f7e654c7fa6c98c6f22e0"
+    },
+    {
+      "id": "silent:test:387:0",
+      "error": "silent_column",
+      "question": "What was the least amount of camp mates?",
+      "target": "Z100",
+      "gold": "=MIN(F2:F13)",
+      "bad": "=MIN(E2:E13)",
+      "variant_edits": [
+        {
+          "F2": 9
+        },
+        {
+          "F13": 18
+        }
+      ],
+      "orig_coincides": false,
+      "gold_values": [
+        8,
+        9,
+        8
+      ],
+      "bad_values": [
+        15,
+        15,
+        15
+      ],
+      "source_table": "train_1-14345690-1",
+      "source_table_sha256": "59d57ba219b6f07913e9f39f852b8cc03498f7e8ffb4efbcbb1c879afb8127ee"
+    },
+    {
+      "id": "silent:test:1990:1",
+      "error": "silent_column",
+      "question": "Tell me the sum of win % for drawn being larger than 35",
+      "target": "Z100",
+      "gold": "=SUM(FILTER(G2:G6, E2:E6>35))",
+      "bad": "=SUM(FILTER(F2:F6, E2:E6>35))",
+      "variant_edits": [
+        {
+          "G3": 54.4
+        },
+        {
+          "G3": 61.5
+        }
+      ],
+      "orig_coincides": false,
+      "gold_values": [
+        47.3,
+        54.4,
+        61.5
+      ],
+      "bad_values": [
+        65,
+        65,
+        65
+      ],
+      "source_table": "train_2-1175663-1",
+      "source_table_sha256": "63b01bc4447f86c558937df1a38455e0a619b1e1db3dabac320b608b3403860d"
+    },
+    {
+      "id": "silent:test:625:0",
+      "error": "silent_column",
+      "question": "What is the least amount in each season? ",
+      "target": "Z100",
+      "gold": "=MIN(B2:B12)",
+      "bad": "=MIN(A2:A12)",
+      "variant_edits": [
+        {
+          "B2": 2
+        },
+        {
+          "B12": 18
+        }
+      ],
+      "orig_coincides": false,
+      "gold_values": [
+        1,
+        2,
+        1
+      ],
+      "bad_values": [
+        58,
+        58,
+        58
+      ],
+      "source_table": "train_1-29273390-1",
+      "source_table_sha256": "881c3e5866b5c9124b653a464fffa78536cbf43df6e5753c16c2264ec7bed100"
+    },
+    {
+      "id": "silent:test:1540:15",
+      "error": "silent_column",
+      "question": "total number of staff.",
+      "target": "Z100",
+      "gold": "=SUM(A2:A16)",
+      "bad": "=SUM(B2:B16)",
+      "variant_edits": [
+        {
+          "A2": 2
+        },
+        {
+          "A16": 22
+        }
+      ],
+      "orig_coincides": false,
+      "gold_values": [
+        120,
+        121,
+        127
+      ],
+      "bad_values": [
+        87,
+        87,
+        87
+      ],
+      "source_table": "driving_school_staff",
+      "source_table_sha256": "38f96a00bdb7cf18ccdb17ad0467f05f8043ce2acb10bf7b0a286e5b2ccde9e5"
+    },
+    {
+      "id": "silent:test:875:0",
+      "error": "silent_column",
+      "question": "What's the sum of the population with a population density (per km²) of 24.8?",
+      "target": "Z100",
+      "gold": "=SUM(FILTER(C2:C6, D2:D6=24.8))",
+      "bad": "=SUM(FILTER(B2:B6, D2:D6=24.8))",
+      "variant_edits": [
+        {
+          "C5": 6720
+        },
+        {
+          "C5": 7503
+        }
+      ],
+      "orig_coincides": false,
+      "gold_values": [
+        6000,
+        6720,
+        7503
+      ],
+      "bad_values": [
+        242,
+        242,
+        242
+      ],
+      "source_table": "test_2-1649898-1",
+      "source_table_sha256": "856f46aa46262e7a124893459629eb83a55ee6afe3c17407123ba09939510577"
+    },
+    {
+      "id": "silent:test:2006:2",
+      "error": "silent_column",
+      "question": "What was the highest number of touchdowns by a player?",
+      "target": "Z100",
+      "gold": "=MAX(B2:B19)",
+      "bad": "=MAX(C2:C19)",
+      "variant_edits": [
+        {
+          "B2": 9
+        },
+        {
+          "B19": 4
+        }
+      ],
+      "orig_coincides": false,
+      "gold_values": [
+        8,
+        9,
+        8
+      ],
+      "bad_values": [
+        21,
+        21,
+        21
+      ],
+      "source_table": "train_1-25647137-2",
+      "source_table_sha256": "2a2e79876ab73f71c08456caaed8709984130b718593f7226c861891f0743998"
+    },
+    {
+      "id": "silent:test:1444:1",
+      "error": "silent_column",
+      "question": "What is the total number of Weight(s), when Block is 300?",
+      "target": "Z100",
+      "gold": "=SUM(FILTER(D2:D13, F2:F13=300))",
+      "bad": "=SUM(FILTER(C2:C13, F2:F13=300))",
+      "variant_edits": [
+        {
+          "D6": 83
+        },
+        {
+          "D6": 95
+        }
+      ],
+      "orig_coincides": false,
+      "gold_values": [
+        74,
+        83,
+        95
+      ],
+      "bad_values": [
+        170,
+        170,
+        170
+      ],
+      "source_table": "test_2-15859432-1",
+      "source_table_sha256": "2cee85f438c2f5caea5d60b377b76a570aa2552873c25b1e6a4130eced37afa7"
+    },
+    {
+      "id": "silent:test:2381:0",
+      "error": "silent_column",
+      "question": "total amount of sales",
+      "target": "Z100",
+      "gold": "=SUM(G2:G5)",
+      "bad": "=SUM(F2:F5)",
+      "variant_edits": [
+        {
+          "G2": 27051.4
+        },
+        {
+          "G5": 295
+        }
+      ],
+      "orig_coincides": false,
+      "gold_values": [
+        47212,
+        50740.4,
+        47273
+      ],
+      "bad_values": [
+        72709.3,
+        72709.3,
+        72709.3
+      ],
+      "source_table": "totalamount2",
+      "source_table_sha256": "7694889d3ea92abdddef961d7f6cf866b7f9ce56cf99c02617d49ab289f40da2"
+    },
+    {
+      "id": "silent:test:1421:1",
+      "error": "silent_column",
+      "question": "What is the total of Final year that has a Notes of replaced by i-96?",
+      "target": "Z100",
+      "gold": "=SUMIFS(D2:D8,E2:E8,\"replaced by i-96\")",
+      "bad": "=SUMIFS(C2:C8,E2:E8,\"replaced by i-96\")",
+      "variant_edits": [
+        {
+          "D2": 2197
+        },
+        {
+          "D2": 2455
+        }
+      ],
+      "orig_coincides": false,
+      "gold_values": [
+        1962,
+        2197,
+        2455
+      ],
+      "bad_values": [
+        1926,
+        1926,
+        1926
+      ],
+      "source_table": "test_2-16304749-2",
+      "source_table_sha256": "32371b1e12c85b28752226ea86d43a5d9d2394653c4569415d607f14afe76a18"
+    },
+    {
+      "id": "silent:test:1594:2",
+      "error": "silent_column",
+      "question": "What is the point total for the season with 2 drop goals?",
+      "target": "Z100",
+      "gold": "=SUM(FILTER(G2:G8, F2:F8=2))",
+      "bad": "=SUM(FILTER(E2:E8, F2:F8=2))",
+      "variant_edits": [
+        {
+          "G4": 296
+        },
+        {
+          "G7": 274
+        }
+      ],
+      "orig_coincides": false,
+      "gold_values": [
+        481,
+        513,
+        538
+      ],
+      "bad_values": [
+        111,
+        111,
+        111
+      ],
+      "source_table": "train_1-20505342-1",
+      "source_table_sha256": "9fdf1bfbdcd2e79cb86bfe963cefcc45cf208a61509eb91e5ecbba1d73a96f6d"
+    },
+    {
+      "id": "silent:test:75:0",
+      "error": "silent_column",
+      "question": "What is the lowest number of f/laps in the 5th position?",
+      "target": "Z100",
+      "gold": "=MINIFS(G2:G6,J2:J6,\"5th\")",
+      "bad": "=MINIFS(F2:F6,J2:J6,\"5th\")",
+      "variant_edits": [
+        {
+          "G2": 1
+        },
+        {
+          "G2": 4
+        }
+      ],
+      "orig_coincides": false,
+      "gold_values": [
+        0,
+        1,
+        4
+      ],
+      "bad_values": [
+        1,
+        1,
+        1
+      ],
+      "source_table": "test_2-18541206-1",
+      "source_table_sha256": "bd23e267facdbd85debbb6f061e97ceea816c3cecc9a734c4207ca0063328af3"
+    },
+    {
+      "id": "silent:test:2638:2",
+      "error": "silent_column",
+      "question": "Name the total number of races for 15th position",
+      "target": "Z100",
+      "gold": "=SUMIFS(D2:D9,J2:J9,\"15th\")",
+      "bad": "=SUMIFS(E2:E9,J2:J9,\"15th\")",
+      "variant_edits": [
+        {
+          "D5": 2
+        },
+        {
+          "D5": 5
+        }
+      ],
+      "orig_coincides": false,
+      "gold_values": [
+        1,
+        2,
+        5
+      ],
+      "bad_values": [
+        0,
+        0,
+        0
+      ],
+      "source_table": "train_1-24466191-1",
+      "source_table_sha256": "7989a06352bdccd6697ef17ecb57b2c58c255fd2ca50cab982699a4f86efe35d"
+    },
+    {
+      "id": "silent:test:986:0",
+      "error": "silent_column",
+      "question": "What is the largest series number? ",
+      "target": "Z100",
+      "gold": "=MAX(A2:A7)",
+      "bad": "=MAX(B2:B7)",
+      "variant_edits": [
+        {
+          "A2": 16
+        },
+        {
+          "A7": 27
+        }
+      ],
+      "orig_coincides": false,
+      "gold_values": [
+        19,
+        19,
+        27
+      ],
+      "bad_values": [
+        6,
+        6,
+        6
+      ],
+      "source_table": "train_1-19517621-4",
+      "source_table_sha256": "f7b72fc617dc0144d58b67176089af721faa8cb8b5edb4f78da7b81f147f1967"
+    },
+    {
+      "id": "silent:test:1637:2",
+      "error": "silent_column",
+      "question": "What is the total number of Distance ( ly ), when Constellation is \"Draco\"?",
+      "target": "Z100",
+      "gold": "=SUMIFS(C2:C7,B2:B7,\"draco\")",
+      "bad": "=SUMIFS(E2:E7,B2:B7,\"draco\")",
+      "variant_edits": [
+        {
+          "C7": 66.0
+        },
+        {
+          "C7": 74.6
+        }
+      ],
+      "orig_coincides": false,
+      "gold_values": [
+        57.4,
+        66,
+        74.6
+      ],
+      "bad_values": [
+        96,
+        96,
+        96
+      ],
+      "source_table": "train_2-1820752-1",
+      "source_table_sha256": "2964c6148222e17910d2008a095bc441201fc7541a63452742fb48d2e15ea8e4"
+    },
+    {
+      "id": "silent:test:1831:3",
+      "error": "silent_column",
+      "question": "What is the greatest number of wins Ken Bouchard had in a season?",
+      "target": "Z100",
+      "gold": "=MAX(C2:C9)",
+      "bad": "=MAX(B2:B9)",
+      "variant_edits": [
+        {
+          "C2": 1
+        },
+        {
+          "C9": 4
+        }
+      ],
+      "orig_coincides": false,
+      "gold_values": [
+        0,
+        1,
+        4
+      ],
+      "bad_values": [
+        12,
+        12,
+        12
+      ],
+      "source_table": "train_1-2333416-2",
+      "source_table_sha256": "a09808a496a882bb0c50397822282b81cad707e0f364f27c7b0e7f30b7ee5056"
+    },
+    {
+      "id": "silent:test:909:3",
+      "error": "silent_column",
+      "question": "When beauval is the name what is the lowest population of 2011?",
+      "target": "Z100",
+      "gold": "=MINIFS(B2:B12,A2:A12,\"Beauval\")",
+      "bad": "=MINIFS(C2:C12,A2:A12,\"Beauval\")",
+      "variant_edits": [
+        {
+          "B3": 847
+        },
+        {
+          "B3": 948
+        }
+      ],
+      "orig_coincides": false,
+      "gold_values": [
+        756,
+        847,
+        948
+      ],
+      "bad_values": [
+        806,
+        806,
+        806
+      ],
+      "source_table": "train_1-189598-7",
+      "source_table_sha256": "9ac24521af21479ab0804d878cf210c115f6200ad45bb7a4f9288d5563187224"
+    },
+    {
+      "id": "silent:test:1598:1",
+      "error": "silent_column",
+      "question": "What is the total count of teachers?",
+      "target": "Z100",
+      "gold": "=SUM(A2:A8)",
+      "bad": "=SUM(C2:C8)",
+      "variant_edits": [
+        {
+          "A2": 2
+        },
+        {
+          "A8": 12
+        }
+      ],
+      "orig_coincides": false,
+      "gold_values": [
+        28,
+        29,
+        33
+      ],
+      "bad_values": [
+        245,
+        245,
+        245
+      ],
+      "source_table": "course_teach_teacher",
+      "source_table_sha256": "1bad550a7c59578678afdc4e0fa446b4f4a543aeae067731109dbd1197b439c8"
+    },
+    {
+      "id": "silent:test:1321:2",
+      "error": "silent_column",
+      "question": "Name the most runs scored",
+      "target": "Z100",
+      "gold": "=MAX(F2:F18)",
+      "bad": "=MAX(E2:E18)",
+      "variant_edits": [
+        {
+          "F2": 15220
+        },
+        {
+          "F18": 3851
+        }
+      ],
+      "orig_coincides": false,
+      "gold_values": [
+        13589,
+        15220,
+        13589
+      ],
+      "bad_values": [
+        67,
+        67,
+        67
+      ],
+      "source_table": "train_1-21486890-1",
+      "source_table_sha256": "22b9ff26f3b501ffebb2c207a9fbb5d891aba84f282c36821c7b5508c89552fb"
+    },
+    {
+      "id": "silent:test:2329:1",
+      "error": "silent_column",
+      "question": "What is the least september 1943 when late 1943 is 78000",
+      "target": "Z100",
+      "gold": "=MIN(FILTER(C2:C9, D2:D9=78000))",
+      "bad": "=MIN(FILTER(B2:B9, D2:D9=78000))",
+      "variant_edits": [
+        {
+          "C3": 53760
+        },
+        {
+          "C3": 60003
+        }
+      ],
+      "orig_coincides": false,
+      "gold_values": [
+        48000,
+        53760,
+        60003
+      ],
+      "bad_values": [
+        7000,
+        7000,
+        7000
+      ],
+      "source_table": "test_1-1115992-1",
+      "source_table_sha256": "50b5d3d31ad71a57a501692dbbb98f3f0dd542baad32198e70148be8e9d670d4"
+    },
+    {
+      "id": "silent:test:1327:1",
+      "error": "silent_column",
+      "question": "Name the most game with opponent of hartford whalers",
+      "target": "Z100",
+      "gold": "=MAXIFS(A2:A15,C2:C15,\"hartford whalers\")",
+      "bad": "=MAXIFS(B2:B15,C2:C15,\"hartford whalers\")",
+      "variant_edits": [
+        {
+          "A13": 20
+        },
+        {
+          "A13": 25
+        }
+      ],
+      "orig_coincides": false,
+      "gold_values": [
+        18,
+        20,
+        25
+      ],
+      "bad_values": [
+        24,
+        24,
+        24
+      ],
+      "source_table": "test_2-14229231-3",
+      "source_table_sha256": "2816b532da71be4268fc088dfb05e96b783b0e6f07e186216c331a1c44ab651a"
+    },
+    {
+      "id": "silent:test:553:1",
+      "error": "silent_column",
+      "question": "Name the total number of population 2000 census for mesquita",
+      "target": "Z100",
+      "gold": "=SUMIFS(C2:C17,A2:A17,\"Mesquita\")",
+      "bad": "=SUMIFS(B2:B17,A2:A17,\"Mesquita\")",
+      "variant_edits": [
+        {
+          "C8": 1
+        },
+        {
+          "C8": 4
+        }
+      ],
+      "orig_coincides": false,
+      "gold_values": [
+        0,
+        1,
+        4
+      ],
+      "bad_values": [
+        34.8,
+        34.8,
+        34.8
+      ],
+      "source_table": "train_1-14986292-1",
+      "source_table_sha256": "67b133ee6683bcbf7d1b0e5e844b8664fe62846179dce0da3b7b7501b5ec3382"
+    },
+    {
+      "id": "silent:test:2092:1",
+      "error": "silent_column",
+      "question": "Name the most year when population of woocoo is 2700",
+      "target": "Z100",
+      "gold": "=MAX(FILTER(A2:A13, E2:E13=2700))",
+      "bad": "=MAX(FILTER(B2:B13, E2:E13=2700))",
+      "variant_edits": [
+        {
+          "A10": 2224
+        },
+        {
+          "A10": 2485
+        }
+      ],
+      "orig_coincides": false,
+      "gold_values": [
+        1986,
+        2224,
+        2485
+      ],
+      "bad_values": [
+        48308,
+        48308,
+        48308
+      ],
+      "source_table": "test_1-12576536-1",
+      "source_table_sha256": "f5403da65e35e771b668696b9ef9b0c49a6962afcf3f24eb20afce1213c4c616"
+    },
+    {
+      "id": "silent:test:593:1",
+      "error": "silent_column",
+      "question": "If the spectral type is g1v, what is the total distance amount?",
+      "target": "Z100",
+      "gold": "=SUMIFS(C2:C6,D2:D6,\"G1V\")",
+      "bad": "=SUMIFS(E2:E6,D2:D6,\"G1V\")",
+      "variant_edits": [
+        {
+          "C5": 66.0
+        },
+        {
+          "C5": 74.6
+        }
+      ],
+      "orig_coincides": false,
+      "gold_values": [
+        57.4,
+        66,
+        74.6
+      ],
+      "bad_values": [
+        96,
+        96,
+        96
+      ],
+      "source_table": "train_1-1820752-1",
+      "source_table_sha256": "e013e539ee7996093aabac49e9de4a55613b8facd1c8fca99a35d8f0728c694c"
+    },
+    {
+      "id": "silent:test:1496:2",
+      "error": "silent_column",
+      "question": "What is the total number of top-25s for the major that has 11 top-10s?",
+      "target": "Z100",
+      "gold": "=SUM(FILTER(E2:E6, D2:D6=11))",
+      "bad": "=SUM(FILTER(F2:F6, D2:D6=11))",
+      "variant_edits": [
+        {
+          "E6": 27
+        },
+        {
+          "E6": 33
+        }
+      ],
+      "orig_coincides": false,
+      "gold_values": [
+        24,
+        27,
+        33
+      ],
+      "bad_values": [
+        68,
+        68,
+        68
+      ],
+      "source_table": "train_2-1516564-12",
+      "source_table_sha256": "7210b2abdabebb8ff8444e2448fe1c5be7f6114cc49dc9043625dfa592ef26b4"
+    },
+    {
+      "id": "silent:test:1221:0",
+      "error": "silent_column",
+      "question": "What is the largest number of seats won?",
+      "target": "Z100",
+      "gold": "=MAX(C2:C8)",
+      "bad": "=MAX(B2:B8)",
+      "variant_edits": [
+        {
+          "C2": 1
+        },
+        {
+          "C8": 4
+        }
+      ],
+      "orig_coincides": false,
+      "gold_values": [
+        0,
+        1,
+        4
+      ],
+      "bad_values": [
+        85,
+        85,
+        85
+      ],
+      "source_table": "train_1-168482-1",
+      "source_table_sha256": "445ae1f8da1d65d9ce27e9607bb6fe7d93a41648411bfcd9e08ce449448f7340"
+    },
+    {
+      "id": "silent:test:2122:1",
+      "error": "silent_column",
+      "question": "Name the most municipalities for alto alentejo province (partly ribatejo)",
+      "target": "Z100",
+      "gold": "=MAXIFS(B2:B16,D2:D16,\"Alto Alentejo Province (partly Ribatejo)\")",
+      "bad": "=MAXIFS(C2:C16,D2:D16,\"Alto Alentejo Province (partly Ribatejo)\")",
+      "variant_edits": [
+        {
+          "B12": 17
+        },
+        {
+          "B12": 22
+        }
+      ],
+      "orig_coincides": false,
+      "gold_values": [
+        15,
+        17,
+        22
+      ],
+      "bad_values": [
+        86,
+        86,
+        86
+      ],
+      "source_table": "train_1-221375-1",
+      "source_table_sha256": "a39771c10822c34ee1ebea43bb605ebc7164d9a027f91639e667ab0f6d561476"
+    }
+  ]
+}

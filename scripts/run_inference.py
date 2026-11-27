@@ -73,6 +73,7 @@ def main():
     ap.add_argument("--temperature", type=float, default=0.0)
     ap.add_argument("--top-p", type=float, default=0.95)
     ap.add_argument("--top-k", type=int, default=20)
+    ap.add_argument("--seed", type=int, default=20261124)
     ap.add_argument("--enable-thinking", action="store_true")
     ap.add_argument("--device", default="cuda:0")
     ap.add_argument("--resume", action="store_true")
@@ -80,7 +81,11 @@ def main():
     args = ap.parse_args()
 
     if args.max_new_tokens is None:
-        args.max_new_tokens = 1024 if args.enable_thinking else 128
+        args.max_new_tokens = 1536 if args.enable_thinking else 128
+
+    torch.manual_seed(args.seed)
+    if torch.cuda.is_available():
+        torch.cuda.manual_seed_all(args.seed)
 
     cases = load_cases(args.cases, args.all_forep, args.limit)
     args.out.parent.mkdir(parents=True, exist_ok=True)
@@ -194,6 +199,9 @@ def main():
         mode=args.mode,
         enable_thinking=args.enable_thinking,
         temperature=args.temperature,
+        top_p=args.top_p if args.temperature > 0 else None,
+        top_k=args.top_k if args.temperature > 0 else None,
+        seed=args.seed,
         max_new_tokens=args.max_new_tokens,
         batch_size=args.batch_size,
         cases_total=len(cases),
