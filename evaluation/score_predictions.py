@@ -9,7 +9,7 @@ import threading
 
 from evaluation.metrics import score
 from src.dataset_loader import (
-    PROCESSED,
+    BENCHMARKS,
     excel_formula,
     forep_records,
     load_table,
@@ -106,7 +106,7 @@ if __name__ == "__main__":
     cases = jsonl(args.cases) if args.cases else list(forep_records())
     if not args.cases and not args.all_forep:
         ids = set(
-            read_json(PROCESSED / "verified_forep.json")[
+            read_json(BENCHMARKS / "verified_forep.json")[
                 "eligible_without_visible_gold"
             ]
         )

@@ -3,7 +3,7 @@ from copy import deepcopy
 
 import pytest
 from openpyxl import Workbook
-from src.dataset_loader import PROCESSED, forep_records, nl_records, nl_table, strata
+from src.dataset_loader import FEASIBILITY, forep_records, nl_records, nl_table, strata
 from src.formula_executor import execute_formula
 from evaluation.metrics import same_value, score
 
@@ -127,9 +127,9 @@ def test_metrics_distinguish_types_shapes_and_denominators():
 
 
 def test_shared_verified_and_silent_evidence():
-    if not (PROCESSED / "silent_pilot.json").exists():
+    if not (FEASIBILITY / "silent_pilot.json").exists():
         pytest.skip("Regenerate pilot artifacts to check saved evidence")
-    rows = json.loads((PROCESSED / "silent_pilot.json").read_bytes())["rows"]
+    rows = json.loads((FEASIBILITY / "silent_pilot.json").read_bytes())["rows"]
     assert all(
         all(t["pred"]["status"] == t["gold"]["status"] == "ok" for t in r["runs"])
         for r in rows

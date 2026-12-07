@@ -12,7 +12,7 @@ if __package__ in ("", None):
 from src.dataset_loader import (
     ROOT,
     RAW,
-    PROCESSED,
+    FEASIBILITY,
     function_calls,
     nl_records,
     read_json,
@@ -148,7 +148,7 @@ def inspect():
         "split_overlap": overlap,
         "nl_unique_names": len(set.union(*identifiers.values())),
     }
-    save_json(PROCESSED / "dataset_stats.json", stats)
+    save_json(FEASIBILITY / "dataset_stats.json", stats)
     examples = {
         f"forep:{i}": r
         for label in sorted(fstats["release"]["errors"])
@@ -162,7 +162,7 @@ def inspect():
     }
     for _, split, i, g in samples.values():
         examples[f"nl:{split}:{i}"] = g
-    save_json(PROCESSED / "complete_examples.json", examples)
+    save_json(FEASIBILITY / "complete_examples.json", examples)
     extra = [
         "# 十条完整真实样本",
         "",
@@ -177,7 +177,9 @@ def inspect():
             json.dumps(row, ensure_ascii=False, indent=2),
             "~~~",
         ]
-    (ROOT / "reports/complete_examples.md").write_text(
+    out_md = ROOT / "reports/feasibility/complete_examples.md"
+    out_md.parent.mkdir(parents=True, exist_ok=True)
+    out_md.write_text(
         "\n".join(extra) + "\n", encoding="utf-8"
     )
     return stats

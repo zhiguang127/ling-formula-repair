@@ -15,7 +15,7 @@ from time import perf_counter
 from evaluation.metrics import agreement
 from evaluation.run_benchmark import SEED
 from src.dataset_loader import (
-    PROCESSED,
+    FEASIBILITY,
     bounded_address,
     excel_formula,
     forep_records,
@@ -620,7 +620,7 @@ def run(engine, full):
             row["matches_control"] = agreement(row["result"], expected)
         records.append(row)
     save_json(
-        PROCESSED / f"compare_{'full_' if full else ''}{engine}.json",
+        FEASIBILITY / f"compare_{'full_' if full else ''}{engine}.json",
         dict(version=version, seconds=perf_counter() - start, rows=records),
     )
     print(

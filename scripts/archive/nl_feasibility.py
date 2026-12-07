@@ -12,7 +12,7 @@ from evaluation.run_benchmark import SEED
 from scripts.inspect_dataset import EXTENDED, fingerprint
 from src.dataset_loader import (
     ROOT,
-    PROCESSED,
+    FEASIBILITY,
     nl_records,
     nl_table,
     scratch_cell,
@@ -101,7 +101,7 @@ def main():
     )
     print(summary)
     save_json(
-        PROCESSED / "nl_train_pilot.json",
+        FEASIBILITY / "nl_train_pilot.json",
         {"summary": summary, "seed": SEED, "rows": rows},
     )
 

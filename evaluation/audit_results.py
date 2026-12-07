@@ -2,7 +2,8 @@
 
 from collections import Counter
 from src.dataset_loader import (
-    PROCESSED,
+    BENCHMARKS,
+    FEASIBILITY,
     read_json,
     save_json,
     forep_records,
@@ -14,7 +15,7 @@ from evaluation.metrics import agreement, fraction
 
 def compare():
     data = {
-        k: read_json(PROCESSED / f"compare_{k}.json")
+        k: read_json(FEASIBILITY / f"compare_{k}.json")
         for k in ("hf", "excel", "libreoffice", "formulas")
     }
     native = {r["id"]: r["result"] for r in data["excel"]["rows"]}
@@ -43,8 +44,8 @@ def compare():
                 sum(r["group"] == "control" for r in d["rows"]),
             ),
         )
-    save_json(PROCESSED / "engine_comparison.json", summary)
-    stats = read_json(PROCESSED / "dataset_stats.json")
+    save_json(FEASIBILITY / "engine_comparison.json", summary)
+    stats = read_json(FEASIBILITY / "dataset_stats.json")
     forep = stats["forep"]["release"]["correct_functions"]["formula_count"]
     nl = Counter()
     for split in stats["nl2formula"].values():
@@ -68,14 +69,14 @@ def compare():
                 "statuses": dict(Counter(r["result"]["status"] for r in tested)),
             }
         matrix[name] = row
-    save_json(PROCESSED / "function_coverage.json", matrix)
+    save_json(FEASIBILITY / "function_coverage.json", matrix)
 
 
 def audit():
-    rows = read_json(PROCESSED / "full_rows.json")
+    rows = read_json(FEASIBILITY / "full_rows.json")
     native = {
         r["id"]: r["result"]
-        for r in read_json(PROCESSED / "compare_full_excel.json")["rows"]
+        for r in read_json(FEASIBILITY / "compare_full_excel.json")["rows"]
     }
     eligible, disagreements = [], []
     gold_ok = native_replay = native_pair = 0
@@ -112,7 +113,7 @@ def audit():
         if excel_formula(item["gold"]) in visible:
             visible_gold.append(item["id"])
     save_json(
-        PROCESSED / "verified_forep.json",
+        BENCHMARKS / "verified_forep.json",
         dict(
             target_rule="same-sheet scratch cell",
             eligible_ids=eligible,

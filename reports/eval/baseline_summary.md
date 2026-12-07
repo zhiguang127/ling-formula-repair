@@ -35,7 +35,7 @@
 
 ## 二、延迟与推理模式对照：50 题分层抽样（`Thinking` vs `No-Think`）
 
-在 568 题冻结面板内按 5 类错误各抽 10 题构成 `data/processed/forep_pilot50_verified.jsonl`（seed `20261124`），对比关闭思考与官方推荐思考参数（`enable_thinking=True`，`temperature=1.0`，`top_p=0.95`，`top_k=20`，`max_new_tokens=1536`）：
+在 568 题冻结面板内按 5 类错误各抽 10 题构成 `data/processed/benchmarks/forep_pilot50_verified.jsonl`（seed `20261124`），对比关闭思考与官方推荐思考参数（`enable_thinking=True`，`temperature=1.0`，`top_p=0.95`，`top_k=20`，`max_new_tokens=1536`）：
 
 | 基线配置 | 预算内提取率 | Exact Match | Exec Success | **Exec Accuracy** | 单题耗时 | 单题输出 Token | 分错 (`#DIV/0!` / `#N/A` / `#NAME?` / `#REF!` / `#VALUE!`) |
 |---|---:|---:|---:|---:|---:|---:|---|
@@ -54,9 +54,9 @@
 
 通过 `scripts/build_silent_benchmark.py` 严格从 NL2Formula `test` 集构造（与 `train`、`valid` 零源表 SHA-256 重叠，**120 张互不相同的独立表格**，每题原表 + 2 张语义合法变体表，强制严格题意对齐），并经本机 **Excel 16.0 build 17932.0** 与 **HyperFormula 3.5.0** 完成 **720/720（100.0%）** 逐项同类型全一致核验：
 
-* 数据文件：`data/processed/silent_blind_test.jsonl`
-* 复现清单（不含上游原表）：`data/processed/silent_blind_manifest.json`
-* 桌面 Excel 复核日志：`data/processed/silent_blind_excel_audit.json`
+* 数据文件：`data/processed/benchmarks/silent_blind_test.jsonl`
+* 复现清单（不含上游原表）：`data/processed/benchmarks/silent_blind_manifest.json`
+* 桌面 Excel 复核日志：`data/processed/benchmarks/silent_blind_excel_audit.json`
 * 构成：4 类各 30 题（`silent_aggregate`、`silent_condition`、`silent_range`、`silent_column`），其中 **60/120 题为“原表偶合陷阱”**（`silent_aggregate` 30/30、`silent_range` 30/30，首行/尾行截断比例 19:11）。
 
 ### 原生基线在 120 题静默盲测集上的实测成绩

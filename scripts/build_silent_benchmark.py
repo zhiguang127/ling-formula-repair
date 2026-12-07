@@ -26,8 +26,8 @@ from evaluation.metrics import agreement, same_value
 from evaluation.score_predictions import measure
 from scripts.inspect_dataset import fingerprint
 from src.dataset_loader import (
+    BENCHMARKS,
     NUMERIC,
-    PROCESSED,
     excel_formula,
     function_calls,
     load_table,
@@ -824,7 +824,8 @@ def build_benchmark(per_class: int = 30, seed: int = SEED, use_excel: bool = Fal
     assert faulty_scores["metrics"]["execution_success_rate"]["rate"] == 1.0
     assert faulty_scores["metrics"]["multi_test_execution_accuracy"]["n"] == 0
 
-    out_jsonl = PROCESSED / "silent_blind_test.jsonl"
+    out_jsonl = BENCHMARKS / "silent_blind_test.jsonl"
+    out_jsonl.parent.mkdir(parents=True, exist_ok=True)
     out_jsonl.write_text(
         "".join(json.dumps(c, ensure_ascii=False) + "\n" for c in final_cases),
         encoding="utf-8",
@@ -863,9 +864,9 @@ def build_benchmark(per_class: int = 30, seed: int = SEED, use_excel: bool = Fal
             for c in final_cases
         ],
     }
-    save_json(PROCESSED / "silent_blind_manifest.json", manifest)
+    save_json(BENCHMARKS / "silent_blind_manifest.json", manifest)
     if excel_audit is not None:
-        save_json(PROCESSED / "silent_blind_excel_audit.json", excel_audit)
+        save_json(BENCHMARKS / "silent_blind_excel_audit.json", excel_audit)
     print(f"Saved {len(final_cases)} cases to {out_jsonl}")
 
 

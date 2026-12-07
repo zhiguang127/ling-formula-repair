@@ -15,7 +15,11 @@ from defusedxml.ElementTree import fromstring
 
 ROOT = Path(__file__).resolve().parents[1]
 RAW = ROOT / "data/raw"
+CACHE = ROOT / "data/cache"
 PROCESSED = ROOT / "data/processed"
+BENCHMARKS = PROCESSED / "benchmarks"
+FEASIBILITY = PROCESSED / "feasibility"
+SFT_DATA = PROCESSED / "sft"
 MAX_ROWS, MAX_COLS, MAX_CELLS = 10000, 512, 100000
 MAX_RECTANGLE = 400000
 NUMERIC = re.compile(r"[+-]?(?:0|[1-9]\d*)(?:\.\d+)?(?:[Ee][+-]?\d+)?\Z")

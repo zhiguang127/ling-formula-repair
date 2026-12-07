@@ -6,7 +6,7 @@ import json
 
 from evaluation.score_predictions import measure
 from src.dataset_loader import (
-    PROCESSED,
+    FEASIBILITY,
     excel_formula,
     nl_records,
     nl_table,
@@ -80,12 +80,13 @@ if __name__ == "__main__":
             [dict(id=c["id"], formula=c["bad"]) for c in panel],
         ),
     ]:
-        (PROCESSED / f"{name}.jsonl").write_text(
+        FEASIBILITY.mkdir(parents=True, exist_ok=True)
+        (FEASIBILITY / f"{name}.jsonl").write_text(
             "".join(json.dumps(r, ensure_ascii=False) + "\n" for r in rows),
             encoding="utf-8",
         )
     out = measure(panel, [dict(id=c["id"], formula=c["bad"]) for c in panel])
-    save_json(PROCESSED / "silent_pilot.json", out)
+    save_json(FEASIBILITY / "silent_pilot.json", out)
     if args.excel:
         from evaluation.compare_engines import excel_replay
         from evaluation.metrics import agreement
@@ -114,5 +115,5 @@ if __name__ == "__main__":
                             agrees=agreement(ref[ident], t[k]),
                         )
                     )
-        save_json(PROCESSED / "silent_excel.json", {"engine": version, "rows": checks})
+        save_json(FEASIBILITY / "silent_excel.json", {"engine": version, "rows": checks})
     print(json.dumps(out["metrics"]))

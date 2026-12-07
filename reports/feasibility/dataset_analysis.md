@@ -1,8 +1,8 @@
 # 两个数据集实际提供了什么
 
-FoRepBench 可以评测五类运行时错误的修复。NL2Formula 提供自然语言计算意图和参考公式，适合从可执行子集构造训练对。两套数据都把表格存成 JSON，都缺少逐题独立公布的标准计算值。固定提交、每个文件的字节数和 SHA-256 见[下载清单](../scripts/sources.json)。
+FoRepBench 可以评测五类运行时错误的修复。NL2Formula 提供自然语言计算意图和参考公式，适合从可执行子集构造训练对。两套数据都把表格存成 JSON，都缺少逐题独立公布的标准计算值。固定提交、每个文件的字节数和 SHA-256 见[下载清单](../../scripts/sources.json)。
 
-[查看 10 条完整真实样本](complete_examples.md) · [下载同一组原始 JSON 记录](../data/processed/complete_examples.json) · [逐字段及逐函数统计](../data/processed/dataset_stats.json)
+[查看 10 条完整真实样本](complete_examples.md) · [下载同一组原始 JSON 记录](../../data/processed/feasibility/complete_examples.json) · [逐字段及逐函数统计](../../data/processed/feasibility/dataset_stats.json)
 
 ## FoRepBench
 

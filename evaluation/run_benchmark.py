@@ -13,7 +13,7 @@ from pathlib import Path
 if __package__ in ("", None):
     sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from evaluation.metrics import fraction
-from src.dataset_loader import PROCESSED, forep_records, save_json, strata
+from src.dataset_loader import FEASIBILITY, forep_records, save_json, strata
 from src.formula_executor import execute_formula
 
 SEED = 20261124
@@ -103,8 +103,8 @@ def main():
         and summary["coverage"]["rate"] >= 0.90
         and summary["gold_success"]["rate"] >= 0.85
     )
-    save_json(PROCESSED / (args.split + "_rows.json"), rows)
-    save_json(PROCESSED / (args.split + "_summary.json"), summary)
+    save_json(FEASIBILITY / (args.split + "_rows.json"), rows)
+    save_json(FEASIBILITY / (args.split + "_summary.json"), summary)
     print(
         json.dumps(
             {k: v for k, v in summary.items() if k != "by_error"}, ensure_ascii=True
