@@ -1,0 +1,256 @@
+{
+  "source": "KAKA22/SpreadsheetBench (spreadsheetbench_912_v0.1 + spreadsheetbench_verified_400)",
+  "max_prompt_chars": 16000,
+  "excel_live_cross_verified": false,
+  "scan_stats": {
+    "total_v1_rows": 912,
+    "skip_sheet_level": 351,
+    "skip_non_formula_answer": 9,
+    "skip_missing_workbooks": 1,
+    "skip_unparsed_pos": 1,
+    "skip_same_formula_in_input_and_answer": 3
+  },
+  "repair_filter_stats": {
+    "drop_gold_hf:unsupported": 31,
+    "drop_gold_hf:excel_error": 13,
+    "accepted_hf_and_cached": 53,
+    "drop_gold_hf:blocked": 12,
+    "drop_lt3_distinct_tables": 7,
+    "drop_hf_vs_answer_cached_mismatch": 16,
+    "drop_bad_matches_gold_all_tables": 21,
+    "drop_prompt_too_long": 5,
+    "drop_gold_hf:parse_error": 3,
+    "extract:resource_limit": 5
+  },
+  "gen_noerror_filter_stats": {
+    "accepted_hf_and_cached": 188,
+    "drop_hf_vs_answer_cached_mismatch": 38,
+    "drop_gold_hf:blocked": 26,
+    "extract:resource_limit": 4,
+    "drop_gold_hf:unsupported": 67,
+    "drop_gold_hf:parse_error": 4,
+    "drop_gold_hf:excel_error": 40,
+    "drop_gold_hf:engine_error": 1,
+    "drop_lt3_distinct_tables": 10,
+    "drop_prompt_too_long": 3
+  },
+  "repair_summary": {
+    "count": 53,
+    "in_verified400": 28,
+    "single_cell": 19,
+    "multi_sheet": 7,
+    "strict_clean_workbooks": 28,
+    "by_error": {
+      "silent_logic": 37,
+      "silent_or_syntax": 1,
+      "#REF!": 1,
+      "#VALUE!": 7,
+      "#NAME?": 2,
+      "#N/A": 4,
+      "#NUM!": 1
+    },
+    "sheet_counts": {
+      "1": 46,
+      "3": 1,
+      "2": 6
+    },
+    "prompt_chars": {
+      "min": 1120,
+      "median": 2540,
+      "p90": 6103,
+      "max": 13669
+    },
+    "top_gold_functions": [
+      [
+        "IF",
+        19
+      ],
+      [
+        "SUM",
+        8
+      ],
+      [
+        "SUMPRODUCT",
+        7
+      ],
+      [
+        "SUMIFS",
+        6
+      ],
+      [
+        "INDEX",
+        5
+      ],
+      [
+        "MATCH",
+        5
+      ],
+      [
+        "IFERROR",
+        4
+      ],
+      [
+        "VLOOKUP",
+        4
+      ],
+      [
+        "LEN",
+        4
+      ],
+      [
+        "AND",
+        4
+      ],
+      [
+        "ISNUMBER",
+        3
+      ],
+      [
+        "SEARCH",
+        3
+      ],
+      [
+        "LEFT",
+        3
+      ],
+      [
+        "COUNTIFS",
+        2
+      ],
+      [
+        "OR",
+        2
+      ],
+      [
+        "DATE",
+        2
+      ],
+      [
+        "RIGHT",
+        2
+      ],
+      [
+        "SUBSTITUTE",
+        2
+      ],
+      [
+        "EOMONTH",
+        2
+      ],
+      [
+        "MOD",
+        2
+      ]
+    ]
+  },
+  "gen_noerror_summary": {
+    "count": 188,
+    "in_verified400": 96,
+    "single_cell": 29,
+    "multi_sheet": 27,
+    "strict_clean_workbooks": 132,
+    "by_error": {
+      "no_error": 188
+    },
+    "sheet_counts": {
+      "1": 161,
+      "2": 21,
+      "8": 1,
+      "4": 1,
+      "3": 3,
+      "7": 1
+    },
+    "prompt_chars": {
+      "min": 1104,
+      "median": 2099,
+      "p90": 4758,
+      "max": 14987
+    },
+    "top_gold_functions": [
+      [
+        "IF",
+        71
+      ],
+      [
+        "MATCH",
+        23
+      ],
+      [
+        "INDEX",
+        22
+      ],
+      [
+        "COUNTIF",
+        21
+      ],
+      [
+        "IFERROR",
+        19
+      ],
+      [
+        "SUBSTITUTE",
+        19
+      ],
+      [
+        "COUNTIFS",
+        17
+      ],
+      [
+        "SUMPRODUCT",
+        16
+      ],
+      [
+        "SUM",
+        13
+      ],
+      [
+        "LEFT",
+        13
+      ],
+      [
+        "MID",
+        13
+      ],
+      [
+        "TRIM",
+        12
+      ],
+      [
+        "REPT",
+        12
+      ],
+      [
+        "VLOOKUP",
+        11
+      ],
+      [
+        "SUMIFS",
+        10
+      ],
+      [
+        "AND",
+        10
+      ],
+      [
+        "FIND",
+        10
+      ],
+      [
+        "LEN",
+        10
+      ],
+      [
+        "RIGHT",
+        8
+      ],
+      [
+        "SUMIF",
+        8
+      ]
+    ]
+  },
+  "outputs": {
+    "repair": "D:\\Python\\py_projects\\ling-formula-repair\\data\\processed\\ssb_v1_repair.jsonl",
+    "gen_noerror": "D:\\Python\\py_projects\\ling-formula-repair\\data\\processed\\ssb_v1_gen_noerror.jsonl"
+  }
+}

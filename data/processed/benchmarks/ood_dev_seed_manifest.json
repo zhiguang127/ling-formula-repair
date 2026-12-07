@@ -1,0 +1,18 @@
+{
+  "stats": {
+    "raw": 59,
+    "kept_error_not_reproduced": 11,
+    "drop_gold_not_executable": 18,
+    "drop_bad_already_matches_gold": 1,
+    "drop_duplicate": 1,
+    "kept": 39
+  },
+  "by_error": {
+    "#N/A": 14,
+    "#REF!": 1,
+    "#VALUE!": 18,
+    "#NAME?": 1,
+    "#DIV/0!": 5
+  },
+  "out": "D:\\Python\\py_projects\\ling-formula-repair\\data\\processed\\ood_dev_seed.jsonl"
+}
