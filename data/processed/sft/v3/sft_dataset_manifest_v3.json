@@ -1,0 +1,236 @@
+{
+  "train_total": 1800,
+  "valid_total": 180,
+  "train_unique_source_tables": 1800,
+  "valid_unique_source_tables": 180,
+  "overlap_train_valid": 0,
+  "overlap_with_test": 0,
+  "overlap_with_forep_or_blind": 0,
+  "train_by_lang": {
+    "en": 1485,
+    "zh": 315
+  },
+  "valid_by_lang": {
+    "en": 148,
+    "zh": 32
+  },
+  "train_by_error": {
+    "silent_column": 220,
+    "silent_condition": 180,
+    "no_error": 180,
+    "#DIV/0!": 200,
+    "#VALUE!": 200,
+    "#NAME?": 100,
+    "silent_aggregate": 130,
+    "#REF!": 60,
+    "#N/A": 250,
+    "silent_range": 280
+  },
+  "valid_by_error": {
+    "no_error": 18,
+    "#REF!": 6,
+    "silent_range": 28,
+    "#N/A": 25,
+    "silent_aggregate": 13,
+    "#NAME?": 10,
+    "#VALUE!": 20,
+    "silent_column": 22,
+    "silent_condition": 18,
+    "#DIV/0!": 20
+  },
+  "train_by_source": {
+    "nl2formula_silent": 810,
+    "nl2formula_no_error": 90,
+    "teacher_explicit": 810,
+    "teacher_no_error": 90
+  },
+  "valid_by_source": {
+    "teacher_no_error": 9,
+    "teacher_explicit": 81,
+    "nl2formula_no_error": 9,
+    "nl2formula_silent": 81
+  },
+  "train_by_teacher": {
+    "none": 900,
+    "qwen4-max": 300,
+    "qwen3.7-plus": 300,
+    "deepseek-flash": 300
+  },
+  "valid_by_teacher": {
+    "deepseek-flash": 30,
+    "qwen4-max": 30,
+    "none": 90,
+    "qwen3.7-plus": 30
+  },
+  "train_silent_coincides": 398,
+  "valid_silent_coincides": 41,
+  "seed": 20261127,
+  "teachers": [
+    "qwen4-max",
+    "qwen3.7-plus",
+    "deepseek-flash"
+  ],
+  "plan": "50_50_symmetric_plan_b_bilingual_opt1_v3",
+  "subtype_weights": {
+    "#N/A": {
+      "na_wrong_key": 0.25,
+      "na_wrong_start_col": 0.25,
+      "na_iferror_fallback": 0.15,
+      "na_missing_key_unspecified": 0.35
+    },
+    "#VALUE!": {
+      "value_str_literal": 0.3333333333333333,
+      "value_text_number": 0.16666666666666666,
+      "value_text_number_isnumber": 0.16666666666666666,
+      "value_wrong_text_cell": 0.3333333333333333
+    },
+    "#DIV/0!": {
+      "div0_zero": 0.15,
+      "div0_blank": 0.15,
+      "div0_unspec_blank": 0.5,
+      "div0_composite": 0.1,
+      "div0_fix_denom": 0.1
+    },
+    "#NAME?": {
+      "name_typo": 0.5,
+      "name_unquoted": 0.5
+    },
+    "#REF!": {
+      "ref_vlookup_oob": 0.5,
+      "ref_deleted_token": 0.5
+    }
+  },
+  "train_teacher_stats": {
+    "cached_reused": 740,
+    "api_calls": 210,
+    "api_accepted": 160,
+    "api_rejected": 15,
+    "by_teacher_accepted": {
+      "qwen4-max": 53,
+      "deepseek-flash": 54,
+      "qwen3.7-plus": 53
+    },
+    "by_teacher_calls": {
+      "qwen4-max": 69,
+      "deepseek-flash": 69,
+      "qwen3.7-plus": 72
+    },
+    "by_teacher_rejected": {
+      "qwen3.7-plus": 11,
+      "qwen4-max": 1,
+      "deepseek-flash": 3
+    },
+    "by_lang_accepted": {
+      "en": 138,
+      "zh": 22
+    },
+    "reject_reasons": {
+      "na_missing_key_is_near_miss": 2,
+      "sandbox_error_or_gold_fail": 8,
+      "api_or_json:non_json_content: ''": 3,
+      "exec_failed:excel_error": 1,
+      "api_or_json:TimeoutError: The read operation timed out": 1
+    },
+    "tokens_prompt": 213491,
+    "tokens_completion": 195025,
+    "by_subtype_accepted": {
+      "#DIV/0!:div0_blank": 30,
+      "#DIV/0!:div0_composite": 20,
+      "#DIV/0!:div0_fix_denom": 18,
+      "#DIV/0!:div0_unspec_blank": 102,
+      "#DIV/0!:div0_zero": 30,
+      "#N/A:na_iferror_fallback": 38,
+      "#N/A:na_missing_key_unspecified": 87,
+      "#N/A:na_wrong_key": 63,
+      "#N/A:na_wrong_start_col": 62,
+      "#NAME?:name_typo": 52,
+      "#NAME?:name_unquoted": 48,
+      "#REF!:ref_deleted_token": 30,
+      "#REF!:ref_vlookup_oob": 30,
+      "#VALUE!:value_str_literal": 69,
+      "#VALUE!:value_text_number": 33,
+      "#VALUE!:value_text_number_isnumber": 33,
+      "#VALUE!:value_wrong_text_cell": 65,
+      "no_error:no_error": 90
+    },
+    "by_subtype_shortfall": {},
+    "emergency_fallback_used": 0,
+    "nl_zh_translation": {
+      "translated": 135,
+      "cached_reused": 135,
+      "api_calls": 0,
+      "api_rejected": 0,
+      "by_translator": {},
+      "by_error": {
+        "silent_range": 42,
+        "silent_column": 33,
+        "silent_condition": 27,
+        "silent_aggregate": 19,
+        "no_error": 14
+      }
+    }
+  },
+  "valid_teacher_stats": {
+    "cached_reused": 80,
+    "api_calls": 16,
+    "api_accepted": 10,
+    "api_rejected": 1,
+    "by_teacher_accepted": {
+      "deepseek-flash": 4,
+      "qwen4-max": 3,
+      "qwen3.7-plus": 3
+    },
+    "by_teacher_calls": {
+      "deepseek-flash": 6,
+      "qwen4-max": 6,
+      "qwen3.7-plus": 4
+    },
+    "by_teacher_rejected": {
+      "qwen4-max": 1
+    },
+    "by_lang_accepted": {
+      "en": 7,
+      "zh": 3
+    },
+    "reject_reasons": {
+      "na_missing_key_is_near_miss": 1
+    },
+    "tokens_prompt": 17996,
+    "tokens_completion": 11902,
+    "by_subtype_accepted": {
+      "#DIV/0!:div0_blank": 3,
+      "#DIV/0!:div0_composite": 2,
+      "#DIV/0!:div0_unspec_blank": 11,
+      "#DIV/0!:div0_zero": 4,
+      "#N/A:na_iferror_fallback": 3,
+      "#N/A:na_missing_key_unspecified": 9,
+      "#N/A:na_wrong_key": 7,
+      "#N/A:na_wrong_start_col": 6,
+      "#NAME?:name_typo": 7,
+      "#NAME?:name_unquoted": 3,
+      "#REF!:ref_deleted_token": 2,
+      "#REF!:ref_vlookup_oob": 4,
+      "#VALUE!:value_str_literal": 9,
+      "#VALUE!:value_text_number": 3,
+      "#VALUE!:value_text_number_isnumber": 3,
+      "#VALUE!:value_wrong_text_cell": 5,
+      "no_error:no_error": 9
+    },
+    "by_subtype_shortfall": {},
+    "emergency_fallback_used": 0,
+    "nl_zh_translation": {
+      "translated": 14,
+      "cached_reused": 14,
+      "api_calls": 0,
+      "api_rejected": 0,
+      "by_translator": {},
+      "by_error": {
+        "silent_range": 4,
+        "silent_column": 4,
+        "silent_condition": 3,
+        "silent_aggregate": 2,
+        "no_error": 1
+      }
+    }
+  }
+}

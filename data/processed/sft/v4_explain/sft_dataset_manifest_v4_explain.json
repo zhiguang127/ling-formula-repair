@@ -1,0 +1,53 @@
+{
+  "plan": "v4_explain_aligned_with_forep_paper",
+  "base_cases_tag": "v3",
+  "train_total": 1800,
+  "valid_total": 180,
+  "train_unique_source_tables": 1800,
+  "valid_unique_source_tables": 180,
+  "overlap_train_valid": 0,
+  "overlap_with_test": 0,
+  "overlap_with_forep_or_blind": 0,
+  "train_export": {
+    "count": 1800,
+    "avg_expl_chars_en": 193.9,
+    "avg_expl_chars_zh": 63.1,
+    "verified_formula_verbatim_pct": 100.0
+  },
+  "valid_export": {
+    "count": 180,
+    "avg_expl_chars_en": 195.2,
+    "avg_expl_chars_zh": 64.8,
+    "verified_formula_verbatim_pct": 100.0
+  },
+  "train_explain_stats": {
+    "total": 1800,
+    "cached_reused": 0,
+    "api_calls": 1800,
+    "api_accepted": 1800,
+    "api_rejected": 0,
+    "by_teacher": {
+      "deepseek-flash": 599,
+      "qwen4-max": 607,
+      "qwen3.7-plus": 594
+    },
+    "reject_reasons": {},
+    "tokens_prompt": 1295142,
+    "tokens_completion": 1024040
+  },
+  "valid_explain_stats": {
+    "total": 180,
+    "cached_reused": 0,
+    "api_calls": 180,
+    "api_accepted": 180,
+    "api_rejected": 0,
+    "by_teacher": {
+      "deepseek-flash": 63,
+      "qwen4-max": 59,
+      "qwen3.7-plus": 58
+    },
+    "reject_reasons": {},
+    "tokens_prompt": 125406,
+    "tokens_completion": 97435
+  }
+}

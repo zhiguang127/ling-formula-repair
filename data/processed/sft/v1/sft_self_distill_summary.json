@@ -1,0 +1,33 @@
+{
+  "stats": {
+    "sampled_total": 400,
+    "accepted_total": 179,
+    "matched_exact_gold": 136,
+    "rejected_no_extract": 198,
+    "rejected_sandbox_mismatch": 19,
+    "replaced_with_onpolicy": 43,
+    "rejected_too_long_or_const": 2,
+    "rejected_same_as_bad": 2
+  },
+  "accepted_by_error": {
+    "#VALUE!": 24,
+    "#NAME?": 30,
+    "silent_aggregate": 23,
+    "silent_condition": 22,
+    "#DIV/0!": 29,
+    "silent_column": 18,
+    "#REF!": 20,
+    "#N/A": 12,
+    "silent_range": 1
+  },
+  "replaced_by_error": {
+    "silent_condition": 16,
+    "#DIV/0!": 8,
+    "#N/A": 6,
+    "#NAME?": 5,
+    "#VALUE!": 4,
+    "#REF!": 2,
+    "silent_aggregate": 1,
+    "silent_column": 1
+  }
+}

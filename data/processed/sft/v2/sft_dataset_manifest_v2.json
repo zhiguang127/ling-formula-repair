@@ -1,0 +1,245 @@
+{
+  "train_total": 1800,
+  "valid_total": 180,
+  "train_unique_source_tables": 1800,
+  "valid_unique_source_tables": 180,
+  "overlap_train_valid": 0,
+  "overlap_with_test": 0,
+  "overlap_with_forep_or_blind": 0,
+  "train_by_lang": {
+    "en": 1485,
+    "zh": 315
+  },
+  "valid_by_lang": {
+    "en": 148,
+    "zh": 32
+  },
+  "train_by_error": {
+    "silent_column": 220,
+    "silent_condition": 180,
+    "no_error": 180,
+    "#DIV/0!": 200,
+    "#VALUE!": 200,
+    "#NAME?": 100,
+    "silent_aggregate": 130,
+    "#REF!": 60,
+    "#N/A": 250,
+    "silent_range": 280
+  },
+  "valid_by_error": {
+    "no_error": 18,
+    "#REF!": 6,
+    "silent_range": 28,
+    "#N/A": 25,
+    "silent_aggregate": 13,
+    "#NAME?": 10,
+    "#VALUE!": 20,
+    "silent_column": 22,
+    "silent_condition": 18,
+    "#DIV/0!": 20
+  },
+  "train_by_source": {
+    "nl2formula_silent": 810,
+    "nl2formula_no_error": 90,
+    "teacher_explicit": 810,
+    "teacher_no_error": 90
+  },
+  "valid_by_source": {
+    "teacher_no_error": 9,
+    "teacher_explicit": 81,
+    "nl2formula_no_error": 9,
+    "nl2formula_silent": 81
+  },
+  "train_by_teacher": {
+    "none": 900,
+    "qwen4-max": 300,
+    "qwen3.7-plus": 300,
+    "deepseek-flash": 300
+  },
+  "valid_by_teacher": {
+    "deepseek-flash": 30,
+    "qwen4-max": 30,
+    "none": 90,
+    "qwen3.7-plus": 30
+  },
+  "train_silent_coincides": 398,
+  "valid_silent_coincides": 41,
+  "seed": 20261127,
+  "teachers": [
+    "qwen4-max",
+    "qwen3.7-plus",
+    "deepseek-flash"
+  ],
+  "plan": "50_50_symmetric_plan_b_bilingual_opt1_v2",
+  "subtype_weights": {
+    "#N/A": {
+      "na_wrong_key": 0.3,
+      "na_wrong_start_col": 0.3,
+      "na_iferror_fallback": 0.15,
+      "na_missing_key_unspecified": 0.25
+    },
+    "#VALUE!": {
+      "value_str_literal": 0.3333333333333333,
+      "value_text_number": 0.16666666666666666,
+      "value_text_number_isnumber": 0.16666666666666666,
+      "value_wrong_text_cell": 0.3333333333333333
+    },
+    "#DIV/0!": {
+      "div0_zero": 0.18,
+      "div0_blank": 0.18,
+      "div0_unspec_blank": 0.27,
+      "div0_unspec_zero": 0.17,
+      "div0_composite": 0.1,
+      "div0_fix_denom": 0.1
+    },
+    "#NAME?": {
+      "name_typo": 0.5,
+      "name_unquoted": 0.5
+    },
+    "#REF!": {
+      "ref_vlookup_oob": 0.5,
+      "ref_deleted_token": 0.5
+    }
+  },
+  "train_teacher_stats": {
+    "cached_reused": 598,
+    "api_calls": 430,
+    "api_accepted": 302,
+    "api_rejected": 77,
+    "by_teacher_accepted": {
+      "deepseek-flash": 114,
+      "qwen4-max": 102,
+      "qwen3.7-plus": 86
+    },
+    "by_teacher_calls": {
+      "deepseek-flash": 155,
+      "qwen4-max": 137,
+      "qwen3.7-plus": 138
+    },
+    "by_teacher_rejected": {
+      "qwen3.7-plus": 43,
+      "qwen4-max": 12,
+      "deepseek-flash": 22
+    },
+    "by_lang_accepted": {
+      "en": 260,
+      "zh": 42
+    },
+    "reject_reasons": {
+      "sandbox_error_or_gold_fail": 29,
+      "invalid_cell_edits": 15,
+      "question_leak_or_lang": 8,
+      "na_missing_key_is_near_miss": 4,
+      "api_or_json:non_json_content: ''": 15,
+      "api_or_json:TimeoutError: The read operation timed out": 2,
+      "div0_unspec_question_specifies_fallback": 1,
+      "div0_composite_division_not_guarded": 1,
+      "api_or_json:non_json_content: '{\"cell_edits\":{\"D2\":{\"t\":\"n\",\"v\":0}},\"que": 2
+    },
+    "tokens_prompt": 434638,
+    "tokens_completion": 420428,
+    "by_subtype_accepted": {
+      "#DIV/0!:div0_blank": 37,
+      "#DIV/0!:div0_composite": 18,
+      "#DIV/0!:div0_fix_denom": 18,
+      "#DIV/0!:div0_unspec_blank": 55,
+      "#DIV/0!:div0_unspec_zero": 33,
+      "#DIV/0!:div0_zero": 39,
+      "#N/A:na_iferror_fallback": 38,
+      "#N/A:na_missing_key_unspecified": 62,
+      "#N/A:na_wrong_key": 75,
+      "#N/A:na_wrong_start_col": 75,
+      "#NAME?:name_typo": 52,
+      "#NAME?:name_unquoted": 48,
+      "#REF!:ref_deleted_token": 30,
+      "#REF!:ref_vlookup_oob": 30,
+      "#VALUE!:value_str_literal": 69,
+      "#VALUE!:value_text_number": 33,
+      "#VALUE!:value_text_number_isnumber": 33,
+      "#VALUE!:value_wrong_text_cell": 65,
+      "no_error:no_error": 90
+    },
+    "by_subtype_shortfall": {},
+    "emergency_fallback_used": 0,
+    "nl_zh_translation": {
+      "translated": 135,
+      "cached_reused": 135,
+      "api_calls": 0,
+      "api_rejected": 0,
+      "by_translator": {},
+      "by_error": {
+        "silent_range": 42,
+        "silent_column": 33,
+        "silent_condition": 27,
+        "silent_aggregate": 19,
+        "no_error": 14
+      }
+    }
+  },
+  "valid_teacher_stats": {
+    "cached_reused": 67,
+    "api_calls": 39,
+    "api_accepted": 23,
+    "api_rejected": 5,
+    "by_teacher_accepted": {
+      "qwen4-max": 8,
+      "deepseek-flash": 6,
+      "qwen3.7-plus": 9
+    },
+    "by_teacher_calls": {
+      "qwen4-max": 13,
+      "deepseek-flash": 12,
+      "qwen3.7-plus": 14
+    },
+    "by_teacher_rejected": {
+      "deepseek-flash": 4,
+      "qwen3.7-plus": 1
+    },
+    "by_lang_accepted": {
+      "en": 19,
+      "zh": 4
+    },
+    "reject_reasons": {
+      "api_or_json:non_json_content: ''": 4,
+      "na_missing_key_is_near_miss": 1
+    },
+    "tokens_prompt": 37599,
+    "tokens_completion": 37842,
+    "by_subtype_accepted": {
+      "#DIV/0!:div0_blank": 3,
+      "#DIV/0!:div0_composite": 2,
+      "#DIV/0!:div0_unspec_blank": 8,
+      "#DIV/0!:div0_unspec_zero": 3,
+      "#DIV/0!:div0_zero": 4,
+      "#N/A:na_iferror_fallback": 3,
+      "#N/A:na_missing_key_unspecified": 6,
+      "#N/A:na_wrong_key": 9,
+      "#N/A:na_wrong_start_col": 7,
+      "#NAME?:name_typo": 7,
+      "#NAME?:name_unquoted": 3,
+      "#REF!:ref_deleted_token": 2,
+      "#REF!:ref_vlookup_oob": 4,
+      "#VALUE!:value_str_literal": 9,
+      "#VALUE!:value_text_number": 3,
+      "#VALUE!:value_text_number_isnumber": 3,
+      "#VALUE!:value_wrong_text_cell": 5,
+      "no_error:no_error": 9
+    },
+    "by_subtype_shortfall": {},
+    "emergency_fallback_used": 0,
+    "nl_zh_translation": {
+      "translated": 14,
+      "cached_reused": 14,
+      "api_calls": 0,
+      "api_rejected": 0,
+      "by_translator": {},
+      "by_error": {
+        "silent_range": 4,
+        "silent_column": 4,
+        "silent_condition": 3,
+        "silent_aggregate": 2,
+        "no_error": 1
+      }
+    }
+  }
+}
