@@ -42,8 +42,9 @@ function evaluate(req) {
     const begin = performance.now();
     hf.setCellContents(a, [[req.formula]]);
     let value = hf.getCellValue(a);
+    const candCalls = Array.isArray(req.candidate_calls) ? req.candidate_calls : req.calls;
     const errorResult = (v) => {
-      if (req.calls.includes("FILTER") && v.value === "#N/A" && v.message === "Empty range not allowed.")
+      if (candCalls.includes("FILTER") && v.value === "#N/A" && v.message === "Empty range not allowed.")
         return {status:"unsupported", error_type:v.value, detail:"Empty FILTER: Excel emits #CALC!, engine emits #N/A"};
       const status = v.type === "PARSING" || v.type === "ERROR" ? "parse_error" :
         ["CYCLE", "LIC"].includes(v.type) ? "engine_error" : "excel_error";
@@ -55,7 +56,7 @@ function evaluate(req) {
     } else if (hf.getCellType(a) === "ARRAYFORMULA") {
       // FILTER/UNIQUE can reserve a larger spill area than their actual result.
       // Obtain the true shape, then verify *every* value against the written cells.
-      if (req.calls.some(f => ["ROW","COLUMN","OFFSET","CELL","SHEET","SHEETS"].includes(f))) {
+      if (candCalls.some(f => ["ROW","COLUMN","OFFSET","CELL","SHEET","SHEETS"].includes(f))) {
         return {status: "unsupported", detail: "Location-dependent spill shape"};
       }
       const actual = hf.calculateFormula(req.formula, a.sheet);

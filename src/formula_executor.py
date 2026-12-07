@@ -1,5 +1,6 @@
 """Offline formula evaluation in an isolated, time- and memory-bounded Node process."""
 
+import collections
 import json
 import os
 import queue
@@ -12,6 +13,7 @@ from dataclasses import asdict, dataclass
 from pathlib import Path
 from time import perf_counter
 from openpyxl.formula.tokenizer import Tokenizer, TokenizerError
+from openpyxl.utils.cell import get_column_letter
 
 from .dataset_loader import (
     InputIssue,
@@ -190,14 +192,19 @@ def _prepare_request(table_context, target_cell: str, formula: str, remaining):
         table = load_table(table_context)
     loaded = True
     sheet, row, col = target_parts(target_cell, table)
+    target_a1 = f"{get_column_letter(col + 1)}{row + 1}"
+    # The target cell will be overwritten by `formula`; never let its prior formula pollute inspection.
+    table[sheet].pop(target_a1, None)
     formula = portable_spelling(excel_formula(formula))
-    calls = inspect_formula(formula)
+    candidate_calls = inspect_formula(formula)
+    table_calls = set()
     for cells in table.values():
         for pair in cells.values():
             kind, value = pair
             if kind == "f":
                 pair[1] = portable_spelling(value)
-                calls |= inspect_formula(pair[1])
+                table_calls |= inspect_formula(pair[1])
+    calls = candidate_calls | table_calls
     data = json.dumps(
         dict(
             table=table,
@@ -206,6 +213,7 @@ def _prepare_request(table_context, target_cell: str, formula: str, remaining):
             col=col,
             formula=formula,
             calls=sorted(calls),
+            candidate_calls=sorted(candidate_calls),
         ),
         ensure_ascii=False,
         allow_nan=False,
@@ -245,6 +253,7 @@ def execute_formula(
                 else "engine_error",
                 stderr[-450:],
             )
+        remaining()
         result = ExecutionResult(**json.loads(proc.stdout), table_loaded=loaded)
     except (TimeoutError, subprocess.TimeoutExpired):
         result = ExecutionResult(
@@ -277,10 +286,28 @@ class _DaemonWorker:
         self.max_calls = max_calls
         self.proc = None
         self.calls = 0
+        self._stderr_chunks: collections.deque[bytes] = collections.deque(maxlen=16)
+        self._stderr_thread: threading.Thread | None = None
+
+    def _drain_stderr(self, stream, buf: collections.deque[bytes]) -> None:
+        try:
+            while True:
+                chunk = stream.read(512)
+                if not chunk:
+                    break
+                buf.append(chunk)
+        except (OSError, ValueError):
+            pass
+
+    def _recent_stderr(self) -> str:
+        if self._stderr_thread is not None and self._stderr_thread.is_alive():
+            self._stderr_thread.join(timeout=0.05)
+        return b"".join(self._stderr_chunks).decode("utf-8", "replace")[-450:]
 
     def _start(self):
         self.close()
         cmd, env = _node_cmd(daemon=True)
+        self._stderr_chunks = collections.deque(maxlen=16)
         self.proc = subprocess.Popen(
             cmd,
             stdin=subprocess.PIPE,
@@ -288,6 +315,13 @@ class _DaemonWorker:
             stderr=subprocess.PIPE,
             env=env,
         )
+        # Continuously drain stderr so worker warnings can never fill the OS pipe buffer and deadlock.
+        self._stderr_thread = threading.Thread(
+            target=self._drain_stderr,
+            args=(self.proc.stderr, self._stderr_chunks),
+            daemon=True,
+        )
+        self._stderr_thread.start()
         self.calls = 0
 
     def close(self):
@@ -310,8 +344,14 @@ class _DaemonWorker:
             self.calls = 0
 
     def eval_bytes(self, payload: bytes, timeout: float) -> dict:
+        deadline = perf_counter() + timeout
         if self.proc is None or self.proc.poll() is not None or self.calls >= self.max_calls:
+            if deadline - perf_counter() <= 0:
+                raise TimeoutError("Execution deadline exceeded")
             self._start()
+        rem = deadline - perf_counter()
+        if rem <= 0:
+            raise TimeoutError("Execution deadline exceeded")
         proc = self.proc
         box = []
 
@@ -326,7 +366,7 @@ class _DaemonWorker:
 
         t = threading.Thread(target=_io, daemon=True)
         t.start()
-        t.join(timeout)
+        t.join(rem)
         if t.is_alive():
             self.close()
             raise TimeoutError("Execution deadline exceeded")
@@ -335,12 +375,7 @@ class _DaemonWorker:
             raise InputIssue("engine_error", "Worker terminated unexpectedly")
         tag, val = box[0]
         if tag == "err" or not val:
-            stderr = ""
-            if proc.stderr is not None and proc.poll() is not None:
-                try:
-                    stderr = proc.stderr.read().decode("utf-8", "replace")[-450:]
-                except OSError:
-                    pass
+            stderr = self._recent_stderr()
             self.close()
             status = (
                 "engine_unavailable"
@@ -361,6 +396,7 @@ class FormulaExecutorPool:
         self._queue: queue.Queue[_DaemonWorker] = queue.Queue()
         for w in self._pool:
             self._queue.put(w)
+        self._lock = threading.Lock()
         self._closed = False
 
     def __enter__(self):
@@ -370,15 +406,18 @@ class FormulaExecutorPool:
         self.close()
 
     def close(self):
-        if self._closed:
-            return
-        self._closed = True
+        with self._lock:
+            if self._closed:
+                return
+            self._closed = True
         for w in self._pool:
             w.close()
 
     def execute(
         self, table_context, target_cell: str, formula: str, *, timeout=8.0
     ) -> ExecutionResult:
+        if self._closed:
+            raise RuntimeError("FormulaExecutorPool is closed")
         start = perf_counter()
 
         def remaining():
@@ -392,8 +431,14 @@ class FormulaExecutorPool:
             loaded, data = _prepare_request(table_context, target_cell, formula, remaining)
             worker = self._queue.get(timeout=remaining())
             try:
+                if self._closed:
+                    worker.close()
+                    raise RuntimeError("FormulaExecutorPool is closed")
                 decoded = worker.eval_bytes(data, timeout=remaining())
+                remaining()
             finally:
+                if self._closed:
+                    worker.close()
                 self._queue.put(worker)
             result = ExecutionResult(**decoded, table_loaded=loaded)
         except (TimeoutError, queue.Empty, subprocess.TimeoutExpired):
