@@ -86,7 +86,10 @@ def gpu_generator(args):
     if tokenizer.pad_token_id is None:
         tokenizer.pad_token = tokenizer.eos_token
     model = AutoModelForCausalLM.from_pretrained(
-        args.model, dtype=torch.bfloat16, trust_remote_code=True,
+        args.model,
+        dtype=torch.bfloat16,
+        attn_implementation=args.attn_implementation,
+        trust_remote_code=True,
     ).to(args.device)
     if args.adapter:
         from peft import PeftModel
@@ -205,6 +208,7 @@ def main(argv=None):
         cmd.add_argument("--max-new-tokens", type=int)
         cmd.add_argument("--batch-size", type=int, default=8)
         cmd.add_argument("--device", default="cuda:0")
+        cmd.add_argument("--attn-implementation", default="eager")
         cmd.add_argument("--seed", type=int, default=20261124)
     args = parser.parse_args(argv)
     if args.command == "run-retries":

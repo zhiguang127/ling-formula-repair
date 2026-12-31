@@ -186,6 +186,11 @@ def main() -> None:
     )
     ap.add_argument("--logging-steps", type=int, default=10)
     ap.add_argument("--seed", type=int, default=20261127)
+    ap.add_argument(
+        "--attn-implementation",
+        default="eager",
+        help="Attention backend passed to from_pretrained (default 'eager' for Ling-3.0-tiny KDA/MLA stability).",
+    )
     ap.add_argument("--no-grad-ckpt", action="store_true")
     args = ap.parse_args()
 
@@ -210,6 +215,7 @@ def main() -> None:
     model = AutoModelForCausalLM.from_pretrained(
         args.model,
         dtype=torch.bfloat16,
+        attn_implementation=args.attn_implementation,
         trust_remote_code=True,
         local_files_only=args.local_only,
     )
@@ -291,6 +297,7 @@ def main() -> None:
         world_size = max(1, trainer.args.world_size)
         summary = dict(
             model=args.model,
+            attn_implementation=args.attn_implementation,
             target_mode=args.target_mode,
             lora_r=args.lora_r,
             lora_alpha=args.lora_alpha,

@@ -112,6 +112,11 @@ def main():
     ap.add_argument("--top-k", type=int, default=20)
     ap.add_argument("--seed", type=int, default=20261124)
     ap.add_argument("--enable-thinking", action="store_true")
+    ap.add_argument(
+        "--attn-implementation",
+        default="eager",
+        help="Attention backend passed to from_pretrained (default 'eager' for Ling-3.0-tiny stability).",
+    )
     ap.add_argument("--device", default="cuda:0")
     ap.add_argument("--resume", action="store_true")
     ap.add_argument("--out", required=True, type=Path)
@@ -147,6 +152,7 @@ def main():
         meta = dict(
             model=args.model,
             adapter=str(args.adapter) if args.adapter else None,
+            attn_implementation=args.attn_implementation,
             mode=args.mode,
             enable_thinking=args.enable_thinking,
             temperature=args.temperature,
@@ -184,6 +190,7 @@ def main():
     model = AutoModelForCausalLM.from_pretrained(
         args.model,
         dtype=torch.bfloat16,
+        attn_implementation=args.attn_implementation,
         trust_remote_code=True,
     ).to(args.device)
     if args.adapter is not None:
@@ -281,6 +288,7 @@ def main():
     meta = dict(
         model=args.model,
         adapter=str(args.adapter) if args.adapter else None,
+        attn_implementation=args.attn_implementation,
         mode=args.mode,
         enable_thinking=args.enable_thinking,
         temperature=args.temperature,

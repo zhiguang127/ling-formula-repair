@@ -1,6 +1,7 @@
 """Offline formula evaluation in an isolated, time- and memory-bounded Node process."""
 
 import collections
+from functools import lru_cache
 import json
 import os
 import queue
@@ -126,19 +127,40 @@ def target_parts(target, names):
     return sheet, row - 1, col - 1
 
 
+@lru_cache(maxsize=4)
+def _node_permission_flag(node: str) -> str:
+    """Select the Node.js permission model flag across Linux/Windows Node 20–26 runtimes."""
+    try:
+        out = subprocess.check_output([node, "-v"], text=True, timeout=5).strip()
+    except (OSError, subprocess.SubprocessError) as exc:
+        raise InputIssue("engine_unavailable", f"Failed to probe Node.js version: {exc}") from exc
+    m = re.match(r"^v?(\d+)\.(\d+)", out)
+    if not m:
+        return "--permission"
+    ver = (int(m.group(1)), int(m.group(2)))
+    if ver >= (22, 13):
+        return "--permission"
+    if ver >= (20, 0):
+        return "--experimental-permission"
+    raise InputIssue("engine_unavailable", f"Node.js >= 20 is required (found {out})")
+
+
 def _node_cmd(daemon: bool = False):
     node = shutil.which("node")
     if not node:
-        raise InputIssue("engine_unavailable", "Node.js 22+ is required")
-    worker = HERE / "hf_worker.cjs"
-    flags = [
-        "--permission",
-        f"--allow-fs-read={HERE}",
-        f"--allow-fs-read={HERE.parent / 'node_modules'}",
-    ]
+        raise InputIssue("engine_unavailable", "Node.js 20+ (22.13+ recommended) is required")
+    worker = HERE.resolve() / "hf_worker.cjs"
+    allow_paths: list[str] = []
+    for candidate in (HERE, HERE.resolve(), HERE.parent / "node_modules", (HERE.parent / "node_modules").resolve()):
+        s = str(candidate)
+        if s not in allow_paths:
+            allow_paths.append(s)
     for entry in os.environ.get("NODE_PATH", "").split(os.pathsep):
         if entry:
-            flags.append(f"--allow-fs-read={Path(entry).resolve()}")
+            s = str(Path(entry).resolve())
+            if s not in allow_paths:
+                allow_paths.append(s)
+    flags = [_node_permission_flag(node), *(f"--allow-fs-read={p}" for p in allow_paths)]
     cmd = [node, *flags, "--max-old-space-size=192", str(worker)]
     if daemon:
         cmd.append("--daemon")
@@ -153,6 +175,7 @@ def _node_cmd(daemon: bool = False):
             "NODE_PATH",
             "TEMP",
             "TMP",
+            "TMPDIR",
             "LANG",
             "LC_ALL",
         }
