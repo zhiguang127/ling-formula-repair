@@ -84,6 +84,16 @@ def function_calls(text: str) -> list[str]:
         return [m.upper() for m in re.findall(r"(?i)\b([a-z_][a-z0-9_.]*)\s*\(", masked)]
 
 
+def _parse_bool(v) -> bool:
+    if isinstance(v, bool):
+        return v
+    if isinstance(v, int) and v in (0, 1):
+        return bool(v)
+    if isinstance(v, str) and v.strip().lower() in {"1", "0", "true", "false"}:
+        return v.strip().lower() in {"1", "true"}
+    raise InputIssue("load_error", f"Unrecognized boolean value: {v!r}")
+
+
 def load_table(context: dict) -> dict[str, dict[str, list]]:
     """Normalize a FoRep/JSON table object into typed {sheet: {A1: [type, value]}} maps."""
     if not isinstance(context, dict) or not isinstance(context.get("sheets"), dict):
@@ -118,21 +128,44 @@ def load_table(context: dict) -> dict[str, dict[str, list]]:
                 if not math.isfinite(v):
                     raise InputIssue("load_error", "Non-finite numeric cell")
             elif t == "d":
-                t, v = "n", to_excel(datetime.fromisoformat(str(v)))
+                dt = datetime.fromisoformat(str(v))
+                if dt.tzinfo is not None:
+                    dt = dt.replace(tzinfo=None)
+                t, v = "n", to_excel(dt)
             elif t == "f":
                 v = excel_formula(v)
             elif t == "b":
-                if v not in (True, False, 1, 0, "1", "0", "true", "false", "TRUE", "FALSE"):
-                    raise InputIssue("load_error", "Unrecognized boolean")
-                v = str(v).lower() in {"1", "true"}
-            elif t in ("s", "str", "inlineStr", "e"):
-                t, v = ("e" if t == "e" else "s"), str(v)
+                v = _parse_bool(v)
+            elif t == "e":
+                s = str(v)
+                if not s.startswith("#"):
+                    raise InputIssue("load_error", f"Unrecognized error cell literal: {v!r}")
+                t, v = "e", s
+            elif t in ("s", "str", "inlineStr"):
+                t, v = "s", str(v)
             else:
                 raise InputIssue("unsupported_workbook", f"Unknown cell type {t}")
             out[name][addr.upper()] = [t, v]
         if high_r * high_c > MAX_RECTANGLE:
             raise InputIssue("resource_limit", "Worksheet bounding box too large")
     return out
+
+
+def target_parts(target: str, names) -> tuple[str, int, int]:
+    """Resolve 'A1' or 'Sheet!A1' (including quoted names) to (sheet_name, 0-based row, col)."""
+    if not isinstance(target, str):
+        raise InputIssue("invalid_target", "Expected A1 or Sheet!A1")
+    if "!" in target:
+        sheet_raw, addr = target.rsplit("!", 1)
+        if sheet_raw.startswith("'") and sheet_raw.endswith("'"):
+            sheet_raw = sheet_raw[1:-1].replace("''", "'")
+        sheet = next((n for n in names if n.casefold() == sheet_raw.casefold()), None)
+    else:
+        sheet, addr = next(iter(names)), target
+    if sheet is None:
+        raise InputIssue("invalid_target", "Unknown target worksheet")
+    r, c = bounded_address(addr.replace("$", "").upper())
+    return sheet, r - 1, c - 1
 
 
 def _portable_spelling(text: str) -> str:
@@ -169,46 +202,29 @@ def _inspect_formula(text: str) -> set[str]:
     return tokens
 
 
-def _target_parts(target: str, names) -> tuple[str, int, int]:
-    if not isinstance(target, str):
-        raise InputIssue("invalid_target", "Expected A1 or Sheet!A1")
-    if "!" in target:
-        sheet_raw, addr = target.rsplit("!", 1)
-        if sheet_raw.startswith("'") and sheet_raw.endswith("'"):
-            sheet_raw = sheet_raw[1:-1].replace("''", "'")
-        sheet = next((n for n in names if n.casefold() == sheet_raw.casefold()), None)
-    else:
-        sheet, addr = next(iter(names)), target
-    if sheet is None:
-        raise InputIssue("invalid_target", "Unknown target worksheet")
-    r, c = bounded_address(addr.replace("$", "").upper())
-    return sheet, r - 1, c - 1
-
-
 @lru_cache(maxsize=4)
 def node_permission_flag(node: str) -> str:
-    """Choose --permission (Node >= 22.13) or --experimental-permission (Node 20.0–22.12)."""
+    """Choose --permission (Node 22.13–22.x or >=23.5) vs --experimental-permission (Node 20.0–22.12 / 23.0–23.4)."""
     try:
         out = subprocess.check_output([node, "-v"], text=True, timeout=5).strip()
     except (OSError, subprocess.SubprocessError) as exc:
         raise InputIssue("engine_unavailable", f"Failed to probe Node.js version: {exc}") from exc
     m = re.match(r"^v?(\d+)\.(\d+)", out)
     if not m:
-        return "--permission"
+        raise InputIssue("engine_unavailable", f"Unrecognized Node.js version string: {out!r}")
     ver = (int(m.group(1)), int(m.group(2)))
-    if ver >= (22, 13):
+    if ver >= (23, 5) or ((22, 13) <= ver < (23, 0)):
         return "--permission"
     if ver >= (20, 0):
         return "--experimental-permission"
     raise InputIssue("engine_unavailable", f"Node.js >= 20 is required (found {out})")
 
 
-def _node_cmd(daemon: bool = False) -> tuple[list[str], dict[str, str]]:
+def _node_cmd() -> tuple[list[str], dict[str, str]]:
     node = shutil.which("node")
     if not node:
         raise InputIssue("engine_unavailable", "Node.js 20+ (22.13+ recommended) is required")
     worker = HERE / "hf_worker.cjs"
-    # Support both local recipe/node_modules and parent repo node_modules (plus Linux symlinks).
     candidates = [HERE, HERE / "node_modules", HERE.parent / "node_modules"]
     allow: list[str] = []
     for p in candidates:
@@ -223,8 +239,6 @@ def _node_cmd(daemon: bool = False) -> tuple[list[str], dict[str, str]]:
                 allow.append(s)
     flags = [node_permission_flag(node), *(f"--allow-fs-read={p}" for p in allow)]
     cmd = [node, *flags, "--max-old-space-size=192", str(worker)]
-    if daemon:
-        cmd.append("--daemon")
     keep = {"PATH", "NODE_PATH", "TEMP", "TMP", "TMPDIR", "LANG", "LC_ALL", "SYSTEMROOT", "WINDIR"}
     env = {k: v for k, v in os.environ.items() if k.upper() in keep}
     return cmd, env
@@ -232,7 +246,7 @@ def _node_cmd(daemon: bool = False) -> tuple[list[str], dict[str, str]]:
 
 def _prepare_request(table_context: dict, target_cell: str, formula: str) -> bytes:
     table = load_table(table_context)
-    sheet, row, col = _target_parts(target_cell, table)
+    sheet, row, col = target_parts(target_cell, table)
     table[sheet].pop(f"{get_column_letter(col + 1)}{row + 1}", None)
     cleaned = _portable_spelling(excel_formula(formula))
     cand_calls = _inspect_formula(cleaned)
@@ -255,17 +269,20 @@ def _prepare_request(table_context: dict, target_cell: str, formula: str) -> byt
 class _DaemonWorker:
     def __init__(self, max_calls: int = 500):
         self.max_calls, self.proc, self.calls = max_calls, None, 0
+        self._lock = threading.Lock()
         self._stderr: collections.deque[bytes] = collections.deque(maxlen=16)
 
     def _start(self) -> None:
         self.close()
-        cmd, env = _node_cmd(daemon=True)
+        cmd, env = _node_cmd()
         self._stderr = collections.deque(maxlen=16)
-        self.proc = subprocess.Popen(
+        proc = subprocess.Popen(
             cmd, stdin=subprocess.PIPE, stdout=subprocess.PIPE, stderr=subprocess.PIPE, env=env
         )
-        threading.Thread(target=self._drain, args=(self.proc.stderr, self._stderr), daemon=True).start()
-        self.calls = 0
+        with self._lock:
+            self.proc = proc
+            self.calls = 0
+        threading.Thread(target=self._drain, args=(proc.stderr, self._stderr), daemon=True).start()
 
     @staticmethod
     def _drain(stream, buf: collections.deque[bytes]) -> None:
@@ -276,22 +293,25 @@ class _DaemonWorker:
             pass
 
     def close(self) -> None:
-        if self.proc is not None:
+        with self._lock:
+            proc = self.proc
+            self.proc, self.calls = None, 0
+        if proc is not None:
             try:
-                self.proc.kill()
-                self.proc.wait(timeout=2)
+                proc.kill()
+                proc.wait(timeout=2)
             except (OSError, subprocess.TimeoutExpired):
                 pass
-            for s in (self.proc.stdin, self.proc.stdout, self.proc.stderr):
+            for s in (proc.stdin, proc.stdout, proc.stderr):
                 if s:
                     try:
                         s.close()
                     except OSError:
                         pass
-            self.proc, self.calls = None, 0
 
-    def eval_bytes(self, payload: bytes, timeout: float) -> dict:
-        deadline = perf_counter() + timeout
+    def eval_bytes(self, payload: bytes, deadline: float) -> dict:
+        if deadline <= perf_counter():
+            raise TimeoutError("Execution deadline exceeded")
         if self.proc is None or self.proc.poll() is not None or self.calls >= self.max_calls:
             self._start()
         rem = deadline - perf_counter()
@@ -312,13 +332,19 @@ class _DaemonWorker:
         t.join(rem)
         if t.is_alive():
             self.close()
+            t.join(timeout=0.5)
             raise TimeoutError("Execution deadline exceeded")
         if not box or box[0][0] == "err" or not box[0][1]:
             stderr = b"".join(self._stderr).decode("utf-8", "replace")[-450:]
             self.close()
             raise InputIssue("engine_unavailable" if "MODULE_NOT_FOUND" in stderr else "engine_error", stderr or "Worker exited")
+        try:
+            decoded = json.loads(box[0][1])
+        except json.JSONDecodeError as exc:
+            self.close()
+            raise InputIssue("engine_error", f"Malformed worker JSON: {exc}") from exc
         self.calls += 1
-        return json.loads(box[0][1])
+        return decoded
 
 
 class FormulaExecutorPool:
@@ -329,6 +355,7 @@ class FormulaExecutorPool:
         self._queue: queue.Queue[_DaemonWorker] = queue.Queue()
         for w in self._pool:
             self._queue.put(w)
+        self._lock = threading.Lock()
         self._closed = False
 
     def __enter__(self) -> FormulaExecutorPool:
@@ -338,25 +365,39 @@ class FormulaExecutorPool:
         self.close()
 
     def close(self) -> None:
-        self._closed = True
+        with self._lock:
+            if self._closed:
+                return
+            self._closed = True
         for w in self._pool:
             w.close()
 
     def execute(self, table_context: dict, target_cell: str, formula: str, *, timeout: float = 8.0) -> ExecutionResult:
+        with self._lock:
+            if self._closed:
+                raise RuntimeError("FormulaExecutorPool is closed")
         start = perf_counter()
+        deadline = start + timeout
         loaded = False
         try:
             payload = _prepare_request(table_context, target_cell, formula)
             loaded = True
-            rem = max(0.05, timeout - (perf_counter() - start))
+            rem = deadline - perf_counter()
+            if rem <= 0:
+                raise TimeoutError("Execution deadline exceeded")
             worker = self._queue.get(timeout=rem)
             try:
-                decoded = worker.eval_bytes(payload, timeout=max(0.05, timeout - (perf_counter() - start)))
+                if self._closed:
+                    worker.close()
+                    raise RuntimeError("FormulaExecutorPool is closed")
+                decoded = worker.eval_bytes(payload, deadline=deadline)
             finally:
                 if self._closed:
                     worker.close()
                 self._queue.put(worker)
             res = ExecutionResult(**decoded, table_loaded=True)
+        except RuntimeError:
+            raise
         except (TimeoutError, queue.Empty, subprocess.TimeoutExpired):
             res = ExecutionResult("timeout", table_loaded=loaded, detail="Wall-clock deadline exceeded")
         except InputIssue as exc:

@@ -7,7 +7,7 @@ import re
 
 from openpyxl.utils.cell import column_index_from_string, coordinate_to_tuple, get_column_letter
 
-from sandbox import NUMERIC, excel_formula, load_table
+from sandbox import InputIssue, NUMERIC, excel_formula, load_table, target_parts
 
 SYSTEM_REPAIR = (
     "You are an expert Excel formula repair assistant. "
@@ -28,6 +28,13 @@ SYSTEM_REGENERATE = (
 
 _EXCEL_RUNTIME_ERRORS = {
     "#DIV/0!", "#N/A", "#NAME?", "#NULL!", "#NUM!", "#REF!", "#VALUE!", "#CALC!", "#SPILL!",
+}
+_RETRY_HINTS = {
+    "#NAME?": "Use standard Excel names (AVERAGE instead of AVG/AVE, SUM instead of ADD, PI() instead of PI, * instead of MULTIPLY), quote text literals, use cell ranges instead of header names, and never wrap #NAME? in IFERROR.",
+    "#REF!": "Widen the lookup range to cover the return column or replace #REF! with valid cell references, and never wrap #REF! in IFERROR.",
+    "#VALUE!": "Check numeric versus [text] operands, use SUMPRODUCT(r1,r2) instead of SUM(r1*r2), and use IF(ISNUMBER(...),...,...) or IFERROR(VALUE(...),0) instead of bare VALUE() on non-numeric text.",
+    "#DIV/0!": 'Guard the entire division with IF(denom=0,"",num/denom) or IFERROR(num/denom,"") and never guard only the divisor.',
+    "#N/A": 'Verify that the lookup key and range exist in the table and use IFERROR(...,"") only if the match is genuinely absent.',
 }
 _CELL_REF_RE = re.compile(r"(?<![A-Za-z0-9_])\$?([A-Za-z]{1,3})\$?([1-9]\d{0,6})(?![A-Za-z0-9_(])")
 _COL_RANGE_RE = re.compile(r"(?<![A-Za-z0-9_])\$?([A-Za-z]{1,3}):\$?([A-Za-z]{1,3})(?![A-Za-z0-9_(])")
@@ -65,24 +72,21 @@ def _extract_formula_focus(*texts: str | None) -> tuple[set[int], set[int]]:
 
 
 def _select_rows(max_r: int, max_rows: int, focus_rows: set[int] | None) -> list[int | None]:
+    max_rows = max(2, max_rows)
     if max_r <= max_rows:
         return list(range(1, max_r + 1))
     valid_focus = sorted(r for r in (focus_rows or ()) if 1 <= r <= max_r)
     if not valid_focus:
-        head = max_rows - 10
-        return list(range(1, head + 1)) + [None] + list(range(max_r - 9, max_r + 1))
+        tail = min(10, max(1, max_rows // 4))
+        head = max(1, max_rows - tail)
+        return list(range(1, head + 1)) + [None] + list(range(max_r - tail + 1, max_r + 1))
     kept: set[int] = {1}
     budget = max(1, max_rows // 2)
-    ordered_focus: list[int] = []
     for dist in (0, 1, 2):
         for r in valid_focus:
             for nr in ((r,) if dist == 0 else (r - dist, r + dist)):
-                if 1 <= nr <= max_r and nr not in kept and nr not in ordered_focus:
-                    ordered_focus.append(nr)
-    for r in ordered_focus:
-        if len(kept) >= 1 + budget:
-            break
-        kept.add(r)
+                if 1 <= nr <= max_r and len(kept) < 1 + budget:
+                    kept.add(nr)
     rem = max(0, max_rows - len(kept))
     tail_target = min(10, max(1, rem // 3)) if rem > 0 else 0
     head_target = rem - tail_target
@@ -138,9 +142,16 @@ def serialize_table(
     focus_rows: set[int] | None = None,
     focus_cols: set[int] | None = None,
     sparse_col_threshold: int = 10,
+    exclude_target: str | None = None,
 ) -> str:
-    """Serialize a workbook dict into an explicit A1-coordinate Markdown grid."""
+    """Serialize a workbook dict into an A1-coordinate Markdown grid, masking any target cell."""
     sheets = load_table(table_context)
+    if exclude_target:
+        try:
+            t_sheet, t_row, t_col = target_parts(exclude_target, sheets)
+            sheets[t_sheet].pop(f"{get_column_letter(t_col + 1)}{t_row + 1}", None)
+        except InputIssue:
+            pass
     blocks: list[str] = []
     for name, cells in sheets.items():
         if not cells:
@@ -173,19 +184,23 @@ def _visible_runtime_error(error_label: str | None) -> str | None:
     if not isinstance(error_label, str):
         return None
     cleaned = error_label.strip().upper()
-    return cleaned if (cleaned in _EXCEL_RUNTIME_ERRORS or cleaned.startswith("#")) else None
+    return cleaned if cleaned in _EXCEL_RUNTIME_ERRORS else None
 
 
 def build_messages(case: dict, *, mode: str = "repair") -> list[dict[str, str]]:
-    """Build leak-free chat messages (never exposing gold formula or silent-error category tags)."""
+    """Build leak-free chat messages (masking the target cell and internal benchmark labels)."""
     if mode not in {"repair", "regenerate"}:
         raise ValueError(f"Unsupported mode: {mode!r}")
-    focus_src = (case.get("bad"), case.get("target")) if mode == "repair" else (case.get("target"),)
+    target = str(case["target"]).strip()
+    focus_src = (case.get("bad"), target) if mode == "repair" else (target,)
     focus_rows, focus_cols = _extract_formula_focus(*focus_src)
+    table_md = serialize_table(
+        case["table"], focus_rows=focus_rows, focus_cols=focus_cols, exclude_target=target
+    )
     parts = [
-        f"Table:\n{serialize_table(case['table'], focus_rows=focus_rows, focus_cols=focus_cols)}",
+        f"Table:\n{table_md}",
         f"User request: {str(case['question']).strip()}",
-        f"Target cell: {str(case['target']).strip()}",
+        f"Target cell: {target}",
     ]
     if mode == "repair":
         parts.append(f"Current formula: {excel_formula(case['bad'])}")
@@ -204,7 +219,7 @@ def build_messages(case: dict, *, mode: str = "repair") -> list[dict[str, str]]:
 
 
 def build_retry_messages(case: dict, attempt1_formula: str | None, exec_result: dict) -> list[dict[str, str]]:
-    """Build a 2nd-turn sandbox feedback prompt when Pass-1 fails deterministic evaluation."""
+    """Build a 2nd-turn sandbox feedback prompt using only observable sandbox execution state."""
     msgs = build_messages(case, mode="repair")
     msgs.append({"role": "assistant", "content": attempt1_formula or "(no valid formula)"})
     status, error_type = exec_result.get("status"), exec_result.get("error_type")
@@ -218,16 +233,20 @@ def build_retry_messages(case: dict, attempt1_formula: str | None, exec_result: 
         header = f"Your previous formula uses unsupported Excel function(s): {', '.join(unsupported) or detail or 'unsupported dialect'}."
     else:
         header = f"Your previous formula failed in Excel evaluation ({status}" + (f": {detail})." if detail else ").")
-    hints = {
-        "#NAME?": "Use standard Excel names (AVERAGE instead of AVG/AVE, SUM instead of ADD, PI() instead of PI, * instead of MULTIPLY), quote text literals, use cell ranges instead of header names, and never wrap #NAME? in IFERROR.",
-        "#REF!": "Widen the lookup range to cover the return column or replace #REF! with valid cell references, and never wrap #REF! in IFERROR.",
-        "#VALUE!": "Check numeric versus [text] operands, use SUMPRODUCT(r1,r2) instead of SUM(r1*r2), and use IF(ISNUMBER(...),...,...) or IFERROR(VALUE(...),0) instead of bare VALUE() on non-numeric text.",
-        "#DIV/0!": 'Guard the entire division with IF(denom=0,"",num/denom) or IFERROR(num/denom,"") and never guard only the divisor.',
-        "#N/A": 'Verify that the lookup key and range exist in the table and use IFERROR(...,"") only if the match is genuinely absent.',
-    }
-    hint = "Replace the unsupported operations with standard Excel functions." if status == "unsupported" else hints.get(error_type, "Check the Excel syntax and cell references against the table.")
+    hint = (
+        "Replace the unsupported operations with standard Excel functions."
+        if status == "unsupported"
+        else _RETRY_HINTS.get(error_type, "Check the Excel syntax and cell references against the table.")
+    )
     msgs.append({"role": "user", "content": f"{header}\n{hint}\nOutput ONLY the corrected single Excel formula starting with '=', with no explanation."})
     return msgs
+
+
+def render_chat_prompt(tokenizer, messages: list[dict[str, str]], *, add_generation_prompt: bool = True) -> str:
+    """Render messages with Ling-3.0-tiny's enable_thinking=False chat template."""
+    return tokenizer.apply_chat_template(
+        messages, tokenize=False, add_generation_prompt=add_generation_prompt, enable_thinking=False
+    )
 
 
 def extract_formula(raw_text: str, *, thinking_in_prompt: bool = False) -> str | None:

@@ -26,12 +26,13 @@
     "logging_steps": 10,
     "seed": 20261127,
     "gradient_checkpointing": true,
-    "selected_checkpoint": "checkpoint-200"
+    "published_adapter_checkpoint": "checkpoint-200",
+    "checkpoint_selection_note": "Selected by two-stage execution accuracy on independent dev sets (sft_valid_v3 + ood_dev_seed), not eval_loss."
   },
   "inference": {
     "temperature": 0.0,
     "max_new_tokens": 128,
-    "batch_size": 8,
-    "verified_feedback_retry": true
+    "batch_size": 4,
+    "verified_feedback_retry": false
   }
 }

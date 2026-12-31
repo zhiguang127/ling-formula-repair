@@ -2,9 +2,9 @@
 
 Key safeguards for Ling-3.0-tiny (bailing_hybrid, 7.9B total / 1.3B active):
   1. Loads with `attn_implementation="eager"` and `enable_thinking=False` chat template.
-  2. Masks prompt tokens to -100 so loss applies only to the formula + `<|role_end|>`.
+  2. Verifies token-level prompt/completion alignment and masks prompt labels to -100.
   3. Targets the 198 always-active attention (KDA + MLA) and dense/shared MLP linear layers,
-     explicitly excluding all sparse routed experts (`mlp.experts.*`).
+     explicitly rejecting all sparse routed experts (`mlp.experts.*`).
 """
 
 from __future__ import annotations
@@ -22,25 +22,28 @@ from torch.utils.data import Dataset
 from peft import LoraConfig, TaskType, get_peft_model
 from transformers import AutoModelForCausalLM, AutoTokenizer, Trainer, TrainingArguments, set_seed
 
+from prompts import render_chat_prompt
+
 HERE = Path(__file__).resolve().parent
 DEFAULT_CONFIG = HERE / "configs" / "lora_bf16.json"
 
 
 def render_prompt_and_completion(tokenizer, messages: list[dict[str, str]]) -> tuple[list[int], list[int]]:
-    assert len(messages) >= 2 and messages[-1]["role"] == "assistant"
-    prompt_text = tokenizer.apply_chat_template(
-        messages[:-1], tokenize=False, add_generation_prompt=True, enable_thinking=False
-    )
-    full_text = tokenizer.apply_chat_template(
-        messages, tokenize=False, add_generation_prompt=False, enable_thinking=False
-    )
+    if len(messages) < 2 or messages[-1].get("role") != "assistant":
+        raise ValueError("Each SFT sample must end with an assistant message.")
+    prompt_text = render_chat_prompt(tokenizer, messages[:-1], add_generation_prompt=True)
+    full_text = render_chat_prompt(tokenizer, messages, add_generation_prompt=False)
     if not full_text.startswith(prompt_text):
         raise ValueError(f"Chat template prefix mismatch:\n{prompt_text[-80:]!r}\nvs\n{full_text[-120:]!r}")
-    comp_text = full_text[len(prompt_text) :]
-    return (
-        tokenizer.encode(prompt_text, add_special_tokens=False),
-        tokenizer.encode(comp_text, add_special_tokens=False),
-    )
+    prompt_ids = tokenizer.encode(prompt_text, add_special_tokens=False)
+    full_ids = tokenizer.encode(full_text, add_special_tokens=False)
+    if full_ids[: len(prompt_ids)] == prompt_ids:
+        comp_ids = full_ids[len(prompt_ids) :]
+    else:
+        comp_ids = tokenizer.encode(full_text[len(prompt_text) :], add_special_tokens=False)
+    if not comp_ids:
+        raise ValueError("Empty completion tokens after chat-template rendering.")
+    return prompt_ids, comp_ids
 
 
 class FormulaSFTDataset(Dataset):
@@ -64,8 +67,10 @@ class FormulaSFTDataset(Dataset):
                     "attention_mask": [1] * len(ids),
                     "labels": [-100] * len(prompt_ids) + comp_ids,
                 })
-                if idx < 3:
-                    assert row["messages"][-1]["content"] in tokenizer.decode(comp_ids, skip_special_tokens=False)
+                if idx < 3 and row["messages"][-1]["content"] not in tokenizer.decode(comp_ids, skip_special_tokens=False):
+                    raise ValueError(f"Completion token alignment mismatch on sample {idx}")
+        if not self.samples:
+            raise ValueError(f"Dataset {path} yielded 0 samples after max_seq_len={max_seq_len} filtering.")
 
     def __len__(self) -> int:
         return len(self.samples)
@@ -95,7 +100,7 @@ class PadCollator:
         }
 
 
-def verify_target_regex(model, pattern: str) -> list[str]:
+def verify_target_regex(model, pattern: str) -> dict[str, int]:
     matched = [
         name for name, mod in model.named_modules()
         if isinstance(mod, torch.nn.Linear) and re.fullmatch(pattern, name)
@@ -105,7 +110,11 @@ def verify_target_regex(model, pattern: str) -> list[str]:
     routed = [n for n in matched if ".mlp.experts." in n]
     if routed:
         raise RuntimeError(f"Routed expert layers must not be targeted: {routed[:3]}")
-    return matched
+    attn_n = sum(".attention." in n for n in matched)
+    mlp_n = sum(".mlp." in n for n in matched)
+    if attn_n == 0 or mlp_n == 0:
+        raise RuntimeError(f"Expected both attention and shared/dense MLP layers, got attn={attn_n}, mlp={mlp_n}")
+    return {"total": len(matched), "attention": attn_n, "shared_or_dense_mlp": mlp_n, "routed_experts": 0}
 
 
 def main() -> None:
@@ -142,7 +151,10 @@ def main() -> None:
 
     train_ds = FormulaSFTDataset(args.train_file, tokenizer, max_seq_len=tcfg["max_seq_len"])
     valid_ds = FormulaSFTDataset(args.valid_file, tokenizer, max_seq_len=tcfg["max_seq_len"])
-    print(f"Loaded train={len(train_ds)} (max_len={train_ds.max_seen}), valid={len(valid_ds)} (max_len={valid_ds.max_seen})")
+    print(
+        f"Loaded train={len(train_ds)} (skipped={train_ds.skipped_long}, max_len={train_ds.max_seen}), "
+        f"valid={len(valid_ds)} (skipped={valid_ds.skipped_long}, max_len={valid_ds.max_seen})"
+    )
 
     model = AutoModelForCausalLM.from_pretrained(
         model_id, dtype=torch.bfloat16, attn_implementation=attn_impl, trust_remote_code=True
@@ -152,8 +164,8 @@ def main() -> None:
         model.gradient_checkpointing_enable(gradient_checkpointing_kwargs={"use_reentrant": False})
         model.enable_input_require_grads()
 
-    matched = verify_target_regex(model, lcfg["target_modules_regex"])
-    print(f"Targeting {len(matched)} always-active Linear layers (0 routed experts).")
+    layer_stats = verify_target_regex(model, lcfg["target_modules_regex"])
+    print("Target layers:", json.dumps(layer_stats))
     model = get_peft_model(
         model,
         LoraConfig(
@@ -205,19 +217,22 @@ def main() -> None:
     train_out = trainer.train()
     final_eval = trainer.evaluate()
     if trainer.is_world_process_zero():
-        best_dir = args.output_dir / "best_adapter"
+        # Export eval_loss-best checkpoint separately; final published adapter is selected via execution accuracy.
+        out_name = "best_eval_loss_adapter" if trainer.state.best_model_checkpoint else "final_adapter"
+        best_dir = args.output_dir / out_name
         best_dir.mkdir(parents=True, exist_ok=True)
         trainer.accelerator.unwrap_model(trainer.model).save_pretrained(str(best_dir))
         tokenizer.save_pretrained(str(best_dir))
         summary = dict(
             model=model_id,
             attn_implementation=attn_impl,
-            matched_layers=len(matched),
+            target_layers=layer_stats,
             train_samples=len(train_ds),
             valid_samples=len(valid_ds),
             init_eval_loss=round(float(init_eval["eval_loss"]), 5),
             best_eval_loss=round(float(final_eval["eval_loss"]), 5),
-            best_checkpoint=trainer.state.best_model_checkpoint,
+            best_eval_loss_checkpoint=trainer.state.best_model_checkpoint,
+            checkpoint_selection_note=tcfg.get("checkpoint_selection_note"),
             train_loss=round(float(train_out.training_loss), 5),
             global_step=trainer.state.global_step,
             elapsed_seconds=round(perf_counter() - t0, 2),
